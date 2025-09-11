@@ -1,205 +1,135 @@
-<!DOCTYPE html>
+<!DOCTYPE HTML>
 <html lang="en">
 <head>
     <meta charset="utf-8" />
-    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, user-scalable=no" />
     <title>Clarence Mun</title>
-    <script src="https://cdn.tailwindcss.com"></script>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;700&display=swap" rel="stylesheet">
-    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0-beta3/css/all.min.css">
+    <link rel="stylesheet" href="assets/css/main.css" />
+    <link href="https://fonts.googleapis.com/css2?family=Mulish:wght@400;700&display=swap" rel="stylesheet">
     <style>
         body {
-            font-family: 'Inter', sans-serif;
-            background-color: #f3f4f6;
-            color: #1f2937;
-        }
-        .container-content {
-            max-width: 1200px;
-            margin: auto;
-            padding: 1.5rem;
-        }
-        .project-card {
-            display: flex;
-            flex-direction: column;
-            background-color: #ffffff;
-            border-radius: 1rem;
-            box-shadow: 0 4px 6px -1px rgba(0, 0, 0, 0.1), 0 2px 4px -1px rgba(0, 0, 0, 0.06);
-            overflow: hidden;
-            transition: transform 0.3s ease-in-out;
-            height: 100%;
-        }
-        .project-card:hover {
-            transform: translateY(-5px);
-        }
-        .project-card img {
-            width: 100%;
-            height: auto;
-            object-fit: cover;
-        }
-        .project-content {
-            padding: 1.5rem;
-            flex-grow: 1;
-            display: flex;
-            flex-direction: column;
-            justify-content: space-between;
+            font-family: 'Mulish', sans-serif;
         }
     </style>
 </head>
-<body>
-    <!-- Header Section -->
-    <header class="bg-white shadow-md rounded-b-3xl mb-8">
-        <div class="container-content py-12 text-center">
-            <a href="https://www.linkedin.com/in/clarencemun/" class="block mx-auto mb-6 w-32 h-32 rounded-full overflow-hidden border-4 border-gray-300 transform transition-transform duration-300 hover:scale-105">
-                <img src="https://placehold.co/200x200/6b7280/ffffff?text=CM" alt="Clarence Mun" class="w-full h-full object-cover" />
-            </a>
-            <h1 class="text-4xl sm:text-5xl font-extrabold leading-tight tracking-tight">
-                Hi! I'm <strong class="text-blue-600">Clarence</strong>,<br />
-                a passionate & <strong class="text-blue-600">data-driven</strong><br />
-                business & people developer.
-            </h1>
-            <p class="mt-4 text-lg text-gray-700 max-w-2xl mx-auto">
-                I believe that <strong class="font-bold">people</strong> and <strong class="font-bold">data</strong> determine the <strong class="font-bold">success</strong> of a business.
-            </p>
+<body class="is-preload">
+    <header id="header">
+        <div class="inner">
+            <a href="https://www.linkedin.com/in/clarencemun/" class="image avatar"><img src="images/avatar.jpg" alt="Clarence Mun" /></a>
+            <h1>Hi! I'm <strong>Clarence</strong>,<br />
+				a passionate & <strong>data-driven<br />
+				business</strong> & <strong>people developer</strong>.<br /><br />
+				I believe that <strong>people</strong> and <strong>data</strong> determine the <strong>success</strong> of a business.</h1>
         </div>
     </header>
 
-    <!-- Main Content -->
-    <main class="container-content">
-        <!-- Section: Introduction -->
-        <section id="one" class="bg-white p-8 rounded-3xl shadow-lg mb-8">
-            <h2 class="text-2xl font-bold mb-4 border-b-2 border-blue-200 pb-2">Business Success = People × Data</h2>
-            <p class="text-gray-600 leading-relaxed">
-                My portfolio showcases projects where I've leveraged <strong class="text-blue-600">data scraping, data processing, exploratory data analysis, machine learning, and visualization</strong> to develop real-world applications.
-            </p>
-            <p class="mt-4 text-gray-600 leading-relaxed">
-                I have an insatiable appetite for knowledge and am deeply passionate about all things tech. Let's connect and explore potential collaborations!
-            </p>
-            <p class="mt-4 text-gray-600 leading-relaxed">
-                For an introduction to my professional background, please visit <a href="https://www.linkedin.com/in/clarencemun/" class="text-blue-500 hover:underline font-semibold">my LinkedIn profile</a>.
+    <main id="main">
+        <section id="one">
+            <header class="major">
+                <h2>Business Success = People × Data</h2>
+            </header>
+            <p>
+                My portfolio showcases projects where I've leveraged <strong>data scraping, data processing, exploratory data analysis, machine learning, and visualization</strong> to develop real-world applications.<br /><br />
+                I have an insatiable appetite for knowledge and am deeply passionate about all things tech. Let's connect and explore potential collaborations!<br /><br />
+                For an introduction to my professional background, please visit <a href="https://www.linkedin.com/in/clarencemun/">my LinkedIn profile</a>.
             </p>
         </section>
 
-        <!-- Section: Projects -->
-        <section id="two" class="mb-8">
-            <h2 class="text-3xl font-bold text-center mb-8">Data Science Projects</h2>
-            <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
-                <!-- Project 1: TaleR Swift -->
-                <article class="project-card">
-                    <img src="https://placehold.co/600x400/1f2937/ffffff?text=TaleR+Swift" alt="TaleR Swift App Preview" class="rounded-t-lg">
-                    <div class="project-content">
-                        <div>
-                            <h3 class="text-xl font-bold mt-4">TaleR Swift - Creating Children's Tales Swiftly</h3>
-                            <p class="mt-2 text-gray-500 text-sm">TaleR Swift is an innovative storytelling app tailored for children, enabling the creation of customized stories in multiple languages (English, Chinese, Malay) and genres.</p>
-                            <p class="mt-2 text-gray-500 text-sm">It features capabilities such as visual illustrations, audio narration via gTTS, and both random and manual story generation.</p>
-                            <p class="mt-2 text-gray-500 text-sm">The app utilizes advanced technologies including <strong class="text-blue-600">STREAMLIT, GPT-4o, gTTS, and DALL·E 3</strong> to enhance the interactive storytelling experience.</p>
-                        </div>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <a href="https://www.youtube.com/watch?v=Pzpx6PjmXsY" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">DEMO</a>
-                            <a href="https://talerswift.streamlit.app/" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">STREAMLIT APP</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project 2: Link-Inked -->
-                <article class="project-card">
-                    <img src="https://placehold.co/600x400/1f2937/ffffff?text=Link-Inked" alt="Link-Inked App Preview" class="rounded-t-lg">
-                    <div class="project-content">
-                        <div>
-                            <h3 class="text-xl font-bold mt-4">Link-Inked</h3>
-                            <p class="mt-2 text-gray-500 text-sm">Link-Inked is a web application developed with Streamlit to automate fetching and displaying news headlines from designated URLs.</p>
-                            <p class="mt-2 text-gray-500 text-sm">It enables users to select intriguing headlines, retrieve the full content of articles, and produce insightful comments aimed at professional networks such as LinkedIn.</p>
-                            <p class="mt-2 text-gray-500 text-sm">The application leverages <strong class="text-blue-600">OLLAMA</strong> for GenAI functionality.</p>
-                        </div>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <a href="https://linkinked.streamlit.app/" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">STREAMLIT APP</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project 3: Diabetes Predictor -->
-                <article class="project-card">
-                    <img src="https://placehold.co/600x400/1f2937/ffffff?text=Diabetes+Predictor" alt="Diabetes Predictor App Preview" class="rounded-t-lg">
-                    <div class="project-content">
-                        <div>
-                            <h3 class="text-xl font-bold mt-4">Diabetes Predictor: MOH</h3>
-                            <p class="mt-2 text-gray-500 text-sm">This proposal outlines a data-driven solution aimed at addressing the high lifetime risk of diabetes among Singaporeans, as reported by the Ministry of Health.</p>
-                            <p class="mt-2 text-gray-500 text-sm">Utilizing healthcare data and predictive analytics, the solution employs classification algorithms and population health data to identify individuals at high risk of diabetes.</p>
-                            <p class="mt-2 text-gray-500 text-sm">It offers diabetes risk assessments for early detection and targeted interventions. Additionally, it enhances individual nutritional decision-making by providing healthier food suggestions.</p>
-                            <p class="mt-2 text-gray-500 text-sm">The technology stack includes <strong class="text-blue-600">TensorFlow, SVM, Neural Network, XGBoost, and Streamlit</strong>.</p>
-                        </div>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <a href="https://myhealthapp.streamlit.app/" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">STREAMLIT</a>
-                            <a href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH/tree/main" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">GITHUB</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project 4: Data-Driven Marketing -->
-                <article class="project-card">
-                    <img src="https://placehold.co/600x400/1f2937/ffffff?text=Data-Driven+Marketing" alt="Data-Driven Marketing App Preview" class="rounded-t-lg">
-                    <div class="project-content">
-                        <div>
-                            <h3 class="text-xl font-bold mt-4">Data-Driven Marketing: Omega Watches</h3>
-                            <p class="mt-2 text-gray-500 text-sm">The challenge in branding and advertising is the effective application of data-driven methods to text-based communications, such as brand taglines and marketing slogans.</p>
-                            <p class="mt-2 text-gray-500 text-sm">By utilizing natural language processing (NLP), marketing decisions can be made with greater confidence and objectivity.</p>
-                            <p class="mt-2 text-gray-500 text-sm">Techniques like <strong class="text-blue-600">Random Forest, Naive Bayes, and web scraping</strong>, combined with the <strong class="text-blue-600">Streamlit</strong> platform, can analyze and optimize the effectiveness of marketing content, thereby improving strategic messaging and communication efforts.</p>
-                        </div>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <a href="https://omegaproofmaster.streamlit.app/" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">STREAMLIT</a>
-                            <a href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">GITHUB</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project 5: HDB resale price predictor -->
-                <article class="project-card">
-                    <img src="https://placehold.co/600x400/1f2937/ffffff?text=HDB+Resale+Price+Predictor" alt="HDB Resale Price Predictor App Preview" class="rounded-t-lg">
-                    <div class="project-content">
-                        <div>
-                            <h3 class="text-xl font-bold mt-4">HDB resale price predictor</h3>
-                            <p class="mt-2 text-gray-500 text-sm">The team at PropNex has developed a predictive model to estimate HDB resale values, catering specifically to first-time family applicants whose numbers have surged from 19,000 in 2018 to 34,000 in 2021.</p>
-                            <p class="mt-2 text-gray-500 text-sm">This model, which utilizes <strong class="text-blue-600">Linear Regression, GridSearchCV, and Streamlit</strong>, helps clients find resale HDB units near preferred primary schools based on their unique family needs.</p>
-                            <p class="mt-2 text-gray-500 text-sm">By minimizing guesswork, this data-driven tool enhances the transaction experience, providing agents with a significant value-add for their clients.</p>
-                        </div>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <a href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">STREAMLIT</a>
-                            <a href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor/tree/main" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">GITHUB</a>
-                        </div>
-                    </div>
-                </article>
-
-                <!-- Project 6: Weather & Construction Fatalities -->
-                <article class="project-card">
-                    <img src="https://placehold.co/600x400/1f2937/ffffff?text=Weather+%26+Construction" alt="Weather & Construction Fatalities Preview" class="rounded-t-lg">
-                    <div class="project-content">
-                        <div>
-                            <h3 class="text-xl font-bold mt-4">Weather & Construction Fatalities</h3>
-                            <p class="mt-2 text-gray-500 text-sm">This research addresses the impact of heat and other weather conditions on fatalities among construction workers, an issue that may be intensifying due to global warming.</p>
-                            <p class="mt-2 text-gray-500 text-sm">Utilizing data analysis tools such as <strong class="text-blue-600">Pandas, NumPy, Seaborn, and Matplotlib</strong>, the study seeks to identify and quantify the correlation between specific weather conditions and the incidence of deaths in the construction sector.</p>
-                            <p class="mt-2 text-gray-500 text-sm">This analysis aims to provide insights that could lead to better safety protocols and preventative measures.</p>
-                        </div>
-                        <div class="mt-4 flex flex-wrap gap-2">
-                            <a href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities" class="px-4 py-2 text-sm font-semibold text-blue-500 border-2 border-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition-colors duration-200">GITHUB</a>
-                        </div>
-                    </div>
-                </article>
+        <section id="two">
+            <h2>Data Science Projects</h2>
+            <div class="row">
+                <article class="col-6 col-12-xsmall work-item">
+					<a href="https://github.com/clarencemun/GA_capstone_taler_swift"><img src="images/thumbs/01.jpg" alt="" style="border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); width: 100%; height: auto; display: block;" /></a><br />
+					<h3>TaleR Swift - Creating Children's Tales Swiftly</h3>							
+					<p>TaleR Swift is an innovative storytelling app tailored for children, enabling the creation of customized stories in multiple languages (English, Chinese, Malay) and genres.<br /><br />
+					It features capabilities such as visual illustrations, audio narration via gTTS, and both random and manual story generation.<br /><br />
+					The app utilizes advanced technologies including <strong>STREAMLIT, GPT-4o, gTTS, and DALL·E 3</strong> to enhance the interactive storytelling experience.<br /><br />
+					</p>
+					<ul class="actions">
+					<li><a href="https://www.youtube.com/watch?v=Pzpx6PjmXsY" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">DEMO</a></li>
+					<li><a href="https://talerswift.streamlit.app/" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">STREAMLIT APP</a></li>
+					</ul>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
+					<a href="https://github.com/clarencemun/Link-Inked"><img src="images/thumbs/06.jpg" alt="" style="border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); width: 100%; height: auto; display: block;" /></a><br />
+					<h3>Link-Inked</h3>
+					<p>Link-Inked is a web application developed with Streamlit to automate fetching and displaying news headlines from designated URLs.<br /><br />
+					It enables users to select intriguing headlines, retrieve the full content of articles, and produce insightful comments aimed at professional networks such as LinkedIn.<br /><br />
+					The application leverages <strong>OLLAMA</strong> for GenAI functionality.<br /><br />
+					</p>
+					<ul class="actions">
+					<li><a href="https://linkinked.streamlit.app/" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">STREAMLIT APP</a></li>
+					</ul>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
+					<a href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH/tree/main"><img src="images/thumbs/02.jpg" alt="" style="border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); width: 100%; height: auto; display: block;" /></a><br />
+					<h3>Diabetes Predictor: MOH</h3>
+					<p>This proposal outlines a data-driven solution aimed at addressing the high lifetime risk of diabetes among Singaporeans, as reported by the Ministry of Health.<br /><br />
+					Utilizing healthcare data and predictive analytics, the solution employs classification algorithms and population health data to identify individuals at high risk of diabetes.<br /><br />
+					It offers diabetes risk assessments for early detection and targeted interventions. Additionally, it enhances individual nutritional decision-making by providing healthier food suggestions.<br /><br />
+					The technology stack includes <strong>TensorFlow, SVM, Neural Network, XGBoost, and Streamlit</strong>.<br /><br />
+					</p>
+					<ul class="actions">
+					<li><a href="https://myhealthapp.streamlit.app/" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">STREAMLIT</a></li>
+					<li><a href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH/tree/main" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">GITHUB</a></li>
+					</ul>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
+					<a href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches"><img src="images/thumbs/03.jpg" alt="" style="border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); width: 100%; height: auto; display: block;" /></a><br />
+					<h3>Data-Driven Marketing: Omega Watches</h3>
+					<p>The challenge in branding and advertising is the effective application of data-driven methods to text-based communications, such as brand taglines and marketing slogans.<br /><br />
+					By utilizing natural language processing (NLP), marketing decisions can be made with greater confidence and objectivity.<br /><br />
+					Techniques like <strong>Random Forest, Naive Bayes, and web scraping</strong>, combined with the <strong>Streamlit</strong> platform, can analyze and optimize the effectiveness of marketing content, thereby improving strategic messaging and communication efforts.<br /><br />
+					</p>
+					<ul class="actions">
+					<li><a href="https://omegaproofmaster.streamlit.app/" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">STREAMLIT</a></li>
+					<li><a href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">GITHUB</a></li>
+					</ul>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
+					<a href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor/tree/main"><img src="images/thumbs/04.jpg" alt="" style="border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); width: 100%; height: auto; display: block;" /></a><br />
+					<h3>HDB resale price predictor</h3>
+					<p>The team at PropNex has developed a predictive model to estimate HDB resale values, catering specifically to first-time family applicants whose numbers have surged from 19,000 in 2018 to 34,000 in 2021.<br /><br />
+						This model, which utilizes <strong>Linear Regression, GridSearchCV, and Streamlit</strong>, helps clients find resale HDB units near preferred primary schools based on their unique family needs.<br /><br />
+						By minimizing guesswork, this data-driven tool enhances the transaction experience, providing agents with a significant value-add for their clients.<br /><br />	
+					</p>
+					<ul class="actions">
+					<li><a href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">STREAMLIT</a></li>
+					<li><a href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor/tree/main" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">GITHUB</a></li>
+					</ul>
+				</article>
+				<article class="col-6 col-12-xsmall work-item">
+					<a href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities"><img src="images/thumbs/05.jpg" alt="" style="border-radius: 10px; box-shadow: 0 4px 6px rgba(0, 0, 0, 0.4); width: 100%; height: auto; display: block;" /></a><br />
+					<h3>Weather & Construction Fatalities</h3>
+					<p>This research addresses the impact of heat and other weather conditions on fatalities among construction workers, an issue that may be intensifying due to global warming.<br /><br />
+						Utilizing data analysis tools such as <strong>Pandas, NumPy, Seaborn, and Matplotlib</strong>, the study seeks to identify and quantify the correlation between specific weather conditions and the incidence of deaths in the construction sector.<br /><br />
+						This analysis aims to provide insights that could lead to better safety protocols and preventative measures.<br /><br />
+					</p>
+					<ul class="actions">
+					<li><a href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities" class="button" style="padding: 0px 0px; font-size: 12px; background-color: transparent; color: black; border: 2px solid #add8e6; border-radius: 5px; text-decoration: none;">GITHUB</a></li>
+					</ul>
+				</article>
             </div>
         </section>
     </main>
 
-    <!-- Footer Section -->
-    <footer class="bg-gray-800 text-white py-12">
-        <div class="container-content text-center">
-            <h3 class="text-2xl font-bold mb-4">Connect with me!</h3>
-            <ul class="flex justify-center space-x-6 text-2xl">
-                <li><a href="https://www.linkedin.com/in/clarencemun/" class="hover:text-blue-400 transition-colors duration-200"><i class="fab fa-linkedin"></i><span class="sr-only">LinkedIn</span></a></li>
-                <li><a href="https://github.com/clarencemun" class="hover:text-gray-400 transition-colors duration-200"><i class="fab fa-github"></i><span class="sr-only">Github</span></a></li>
-                <li><a href="mailto:cmwh.work@gmail.com" class="hover:text-red-400 transition-colors duration-200"><i class="fas fa-envelope"></i><span class="sr-only">Email</span></a></li>
+    <footer id="footer">
+        <div class="inner">
+            <h3><strong>Connect with me!</strong></h3>
+            <ul class="icons">
+                <li><a href="https://www.linkedin.com/in/clarencemun/" class="icon brands fa-linkedin"><span class="label">LinkedIn</span></a></li>
+                <li><a href="https://github.com/clarencemun" class="icon brands fa-github"><span class="label">Github</span></a></li>
+                <!-- <li><a href="https://drive.google.com/file/d/1CsOdxez-igoBMqNjmN8O3W-1IuaprgsH/view?usp=sharing" class="icon solid fa-file-alt" title="View My CV"><span class="label">CV</span></a></li> -->
+                <li><a href="mailto:cmwh.work@gmail.com" class="icon solid fa-envelope"><span class="label">Email</span></a></li>
             </ul>
-            <div class="text-sm mt-4 text-gray-500">
-                <p>&copy; 2023 Clarence Mun. All rights reserved.</p>
-            </div>
         </div>
     </footer>
+
+    <script src="assets/js/jquery.min.js"></script>
+    <script src="assets/js/jquery.poptrox.min.js"></script>
+    <script src="assets/js/browser.min.js"></script>
+    <script src="assets/js/breakpoints.min.js"></script>
+    <script src="assets/js/util.js"></script>
+    <script src="assets/js/main.js"></script>
 </body>
 </html>
