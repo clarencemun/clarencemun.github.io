@@ -1,275 +1,233 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="en-GB">
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Clarence Mun | Business, people and applied AI</title>
-  <meta name="description" content="Clarence Mun is a business and people developer who builds practical generative AI apps. Portfolio of apps and data science projects.">
-  <meta property="og:title" content="Clarence Mun | Business, people and applied AI">
-  <meta property="og:description" content="A business and people developer who builds practical generative AI apps.">
+  <title>Clarence Mun · Messy data in. Working tools out.</title>
+  <meta name="description" content="Clarence Mun is a Singapore-based business analyst, AI pragmatist and rapid prototypist. Generative AI apps and data science projects on GitHub.">
+  <meta name="author" content="Clarence Mun">
   <meta property="og:type" content="website">
+  <meta property="og:title" content="Clarence Mun · Messy data in. Working tools out.">
+  <meta property="og:description" content="Business analyst, AI pragmatist and rapid prototypist in Singapore. Apps and data science projects.">
   <meta property="og:url" content="https://clarencemun.github.io/">
-  <meta property="og:image" content="https://clarencemun.github.io/images/avatar.jpg">
-  <meta name="color-scheme" content="light dark">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'%3E%3Crect width='64' height='64' rx='14' fill='%230f5f5c'/%3E%3Ctext x='32' y='43' font-family='Georgia,serif' font-size='30' font-weight='700' text-anchor='middle' fill='%23fff'%3ECM%3C/text%3E%3C/svg%3E">
+  <meta property="og:image" content="https://clarencemun.github.io/images/og.png">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css">
 </head>
 <body>
+<a class="skip" href="#main">Skip to content</a>
 
-  <header class="topbar">
-    <div class="wrap">
-      <a class="brand" href="#top">Clarence Mun</a>
-      <nav aria-label="Sections">
-        <a href="#apps">Apps</a>
-        <a href="#projects">Projects</a>
-        <a class="optional" href="#toolbox">Toolbox</a>
-        <a href="#contact">Contact</a>
-      </nav>
+<header class="top"><div class="wrap">
+  <a class="mark" href="#top" aria-label="Clarence Mun, home">mun<i></i>sg</a>
+  <nav class="nav" aria-label="Sections">
+    <a href="#apps">Apps</a>
+    <a href="#projects">Projects</a>
+    <a class="optional" href="#approach">Approach</a>
+    <a href="#about">About</a>
+    <a href="#contact">Contact</a>
+  </nav>
+</div></header>
+
+<main id="main">
+
+  <section class="hero" id="top"><div class="wrap">
+    <span class="eyebrow">Clarence Mun · Singapore</span>
+    <h1 class="display">Messy data in. Working tools out.</h1>
+    <p class="lede">I am a business analyst, AI pragmatist and rapid prototypist. I help Singapore SMEs make sense of their data, simplify the work around it and turn ideas into tools people use every day.</p>
+    <div class="btns">
+      <a class="btn solid" href="#apps">See the apps</a>
+      <a class="btn" href="https://github.com/clarencemun">GitHub</a>
+      <a class="btn" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a>
     </div>
-  </header>
+  </div></section>
 
-  <main id="top">
+  <section class="band tight"><div class="wrap"><div class="three">
+    <div><h3>Make sense of messy data</h3><p>Fragmented spreadsheets and exports become structured, checked information that management can rely on.</p></div>
+    <div><h3>Simplify workflows</h3><p>I look at how the work is really done, remove the re-keying and the guesswork, and leave people with fewer steps.</p></div>
+    <div><h3>Turn ideas into working tools</h3><p>From first sketch to something in daily use, built quickly with AI and tested against real conditions.</p></div>
+  </div></div></section>
 
-    <div class="hero">
-      <div class="wrap">
-        <img class="avatar" src="images/avatar.jpg" alt="Portrait of Clarence Mun" width="180" height="180">
-        <div>
-          <p class="eyebrow">Business &times; People &times; Data</p>
-          <h1>I'm Clarence. I grow businesses and people, and I build the AI tools that help.</h1>
-          <p class="lede">A business and people developer who picked up data science and never put it down. These days I turn everyday work problems into small, practical generative AI apps.</p>
-          <div class="actions">
-            <a class="btn primary" href="#apps">See the apps</a>
-            <a class="btn" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a>
-            <a class="btn" href="https://github.com/clarencemun">GitHub</a>
-          </div>
-        </div>
-      </div>
-    </div>
+  <section class="band" id="apps"><div class="wrap">
+    <span class="eyebrow">Apps</span>
+    <h2 class="h2" style="margin:14px 0 28px;max-width:18ch">Three generative AI apps, built end to end.</h2>
 
-    <section id="about">
-      <div class="wrap about">
-        <div>
-          <h2>About</h2>
-          <p>My background is in business development, leadership and stakeholder management. I trained in data science at General Assembly to back that experience with hard skills: scraping and cleaning data, exploratory analysis, machine learning and visualisation.</p>
-          <p>Since then my focus has moved from predictive models to generative AI. I design, build and ship apps for my company end to end, from prompt design and model routing to the interface people actually use.</p>
-          <p>For my professional background, see <a href="https://www.linkedin.com/in/clarencemun/">my LinkedIn profile</a>.</p>
-        </div>
-        <p class="equation">Business success = People &times; Data
-          <small>Neither works without the other. That belief shapes how I lead teams and what I build.</small>
-        </p>
-      </div>
-    </section>
-
-    <section id="apps">
-      <div class="wrap">
-        <h2>Apps</h2>
-        <p class="section-intro">Generative AI apps I've designed and built. Each one runs on Streamlit and routes across several large language models, so a rate limit or outage on one model doesn't stop the app.</p>
-        <div class="features">
-
-          <article class="feature">
-            <img class="shot" src="images/apps/link-inked.jpg" alt="Link-Inked opening screen with its Persona, Source and Generate steps" loading="lazy" width="1960" height="1150">
-            <div>
-              <h3>Link-Inked</h3>
-              <p class="summary">Turns the day's news into ready-to-post LinkedIn comments, written in the voice of any professional persona you type in.</p>
-              <dl class="facts">
-                <dt>Why</dt>
-                <dd>Staying visible on LinkedIn means commenting on the news with a real point of view, and that takes time. Generic AI summaries don't help, because they all sound the same.</dd>
-                <dt>How it works</dt>
-                <dd>A four-step pipeline. It <strong>fetches</strong> headlines from seven sources (Google News, Bing News, Yahoo News, CNA, The Guardian, BBC and Al Jazeera) and removes the same story reported twice. It <strong>validates</strong> each article's full text in parallel, falling back to a second parser and then a Wayback Machine snapshot when a site blocks it. A model <strong>shortlists</strong> the headlines most engaging for the chosen persona, then <strong>writes</strong> a first-person post for each one that cites the article.</dd>
-                <dt>Worth noting</dt>
-                <dd>Personas are free text. A Business Analyst interrogates the numbers and a School Principal reads for human impact, so the same article gets different takes. It runs in the cloud through OpenRouter or fully offline through Ollama, and you can also paste a URL or an article instead of using headlines.</dd>
-              </dl>
-              <ul class="tags">
-                <li>Streamlit</li><li>OpenRouter</li><li>Ollama</li><li>Prompt design</li><li>Web scraping</li><li>Fuzzy matching</li>
-              </ul>
-              <div class="actions">
-                <a class="btn small" href="https://linkinked.streamlit.app/">Open app</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="feature">
-            <img class="shot" src="images/apps/nocap-copy.jpg" alt="nocap copy with a line of marketing copy pasted in and a 'give it rizz' button" loading="lazy" width="1600" height="938">
-            <div>
-              <h3>nocap copy</h3>
-              <p class="summary">Paste any marketing copy and get it distilled into a punchy Gen Z tagline of four to eight words.</p>
-              <dl class="facts">
-                <dt>Why</dt>
-                <dd>Copy written for one audience rarely lands with a Gen Z one, and rewriting it by hand tends to come out either too safe or too try-hard.</dd>
-                <dt>How it works</dt>
-                <dd>Each request asks for several candidate taglines <strong>in parallel</strong>, enforces the eight-word limit, and uses fuzzy matching to drop anything too close to a tagline you've already seen. A "run it back" button regenerates up to twice, then the app cheerfully refuses.</dd>
-                <dt>Worth noting</dt>
-                <dd>The prompt keeps product facts intact and forbids invented claims. Requests rotate round-robin across free models, with a paid model as the last resort, so no single model gets rate-limited.</dd>
-              </dl>
-              <ul class="tags">
-                <li>Streamlit</li><li>OpenRouter</li><li>Prompt design</li><li>Fuzzy matching</li>
-              </ul>
-            </div>
-          </article>
-
-          <article class="feature">
-            <img class="shot" src="images/thumbs/01.jpg" alt="TaleR Swift storytelling app" loading="lazy" width="1040" height="610">
-            <div>
-              <h3>TaleR Swift</h3>
-              <p class="summary">A storytelling app that writes, illustrates and narrates children's stories in English, Chinese or Malay.</p>
-              <dl class="facts">
-                <dt>Why</dt>
-                <dd>Parents and teachers want fresh stories pitched at the right age, in the language spoken at home, without having to write them.</dd>
-                <dt>How it works</dt>
-                <dd>Two modes. <strong>TaleR Swift</strong> builds a story in one click from a random setting, conflict and resolution, with an optional genre and main character. <strong>TaleR-Made</strong> lets you set every element yourself, including the moral, the child's age and the story length. Either way the story can be illustrated and read aloud.</dd>
-                <dt>Worth noting</dt>
-                <dd>This began as my General Assembly capstone on GPT-4o and DALL·E 3. I've since rebuilt it on open models served through OpenRouter, with fallbacks if one is unavailable.</dd>
-              </dl>
-              <ul class="tags">
-                <li>Streamlit</li><li>OpenRouter</li><li>Image generation</li><li>gTTS</li>
-              </ul>
-              <div class="actions">
-                <a class="btn small" href="https://talerswift.streamlit.app/">Open app</a>
-                <a class="btn small" href="https://www.youtube.com/watch?v=Pzpx6PjmXsY">Watch demo</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section id="projects">
-      <div class="wrap">
-        <h2>Data science projects</h2>
-        <p class="section-intro">Earlier work from General Assembly's Data Science Immersive, covering analysis, classical machine learning, NLP and neural networks.</p>
-        <div class="cards">
-
-          <article class="card">
-            <img class="shot" src="images/thumbs/02.jpg" alt="My Health App diabetes risk assessment screen" loading="lazy" width="1040" height="610">
-            <div class="card-body">
-              <h3>Diabetes Predictor <span class="badge">Team project</span></h3>
-              <p class="summary">A risk-assessment app that flags people likely to develop diabetes, and suggests healthier everyday food choices.</p>
-              <dl class="facts">
-                <dt>Problem</dt>
-                <dd>About one in three Singaporeans has a lifetime risk of diabetes, according to the Ministry of Health. Catching it early matters more than catching it perfectly.</dd>
-                <dt>Approach</dt>
-                <dd>Trained seven classifiers on 70,692 balanced survey responses with 21 health indicators, and chose the model on sensitivity, because a missed case costs more than a false alarm.</dd>
-                <dt>Result</dt>
-                <dd>A tuned neural network reached <strong>75% accuracy and 0.81 sensitivity</strong>. We also found precision falls sharply on unbalanced, real-world data, so it works as a screening prompt and not a diagnosis.</dd>
-              </dl>
-              <ul class="tags"><li>scikit-learn</li><li>Neural network</li><li>XGBoost</li><li>SVM</li><li>Streamlit</li></ul>
-              <div class="links">
-                <a href="https://myhealthapp.streamlit.app/">Open app</a>
-                <a href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <img class="shot" src="images/thumbs/03.jpg" alt="Marketing with Data title slide for the OMEGA project" loading="lazy" width="532" height="305">
-            <div class="card-body">
-              <h3>Data-Driven Marketing: OMEGA <span class="badge">Team project</span></h3>
-              <p class="summary">A tool that scores how closely a tagline matches the language OMEGA's own customers use.</p>
-              <dl class="facts">
-                <dt>Problem</dt>
-                <dd>Cartier overtook OMEGA as the number two Swiss watch brand in 2020. Ad copy is still judged by opinion, with no way to measure it before publishing.</dd>
-                <dt>Approach</dt>
-                <dd>Scraped 14,000 forum posts for each brand from a watch enthusiast site, then compared two text vectorisers across three classifiers.</dd>
-                <dt>Result</dt>
-                <dd>Count vectorisation with Naive Bayes gave <strong>84% test accuracy and 0.86 sensitivity</strong> in about two seconds. OMEGA owners talk about bracelets, straps and servicing, while Cartier owners mostly name models.</dd>
-              </dl>
-              <ul class="tags"><li>NLP</li><li>Naive Bayes</li><li>Random Forest</li><li>Web scraping</li><li>Streamlit</li></ul>
-              <div class="links">
-                <a href="https://omegaproofmaster.streamlit.app/">Open app</a>
-                <a href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">View code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <img class="shot" src="images/thumbs/04.jpg" alt="HDB resale price predictor app" loading="lazy" width="1040" height="610">
-            <div class="card-body">
-              <h3>HDB Resale Price Predictor <span class="badge">Team project</span></h3>
-              <p class="summary">A price estimator for families who need a resale flat near a preferred primary school.</p>
-              <dl class="facts">
-                <dt>Problem</dt>
-                <dd>First-time family applicants rose from about 19,000 in 2018 to 34,000 in 2021, and property agents were pricing flats largely by guesswork.</dd>
-                <dt>Approach</dt>
-                <dd>Combined resale transactions with primary school ballot data, adding features such as distance to the CBD and to the three nearest schools. Compared linear, lasso and ridge regression.</dd>
-                <dt>Result</dt>
-                <dd><strong>Ridge regression fitted best</strong>, because it handles overlapping features such as flat type and floor area. Floor area was the strongest price driver, followed by distance to the CBD, storey and age.</dd>
-              </dl>
-              <ul class="tags"><li>Regression</li><li>Ridge and lasso</li><li>Feature engineering</li><li>Streamlit</li></ul>
-              <div class="links">
-                <a href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/">Open app</a>
-                <a href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">View code</a>
-              </div>
-            </div>
-          </article>
-
-          <article class="card">
-            <img class="shot" src="images/thumbs/05.jpg" alt="Title slide for the weather and construction fatalities analysis" loading="lazy" width="520" height="305">
-            <div class="card-body">
-              <h3>Weather &amp; Construction Fatalities</h3>
-              <p class="summary">An analysis of whether Singapore's heat and rain are linked to deaths on construction sites.</p>
-              <dl class="facts">
-                <dt>Problem</dt>
-                <dd>Heat is a known hazard for construction workers and may be getting worse as the climate warms.</dd>
-                <dt>Approach</dt>
-                <dd>Joined monthly workplace fatality figures for 2021 to 2023 with rainfall, humidity, sunshine and temperature records, then tested the correlations.</dd>
-                <dt>Result</dt>
-                <dd><strong>No strong link.</strong> Fatalities rose slightly with mean temperature and fell slightly with total rainfall, probably because work slows in heavy rain. Weather alone doesn't predict fatalities.</dd>
-              </dl>
-              <ul class="tags"><li>Pandas</li><li>NumPy</li><li>Seaborn</li><li>Matplotlib</li></ul>
-              <div class="links">
-                <a href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">View code</a>
-              </div>
-            </div>
-          </article>
-
-        </div>
-      </div>
-    </section>
-
-    <section id="toolbox">
-      <div class="wrap">
-        <h2>Toolbox</h2>
-        <p class="section-intro">What I reach for most often.</p>
-        <dl class="toolbox">
-          <div>
-            <dt>Generative AI</dt>
-            <dd>Prompt design, persona and tone control, multi-model routing with OpenRouter, local models with Ollama</dd>
-          </div>
-          <div>
-            <dt>Apps</dt>
-            <dd>Python, Streamlit, news and web scraping, text-to-speech, image generation</dd>
-          </div>
-          <div>
-            <dt>Data science</dt>
-            <dd>SQL, Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch, NLP, visualisation</dd>
-          </div>
-          <div>
-            <dt>Business</dt>
-            <dd>Business development, leadership, people development, stakeholder management</dd>
-          </div>
+    <article class="work-row">
+      <div class="txt">
+        <span class="eyebrow">Content and professional writing</span>
+        <h3>Link-Inked</h3>
+        <p class="summary">Turns the day's news into ready-to-post LinkedIn comments, written in the voice of any professional persona you type in.</p>
+        <dl class="facts">
+          <div><dt>The problem</dt><dd>Staying visible on LinkedIn means commenting on the news with a real point of view, and that takes time. Generic AI summaries don't help, because they all sound the same.</dd></div>
+          <div><dt>How it works</dt><dd>A four-step pipeline. It <strong>fetches</strong> headlines from seven news sources and removes the same story reported twice. It <strong>validates</strong> each article's full text in parallel, falling back to a second parser and then a Wayback Machine snapshot when a site blocks it. A model <strong>shortlists</strong> the headlines most engaging for the chosen persona, then <strong>writes</strong> a first-person post for each one that cites the article.</dd></div>
+          <div><dt>Decisions</dt><dd>Personas are free text, so a Business Analyst interrogates the numbers while a School Principal reads for human impact. It runs in the cloud through OpenRouter or fully offline through Ollama.</dd></div>
         </dl>
+        <ul class="tags"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Ollama</li><li class="tag">Web scraping</li><li class="tag">Fuzzy matching</li></ul>
+        <div class="acts"><a class="link" href="https://linkinked.streamlit.app/">Open the app</a></div>
       </div>
-    </section>
-
-    <section id="contact" class="contact">
-      <div class="wrap">
-        <h2>Let's connect</h2>
-        <p class="section-intro">Always happy to talk about applied AI, data and building teams.</p>
-        <div class="actions">
-          <a class="btn primary" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a>
-          <a class="btn" href="https://github.com/clarencemun">GitHub</a>
-          <a class="btn" href="mailto:cmwh.work@gmail.com">Email</a>
-        </div>
+      <div class="vig">
+        <div class="cap"><span>Link-Inked</span><span>Opening screen</span></div>
+        <img src="images/apps/link-inked.jpg" alt="Link-Inked opening screen with its Persona, Source and Generate steps" loading="lazy" width="1960" height="1150">
       </div>
-    </section>
+    </article>
 
-  </main>
+    <article class="work-row">
+      <div class="txt">
+        <span class="eyebrow">Marketing copy</span>
+        <h3>nocap copy</h3>
+        <p class="summary">Paste any marketing copy and get it distilled into a punchy Gen Z tagline of four to eight words.</p>
+        <dl class="facts">
+          <div><dt>The problem</dt><dd>Copy written for one audience rarely lands with a Gen Z one, and rewriting it by hand tends to come out either too safe or too try-hard.</dd></div>
+          <div><dt>How it works</dt><dd>Each request asks for several candidate taglines <strong>in parallel</strong>, enforces the eight-word limit, and uses fuzzy matching to drop anything too close to a tagline you've already seen. A "run it back" button regenerates up to twice, then the app cheerfully refuses.</dd></div>
+          <div><dt>Decisions</dt><dd>The prompt keeps product facts intact and forbids invented claims. Requests rotate across free models, with a paid model as the last resort, so no single model gets rate-limited.</dd></div>
+        </dl>
+        <ul class="tags"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Prompt design</li><li class="tag">Fuzzy matching</li></ul>
+      </div>
+      <div class="vig">
+        <div class="cap"><span>nocap copy</span><span>Opening screen</span></div>
+        <img src="images/apps/nocap-copy.jpg" alt="nocap copy with a line of marketing copy pasted in and a 'give it rizz' button" loading="lazy" width="1600" height="938">
+      </div>
+    </article>
 
-  <footer>
-    <div class="wrap">&copy; <span id="year">2026</span> Clarence Mun</div>
-  </footer>
+    <article class="work-row">
+      <div class="txt">
+        <span class="eyebrow">Storytelling for children</span>
+        <h3>TaleR Swift</h3>
+        <p class="summary">Writes, illustrates and narrates children's stories in English, Chinese or Malay.</p>
+        <dl class="facts">
+          <div><dt>The problem</dt><dd>Parents and teachers want fresh stories pitched at the right age, in the language spoken at home, without having to write them.</dd></div>
+          <div><dt>How it works</dt><dd>Two modes. <strong>TaleR Swift</strong> builds a story in one click from a random setting, conflict and resolution. <strong>TaleR-Made</strong> lets you set every element yourself, including the moral, the child's age and the story length. Either way the story can be illustrated and read aloud.</dd></div>
+          <div><dt>Decisions</dt><dd>This began as my General Assembly capstone on GPT-4o and DALL·E 3. I have since rebuilt it on open models served through OpenRouter, with fallbacks if one is unavailable.</dd></div>
+        </dl>
+        <ul class="tags"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Image generation</li><li class="tag">gTTS</li></ul>
+        <div class="acts"><a class="link" href="https://talerswift.streamlit.app/">Open the app</a><a class="link" href="https://www.youtube.com/watch?v=Pzpx6PjmXsY">Watch the demo</a></div>
+      </div>
+      <div class="vig">
+        <div class="cap"><span>TaleR Swift</span><span>Story screen</span></div>
+        <img src="images/thumbs/01.jpg" alt="TaleR Swift storytelling app" loading="lazy" width="1040" height="610">
+      </div>
+    </article>
+    <hr class="rule">
+  </div></section>
 
-  <script>document.getElementById("year").textContent = new Date().getFullYear();</script>
+  <section class="band dark" id="approach"><div class="wrap"><div class="cols">
+    <div class="c6"><span class="eyebrow">A working principle</span><p class="statement" style="margin-top:18px">AI is an option, <em>not</em> a prerequisite.</p></div>
+    <div class="c6">
+      <div class="prose"><p>I use AI every day. It writes much of my code and shortens the distance between an idea and a working tool. It does not supply the business rules, the testing or the scepticism. Those are my job.</p><p><strong>Some things I have advised against:</strong></p></div>
+      <ul class="declined">
+        <li><b>An enterprise system</b><span>It would have duplicated three tools already in use and needed an owner the business did not have.</span></li>
+        <li><b>A radio-tag programme</b><span>Barcodes and a small in-house tool met the need.</span></li>
+        <li><b>An AI calling agent</b><span>For a handful of calls a day, a person can make the calls.</span></li>
+        <li><b>Scoring drivers on idling</b><span>The data behind it turned out to be wrong.</span></li>
+      </ul>
+    </div>
+  </div></div></section>
+
+  <section class="band" id="projects"><div class="wrap">
+    <span class="eyebrow">Data science projects</span>
+    <h2 class="h2" style="margin:14px 0 0;max-width:20ch">Where the second career started.</h2>
+    <p class="lede" style="margin-top:18px;max-width:52ch">Four projects from General Assembly's Data Science Immersive. Each sets out the problem, the approach and what the numbers said, including when they said "not much".</p>
+    <div class="index-grid">
+
+      <article class="tile">
+        <img class="shot" src="images/thumbs/02.jpg" alt="My Health App diabetes risk assessment screen" loading="lazy" width="1040" height="610">
+        <span class="eyebrow"><span>Classification</span><span>Team project</span></span>
+        <h3>Diabetes Predictor</h3>
+        <p class="summary">A risk-assessment app that flags people likely to develop diabetes, and suggests healthier everyday food choices.</p>
+        <dl class="facts">
+          <div><dt>Problem</dt><dd>About one in three Singaporeans has a lifetime risk of diabetes, according to the Ministry of Health.</dd></div>
+          <div><dt>Approach</dt><dd>Trained seven classifiers on 70,692 balanced survey responses, and chose on sensitivity, because a missed case costs more than a false alarm.</dd></div>
+          <div><dt>Result</dt><dd>A tuned neural network reached <strong>75% accuracy and 0.81 sensitivity</strong>. Precision falls sharply on unbalanced, real-world data, so it is a screening prompt and not a diagnosis.</dd></div>
+        </dl>
+        <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">Neural network</li><li class="tag">XGBoost</li><li class="tag">SVM</li></ul>
+        <div class="acts"><a class="link" href="https://myhealthapp.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View the code</a></div>
+      </article>
+
+      <article class="tile">
+        <img class="shot" src="images/thumbs/03.jpg" alt="Marketing with Data title slide for the OMEGA project" loading="lazy" width="532" height="305">
+        <span class="eyebrow"><span>Natural language processing</span><span>Team project</span></span>
+        <h3>Data-Driven Marketing: OMEGA</h3>
+        <p class="summary">A tool that scores how closely a tagline matches the language OMEGA's own customers use.</p>
+        <dl class="facts">
+          <div><dt>Problem</dt><dd>Cartier overtook OMEGA as the number two Swiss watch brand in 2020, and ad copy was still judged by opinion.</dd></div>
+          <div><dt>Approach</dt><dd>Scraped 14,000 forum posts for each brand, then compared two text vectorisers across three classifiers.</dd></div>
+          <div><dt>Result</dt><dd>Count vectorisation with Naive Bayes gave <strong>84% test accuracy and 0.86 sensitivity</strong>. OMEGA owners talk about bracelets, straps and servicing. Cartier owners mostly name models.</dd></div>
+        </dl>
+        <ul class="tags"><li class="tag">NLP</li><li class="tag">Naive Bayes</li><li class="tag">Random Forest</li><li class="tag">Web scraping</li></ul>
+        <div class="acts"><a class="link" href="https://omegaproofmaster.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">View the code</a></div>
+      </article>
+
+      <article class="tile">
+        <img class="shot" src="images/thumbs/04.jpg" alt="HDB resale price predictor app" loading="lazy" width="1040" height="610">
+        <span class="eyebrow"><span>Regression</span><span>Team project</span></span>
+        <h3>HDB Resale Price Predictor</h3>
+        <p class="summary">A price estimator for families who need a resale flat near a preferred primary school.</p>
+        <dl class="facts">
+          <div><dt>Problem</dt><dd>First-time family applicants rose from about 19,000 in 2018 to 34,000 in 2021, and agents were pricing flats largely by guesswork.</dd></div>
+          <div><dt>Approach</dt><dd>Combined resale transactions with primary school ballot data, then compared linear, lasso and ridge regression.</dd></div>
+          <div><dt>Result</dt><dd><strong>Ridge regression fitted best</strong>, because it handles overlapping features. Floor area was the strongest price driver, then distance to the CBD, storey and age.</dd></div>
+        </dl>
+        <ul class="tags"><li class="tag">Regression</li><li class="tag">Ridge and lasso</li><li class="tag">Feature engineering</li></ul>
+        <div class="acts"><a class="link" href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">View the code</a></div>
+      </article>
+
+      <article class="tile">
+        <img class="shot" src="images/thumbs/05.jpg" alt="Title slide for the weather and construction fatalities analysis" loading="lazy" width="520" height="305">
+        <span class="eyebrow"><span>Exploratory analysis</span></span>
+        <h3>Weather &amp; Construction Fatalities</h3>
+        <p class="summary">An analysis of whether Singapore's heat and rain are linked to deaths on construction sites.</p>
+        <dl class="facts">
+          <div><dt>Problem</dt><dd>Heat is a known hazard for construction workers and may be getting worse as the climate warms.</dd></div>
+          <div><dt>Approach</dt><dd>Joined monthly fatality figures for 2021 to 2023 with rainfall, humidity, sunshine and temperature records.</dd></div>
+          <div><dt>Result</dt><dd><strong>No strong link.</strong> Fatalities rose slightly with temperature and fell slightly with rainfall. Weather alone does not predict fatalities.</dd></div>
+        </dl>
+        <ul class="tags"><li class="tag">Pandas</li><li class="tag">NumPy</li><li class="tag">Seaborn</li><li class="tag">Matplotlib</li></ul>
+        <div class="acts"><a class="link" href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">View the code</a></div>
+      </article>
+
+    </div>
+  </div></section>
+
+  <section class="band tight" id="toolbox"><div class="wrap">
+    <span class="eyebrow">Toolbox</span>
+    <ul class="small-list">
+      <li><b>Generative AI.</b> Prompt design, persona and tone control, multi-model routing with OpenRouter, local models with Ollama.</li>
+      <li><b>Apps.</b> Python, Streamlit, web scraping, text-to-speech, image generation.</li>
+      <li><b>Data.</b> SQL, Pandas, scikit-learn, XGBoost, TensorFlow, PyTorch, NLP, visualisation.</li>
+      <li><b>Business.</b> Business analysis, workflow design, commercial management, people development.</li>
+    </ul>
+  </div></section>
+
+  <section class="band" id="about"><div class="wrap"><div class="cols" style="align-items:center">
+    <div class="c4"><img class="portrait" src="images/portrait.jpg" alt="Portrait of Clarence Mun" width="640" height="800" loading="lazy"></div>
+    <div class="c8">
+      <span class="eyebrow">About</span>
+      <h2 class="h2" style="margin:14px 0 20px;max-width:20ch">Fifteen years in business. A second career in making things.</h2>
+      <div class="prose">
+        <p>I spent more than fifteen years at Sony Electronics in Singapore, in retail operations, commercial management, recruitment and people development. Then I retrained in data science and found my way back to something I had loved as a child: making things.</p>
+        <p>The medium has changed, from paper and pencil to data, code and AI. The desire to create has not.</p>
+      </div>
+      <div class="btns"><a class="btn" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a class="btn" href="#contact">Get in touch</a></div>
+    </div>
+  </div></div></section>
+
+  <section class="band dark contact" id="contact"><div class="wrap">
+    <span class="eyebrow">Contact</span>
+    <h2 class="h2">If your data and processes could work harder, I would be glad to compare notes.</h2>
+    <p class="copyrow"><a href="mailto:clarence@mun.sg">clarence@mun.sg</a></p>
+    <div class="btns">
+      <a class="btn solid" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a>
+      <a class="btn" href="https://github.com/clarencemun">GitHub</a>
+    </div>
+  </div></section>
+
+</main>
+
+<footer class="foot"><div class="wrap">
+  <span><a class="mark" href="#top" aria-label="Clarence Mun, home">mun<i></i>sg</a> &nbsp; Clarence Mun, Singapore</span>
+  <span><a href="mailto:clarence@mun.sg">clarence@mun.sg</a> · <a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a> · <a href="https://github.com/clarencemun">GitHub</a></span>
+  <span>This site sets no cookies and uses no tracking.</span>
+</div></footer>
+
 </body>
 </html>
