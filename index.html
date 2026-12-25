@@ -63,16 +63,24 @@
     <section id="apps">
       <div class="wrap">
         <h2>Apps</h2>
-        <p class="section-intro">Generative AI apps I've designed and built. Each one runs on Streamlit and routes across large language models for reliability and cost.</p>
-        <div class="cards">
+        <p class="section-intro">Generative AI apps I've designed and built. Each one runs on Streamlit and routes across several large language models, so a rate limit or outage on one model doesn't stop the app.</p>
+        <div class="features">
 
-          <article class="card">
-            <img class="shot" src="images/thumbs/06.jpg" alt="Link-Inked app showing a generated LinkedIn comment on a news headline" loading="lazy" width="1380" height="806">
-            <div class="card-body">
+          <article class="feature">
+            <img class="shot" src="images/apps/link-inked.jpg" alt="Link-Inked opening screen with its Persona, Source and Generate steps" loading="lazy" width="1960" height="1150">
+            <div>
               <h3>Link-Inked</h3>
-              <p>Turns the day's news into ready-to-post LinkedIn comments written from any professional persona. It pulls headlines from seven news sources, removes duplicate stories, shortlists the most engaging ones, then writes a first-person take that cites the article.</p>
+              <p class="summary">Turns the day's news into ready-to-post LinkedIn comments, written in the voice of any professional persona you type in.</p>
+              <dl class="facts">
+                <dt>Why</dt>
+                <dd>Staying visible on LinkedIn means commenting on the news with a real point of view, and that takes time. Generic AI summaries don't help, because they all sound the same.</dd>
+                <dt>How it works</dt>
+                <dd>A four-step pipeline. It <strong>fetches</strong> headlines from seven sources (Google News, Bing News, Yahoo News, CNA, The Guardian, BBC and Al Jazeera) and removes the same story reported twice. It <strong>validates</strong> each article's full text in parallel, falling back to a second parser and then a Wayback Machine snapshot when a site blocks it. A model <strong>shortlists</strong> the headlines most engaging for the chosen persona, then <strong>writes</strong> a first-person post for each one that cites the article.</dd>
+                <dt>Worth noting</dt>
+                <dd>Personas are free text. A Business Analyst interrogates the numbers and a School Principal reads for human impact, so the same article gets different takes. It runs in the cloud through OpenRouter or fully offline through Ollama, and you can also paste a URL or an article instead of using headlines.</dd>
+              </dl>
               <ul class="tags">
-                <li>Streamlit</li><li>OpenRouter</li><li>Ollama</li><li>Prompt design</li><li>Web scraping</li>
+                <li>Streamlit</li><li>OpenRouter</li><li>Ollama</li><li>Prompt design</li><li>Web scraping</li><li>Fuzzy matching</li>
               </ul>
               <div class="actions">
                 <a class="btn small" href="https://linkinked.streamlit.app/">Open app</a>
@@ -80,22 +88,38 @@
             </div>
           </article>
 
-          <article class="card">
-            <div class="tile" role="img" aria-label="nocap copy"><div>✨ nocap copy<span>marketing copy, but make it gen z</span></div></div>
-            <div class="card-body">
+          <article class="feature">
+            <img class="shot" src="images/apps/nocap-copy.jpg" alt="nocap copy with a line of marketing copy pasted in and a 'give it rizz' button" loading="lazy" width="1600" height="938">
+            <div>
               <h3>nocap copy</h3>
-              <p>Paste any marketing copy and get it distilled into a punchy four-to-eight-word Gen Z tagline. Candidates are generated in parallel, near-duplicates are filtered out, and product facts are kept intact.</p>
+              <p class="summary">Paste any marketing copy and get it distilled into a punchy Gen Z tagline of four to eight words.</p>
+              <dl class="facts">
+                <dt>Why</dt>
+                <dd>Copy written for one audience rarely lands with a Gen Z one, and rewriting it by hand tends to come out either too safe or too try-hard.</dd>
+                <dt>How it works</dt>
+                <dd>Each request asks for several candidate taglines <strong>in parallel</strong>, enforces the eight-word limit, and uses fuzzy matching to drop anything too close to a tagline you've already seen. A "run it back" button regenerates up to twice, then the app cheerfully refuses.</dd>
+                <dt>Worth noting</dt>
+                <dd>The prompt keeps product facts intact and forbids invented claims. Requests rotate round-robin across free models, with a paid model as the last resort, so no single model gets rate-limited.</dd>
+              </dl>
               <ul class="tags">
                 <li>Streamlit</li><li>OpenRouter</li><li>Prompt design</li><li>Fuzzy matching</li>
               </ul>
             </div>
           </article>
 
-          <article class="card">
+          <article class="feature">
             <img class="shot" src="images/thumbs/01.jpg" alt="TaleR Swift storytelling app" loading="lazy" width="1040" height="610">
-            <div class="card-body">
+            <div>
               <h3>TaleR Swift</h3>
-              <p>A storytelling app for children. It writes stories in English, Chinese or Malay across a range of genres, illustrates them and reads them aloud. Generate a random tale in one click or tailor the characters, setting and moral.</p>
+              <p class="summary">A storytelling app that writes, illustrates and narrates children's stories in English, Chinese or Malay.</p>
+              <dl class="facts">
+                <dt>Why</dt>
+                <dd>Parents and teachers want fresh stories pitched at the right age, in the language spoken at home, without having to write them.</dd>
+                <dt>How it works</dt>
+                <dd>Two modes. <strong>TaleR Swift</strong> builds a story in one click from a random setting, conflict and resolution, with an optional genre and main character. <strong>TaleR-Made</strong> lets you set every element yourself, including the moral, the child's age and the story length. Either way the story can be illustrated and read aloud.</dd>
+                <dt>Worth noting</dt>
+                <dd>This began as my General Assembly capstone on GPT-4o and DALL·E 3. I've since rebuilt it on open models served through OpenRouter, with fallbacks if one is unavailable.</dd>
+              </dl>
               <ul class="tags">
                 <li>Streamlit</li><li>OpenRouter</li><li>Image generation</li><li>gTTS</li>
               </ul>
@@ -113,56 +137,88 @@
     <section id="projects">
       <div class="wrap">
         <h2>Data science projects</h2>
-        <p class="section-intro">Earlier work from General Assembly's Data Science Immersive, covering analysis, classical machine learning, NLP and deep learning.</p>
-        <div class="work">
+        <p class="section-intro">Earlier work from General Assembly's Data Science Immersive, covering analysis, classical machine learning, NLP and neural networks.</p>
+        <div class="cards">
 
-          <article>
-            <img src="images/thumbs/02.jpg" alt="" loading="lazy" width="150" height="112">
-            <div>
-              <h3>Diabetes Predictor</h3>
-              <p>Identifies Singaporeans at high risk of diabetes for early intervention, and suggests healthier food choices.</p>
-              <p class="meta">TensorFlow, SVM, neural networks, XGBoost</p>
+          <article class="card">
+            <img class="shot" src="images/thumbs/02.jpg" alt="My Health App diabetes risk assessment screen" loading="lazy" width="1040" height="610">
+            <div class="card-body">
+              <h3>Diabetes Predictor <span class="badge">Team project</span></h3>
+              <p class="summary">A risk-assessment app that flags people likely to develop diabetes, and suggests healthier everyday food choices.</p>
+              <dl class="facts">
+                <dt>Problem</dt>
+                <dd>About one in three Singaporeans has a lifetime risk of diabetes, according to the Ministry of Health. Catching it early matters more than catching it perfectly.</dd>
+                <dt>Approach</dt>
+                <dd>Trained seven classifiers on 70,692 balanced survey responses with 21 health indicators, and chose the model on sensitivity, because a missed case costs more than a false alarm.</dd>
+                <dt>Result</dt>
+                <dd>A tuned neural network reached <strong>75% accuracy and 0.81 sensitivity</strong>. We also found precision falls sharply on unbalanced, real-world data, so it works as a screening prompt and not a diagnosis.</dd>
+              </dl>
+              <ul class="tags"><li>scikit-learn</li><li>Neural network</li><li>XGBoost</li><li>SVM</li><li>Streamlit</li></ul>
               <div class="links">
-                <a href="https://myhealthapp.streamlit.app/">App</a>
-                <a href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">Code</a>
+                <a href="https://myhealthapp.streamlit.app/">Open app</a>
+                <a href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View code</a>
               </div>
             </div>
           </article>
 
-          <article>
-            <img src="images/thumbs/03.jpg" alt="" loading="lazy" width="150" height="112">
-            <div>
-              <h3>Data-Driven Marketing: Omega Watches</h3>
-              <p>Uses NLP to test how well taglines and slogans fit a brand, so marketing copy can be judged objectively.</p>
-              <p class="meta">Random Forest, Naive Bayes, web scraping</p>
+          <article class="card">
+            <img class="shot" src="images/thumbs/03.jpg" alt="Marketing with Data title slide for the OMEGA project" loading="lazy" width="532" height="305">
+            <div class="card-body">
+              <h3>Data-Driven Marketing: OMEGA <span class="badge">Team project</span></h3>
+              <p class="summary">A tool that scores how closely a tagline matches the language OMEGA's own customers use.</p>
+              <dl class="facts">
+                <dt>Problem</dt>
+                <dd>Cartier overtook OMEGA as the number two Swiss watch brand in 2020. Ad copy is still judged by opinion, with no way to measure it before publishing.</dd>
+                <dt>Approach</dt>
+                <dd>Scraped 14,000 forum posts for each brand from a watch enthusiast site, then compared two text vectorisers across three classifiers.</dd>
+                <dt>Result</dt>
+                <dd>Count vectorisation with Naive Bayes gave <strong>84% test accuracy and 0.86 sensitivity</strong> in about two seconds. OMEGA owners talk about bracelets, straps and servicing, while Cartier owners mostly name models.</dd>
+              </dl>
+              <ul class="tags"><li>NLP</li><li>Naive Bayes</li><li>Random Forest</li><li>Web scraping</li><li>Streamlit</li></ul>
               <div class="links">
-                <a href="https://omegaproofmaster.streamlit.app/">App</a>
-                <a href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">Code</a>
+                <a href="https://omegaproofmaster.streamlit.app/">Open app</a>
+                <a href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">View code</a>
               </div>
             </div>
           </article>
 
-          <article>
-            <img src="images/thumbs/04.jpg" alt="" loading="lazy" width="150" height="112">
-            <div>
-              <h3>HDB Resale Price Predictor</h3>
-              <p>Estimates HDB resale values and helps families find flats near their preferred primary schools.</p>
-              <p class="meta">Linear regression, GridSearchCV</p>
+          <article class="card">
+            <img class="shot" src="images/thumbs/04.jpg" alt="HDB resale price predictor app" loading="lazy" width="1040" height="610">
+            <div class="card-body">
+              <h3>HDB Resale Price Predictor <span class="badge">Team project</span></h3>
+              <p class="summary">A price estimator for families who need a resale flat near a preferred primary school.</p>
+              <dl class="facts">
+                <dt>Problem</dt>
+                <dd>First-time family applicants rose from about 19,000 in 2018 to 34,000 in 2021, and property agents were pricing flats largely by guesswork.</dd>
+                <dt>Approach</dt>
+                <dd>Combined resale transactions with primary school ballot data, adding features such as distance to the CBD and to the three nearest schools. Compared linear, lasso and ridge regression.</dd>
+                <dt>Result</dt>
+                <dd><strong>Ridge regression fitted best</strong>, because it handles overlapping features such as flat type and floor area. Floor area was the strongest price driver, followed by distance to the CBD, storey and age.</dd>
+              </dl>
+              <ul class="tags"><li>Regression</li><li>Ridge and lasso</li><li>Feature engineering</li><li>Streamlit</li></ul>
               <div class="links">
-                <a href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/">App</a>
-                <a href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">Code</a>
+                <a href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/">Open app</a>
+                <a href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">View code</a>
               </div>
             </div>
           </article>
 
-          <article>
-            <img src="images/thumbs/05.jpg" alt="" loading="lazy" width="150" height="112">
-            <div>
+          <article class="card">
+            <img class="shot" src="images/thumbs/05.jpg" alt="Title slide for the weather and construction fatalities analysis" loading="lazy" width="520" height="305">
+            <div class="card-body">
               <h3>Weather &amp; Construction Fatalities</h3>
-              <p>Explores how heat and other weather conditions relate to deaths among construction workers.</p>
-              <p class="meta">Pandas, NumPy, Seaborn, Matplotlib</p>
+              <p class="summary">An analysis of whether Singapore's heat and rain are linked to deaths on construction sites.</p>
+              <dl class="facts">
+                <dt>Problem</dt>
+                <dd>Heat is a known hazard for construction workers and may be getting worse as the climate warms.</dd>
+                <dt>Approach</dt>
+                <dd>Joined monthly workplace fatality figures for 2021 to 2023 with rainfall, humidity, sunshine and temperature records, then tested the correlations.</dd>
+                <dt>Result</dt>
+                <dd><strong>No strong link.</strong> Fatalities rose slightly with mean temperature and fell slightly with total rainfall, probably because work slows in heavy rain. Weather alone doesn't predict fatalities.</dd>
+              </dl>
+              <ul class="tags"><li>Pandas</li><li>NumPy</li><li>Seaborn</li><li>Matplotlib</li></ul>
               <div class="links">
-                <a href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">Code</a>
+                <a href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">View code</a>
               </div>
             </div>
           </article>
