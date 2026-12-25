@@ -66,6 +66,7 @@ section.band.tight { padding: clamp(36px, 5vw, 72px) 0; }
 /* Hero */
 .hero { padding: clamp(40px, 7vw, 96px) 0 clamp(28px, 4vw, 56px); }
 .hero h1 { max-width: 13ch; margin: 18px 0 22px; }
+@media (max-width: 860px) { .hero .c4 { order: -1; } .hero .portrait { max-width: 160px; aspect-ratio: 1; border-radius: 50%; object-position: center 20%; margin-bottom: 8px; } }
 
 /* Three things */
 .three { display: grid; grid-template-columns: repeat(3, 1fr); border-top: 1px solid var(--line); }
@@ -121,7 +122,6 @@ section.band.tight { padding: clamp(36px, 5vw, 72px) 0; }
 
 /* About */
 .portrait { border-radius: var(--r); aspect-ratio: 4 / 5; object-fit: cover; width: 100%; background: var(--paper-2); }
-@media (max-width: 860px) { .portrait { max-width: 300px; } }
 
 /* Toolbox */
 .small-list { columns: 2; column-gap: 40px; padding: 0; margin: 18px 0 0; list-style: none; border-top: 1px solid var(--line); }
