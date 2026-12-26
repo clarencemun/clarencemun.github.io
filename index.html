@@ -130,62 +130,62 @@
   <section class="band" id="projects"><div class="wrap">
     <span class="eyebrow">Data science projects</span>
     <h2 class="h2" style="margin:14px 0 0;max-width:20ch">Where the second career started.</h2>
-    <p class="lede" style="margin-top:18px;max-width:52ch">Four projects from General Assembly's Data Science Immersive. Each sets out the problem, the approach and what the numbers said, including when they said "not much".</p>
+    <p class="lede" style="margin-top:18px;max-width:54ch">Four projects that began at General Assembly's Data Science Immersive in 2024. I have since rebuilt each one from scratch, and each says plainly what the numbers show, including when they show "not much".</p>
     <div class="index-grid">
 
       <article class="tile">
-        <img class="shot" src="images/thumbs/02.jpg" alt="My Health App diabetes risk assessment screen" loading="lazy" width="1040" height="610">
-        <span class="eyebrow"><span>Classification</span><span>Team project</span></span>
-        <h3>Diabetes Predictor</h3>
-        <p class="summary">A risk-assessment app that flags people likely to develop diabetes, and suggests healthier everyday food choices.</p>
+        <img class="shot" src="images/projects/diabetes.jpg" alt="Diabetes screening app showing an estimated probability of 24% against a survey average of 14%" loading="lazy" width="1400" height="821">
+        <span class="eyebrow"><span>Screening model</span><span>Rebuilt 2026</span></span>
+        <h3>Screening for diabetes from a questionnaire</h3>
+        <p class="summary">Estimates, from sixteen questions a person can answer about themselves, how likely it is that they have diabetes.</p>
         <dl class="facts">
-          <div><dt>Problem</dt><dd>About one in three Singaporeans has a lifetime risk of diabetes, according to the Ministry of Health.</dd></div>
-          <div><dt>Approach</dt><dd>Trained seven classifiers on 70,692 balanced survey responses, and chose on sensitivity, because a missed case costs more than a false alarm.</dd></div>
-          <div><dt>Result</dt><dd>A tuned neural network reached <strong>75% accuracy and 0.81 sensitivity</strong>. Precision falls sharply on unbalanced, real-world data, so it is a screening prompt and not a diagnosis.</dd></div>
+          <div><dt>Problem</dt><dd>Deciding who should be offered a blood test, using only what people can report about themselves.</dd></div>
+          <div><dt>Approach</dt><dd>Logistic regression trained on 253,680 survey responses at the real 14% prevalence, compared against gradient-boosted trees and a pen-and-paper points score.</dd></div>
+          <div><dt>Result</dt><dd>On 50,736 people it had not seen, it <strong>flags four in five of those with diabetes</strong> (AUC 0.82). Only 3 in 10 people flagged have it, so it is a filter, not a diagnosis, and it catches far fewer cases in adults under 45.</dd></div>
         </dl>
-        <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">Neural network</li><li class="tag">XGBoost</li><li class="tag">SVM</li></ul>
+        <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">Logistic regression</li><li class="tag">Calibration</li><li class="tag">Streamlit</li></ul>
         <div class="acts"><a class="link" href="https://myhealthapp.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View the code</a></div>
       </article>
 
       <article class="tile">
-        <img class="shot" src="images/thumbs/03.jpg" alt="Marketing with Data title slide for the OMEGA project" loading="lazy" width="532" height="305">
-        <span class="eyebrow"><span>Natural language processing</span><span>Team project</span></span>
-        <h3>Data-Driven Marketing: OMEGA</h3>
-        <p class="summary">A tool that scores how closely a tagline matches the language OMEGA's own customers use.</p>
+        <img class="shot" src="images/projects/omega.jpg" alt="Copy check app scoring a draft tagline against the words Omega and Cartier owners use" loading="lazy" width="1400" height="821">
+        <span class="eyebrow"><span>Voice of customer</span><span>Rebuilt 2026</span></span>
+        <h3>What Omega and Cartier owners talk about</h3>
+        <p class="summary">An analysis of about 25,000 watch-forum posts, to show which themes Omega's copy should lean into and which belong to Cartier.</p>
         <dl class="facts">
-          <div><dt>Problem</dt><dd>Cartier overtook OMEGA as the number two Swiss watch brand in 2020, and ad copy was still judged by opinion.</dd></div>
-          <div><dt>Approach</dt><dd>Scraped 14,000 forum posts for each brand, then compared two text vectorisers across three classifiers.</dd></div>
-          <div><dt>Result</dt><dd>Count vectorisation with Naive Bayes gave <strong>84% test accuracy and 0.86 sensitivity</strong>. OMEGA owners talk about bracelets, straps and servicing. Cartier owners mostly name models.</dd></div>
+          <div><dt>Problem</dt><dd>Cartier overtook Omega as the number two Swiss watch brand in 2020, and ad copy was still judged by opinion.</dd></div>
+          <div><dt>Approach</dt><dd>Compared the two owner communities' vocabulary, themes and sentiment with brand and model names removed, and built an app that checks a draft line against owner language.</dd></div>
+          <div><dt>Result</dt><dd><strong>Omega owners talk about wearing and maintaining a tool; Cartier owners about choosing an object.</strong> A brand classifier scores 85%, but only 73% once product names are hidden, so the gap is real but moderate.</dd></div>
         </dl>
-        <ul class="tags"><li class="tag">NLP</li><li class="tag">Naive Bayes</li><li class="tag">Random Forest</li><li class="tag">Web scraping</li></ul>
+        <ul class="tags"><li class="tag">NLP</li><li class="tag">Sentiment</li><li class="tag">Topic analysis</li><li class="tag">Streamlit</li></ul>
         <div class="acts"><a class="link" href="https://omegaproofmaster.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">View the code</a></div>
       </article>
 
       <article class="tile">
-        <img class="shot" src="images/thumbs/04.jpg" alt="HDB resale price predictor app" loading="lazy" width="1040" height="610">
-        <span class="eyebrow"><span>Regression</span><span>Team project</span></span>
-        <h3>HDB Resale Price Predictor</h3>
-        <p class="summary">A price estimator for families who need a resale flat near a preferred primary school.</p>
+        <img class="shot" src="images/projects/hdb.jpg" alt="HDB resale valuer estimating a 4-room flat at $925,000 with a chart of past sales in the block" loading="lazy" width="1400" height="821">
+        <span class="eyebrow"><span>Valuation</span><span>Rebuilt 2026</span></span>
+        <h3>HDB resale valuer for families</h3>
+        <p class="summary">What is a resale flat worth, and does it cost more to live within reach of a popular primary school?</p>
         <dl class="facts">
-          <div><dt>Problem</dt><dd>First-time family applicants rose from about 19,000 in 2018 to 34,000 in 2021, and agents were pricing flats largely by guesswork.</dd></div>
-          <div><dt>Approach</dt><dd>Combined resale transactions with primary school ballot data, then compared linear, lasso and ridge regression.</dd></div>
-          <div><dt>Result</dt><dd><strong>Ridge regression fitted best</strong>, because it handles overlapping features. Floor area was the strongest price driver, then distance to the CBD, storey and age.</dd></div>
+          <div><dt>Problem</dt><dd>Families buying near a preferred primary school need a fair price, and want to know whether the school adds to it.</dd></div>
+          <div><dt>Approach</dt><dd>Trained on 328,044 resale transactions from 2012 to 2026, and scored only on later sales the model had not seen. The school question compares flats just inside and just outside the 1 km priority line.</dd></div>
+          <div><dt>Result</dt><dd><strong>A flat can typically be valued to within 3%</strong>, against 8.9% for a town median worked out by hand. Flats just inside the 1 km line of a popular school do not sell for more.</dd></div>
         </dl>
-        <ul class="tags"><li class="tag">Regression</li><li class="tag">Ridge and lasso</li><li class="tag">Feature engineering</li></ul>
+        <ul class="tags"><li class="tag">LightGBM</li><li class="tag">Backtesting</li><li class="tag">Geospatial</li><li class="tag">Streamlit</li></ul>
         <div class="acts"><a class="link" href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">View the code</a></div>
       </article>
 
       <article class="tile">
-        <img class="shot" src="images/thumbs/05.jpg" alt="Title slide for the weather and construction fatalities analysis" loading="lazy" width="520" height="305">
-        <span class="eyebrow"><span>Exploratory analysis</span></span>
-        <h3>Weather &amp; Construction Fatalities</h3>
-        <p class="summary">An analysis of whether Singapore's heat and rain are linked to deaths on construction sites.</p>
+        <img class="shot" src="images/projects/weather.jpg" alt="Chart of odds ratios for a fatal workplace incident by weather measure, with every interval crossing 1" loading="lazy" width="1400" height="821">
+        <span class="eyebrow"><span>Statistical study</span><span>Rebuilt 2026</span></span>
+        <h3>Weather and workplace deaths</h3>
+        <p class="summary">Are workplace deaths in Singapore more likely on hotter or wetter days?</p>
         <dl class="facts">
-          <div><dt>Problem</dt><dd>Heat is a known hazard for construction workers and may be getting worse as the climate warms.</dd></div>
-          <div><dt>Approach</dt><dd>Joined monthly fatality figures for 2021 to 2023 with rainfall, humidity, sunshine and temperature records.</dd></div>
-          <div><dt>Result</dt><dd><strong>No strong link.</strong> Fatalities rose slightly with temperature and fell slightly with rainfall. Weather alone does not predict fatalities.</dd></div>
+          <div><dt>Problem</dt><dd>Heat stress is a recognised hazard for outdoor workers, and Singapore is getting hotter.</dd></div>
+          <div><dt>Approach</dt><dd>A case-crossover study of 93 fatal incidents from 2021 to mid-2023: the weather on each incident day is compared with the same weekdays in the same month.</dd></div>
+          <div><dt>Result</dt><dd><strong>No link can be shown.</strong> Incident days were no hotter or wetter than comparable days. The sample is small, so a large effect is unlikely but a modest one cannot be ruled out.</dd></div>
         </dl>
-        <ul class="tags"><li class="tag">Pandas</li><li class="tag">NumPy</li><li class="tag">Seaborn</li><li class="tag">Matplotlib</li></ul>
+        <ul class="tags"><li class="tag">Case-crossover</li><li class="tag">Conditional logistic regression</li><li class="tag">Power analysis</li></ul>
         <div class="acts"><a class="link" href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">View the code</a></div>
       </article>
 
