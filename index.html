@@ -4,16 +4,16 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Clarence Mun · Messy data in. Working tools out.</title>
-  <meta name="description" content="Clarence Mun is a Singapore-based business analyst, AI pragmatist and rapid prototypist. Generative AI apps and data science projects on GitHub.">
+  <meta name="description" content="Clarence Mun is a Singapore-based business analyst, AI pragmatist and rapid prototypist. Interactive dashboards, operational tools, AI apps and data science projects.">
   <meta name="author" content="Clarence Mun">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Clarence Mun · Messy data in. Working tools out.">
   <meta property="og:description" content="Business analyst, AI pragmatist and rapid prototypist in Singapore. Apps and data science projects.">
-  <meta property="og:url" content="https://clarencemun.github.io/">
+
   <meta property="og:image" content="https://clarencemun.github.io/images/og.png">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
-  <link rel="stylesheet" href="style.css">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="github.css"><link rel="stylesheet" href="blend.css">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -21,9 +21,9 @@
 <header class="top"><div class="wrap">
   <a class="mark" href="#top" aria-label="Clarence Mun, home">mun<i></i>sg</a>
   <nav class="nav" aria-label="Sections">
-    <a href="#apps">Apps</a>
+    <a href="#showcases">Work</a><a href="#apps">Apps</a>
     <a href="#projects">Projects</a>
-    <a class="optional" href="#approach">Approach</a>
+    <a class="optional" href="#lab">Lab</a>
     <a href="#about">About</a>
     <a href="#contact">Contact</a>
   </nav>
@@ -31,13 +31,13 @@
 
 <main id="main">
 
-  <section class="hero" id="top"><div class="wrap"><div class="cols" style="align-items:center">
+  <section class="opening" id="top"><div class="wrap"><div class="cols" style="align-items:center">
     <div class="c8">
       <span class="eyebrow">Clarence Mun · Singapore</span>
       <h1 class="display">Messy data in. Working tools out.</h1>
       <p class="lede">I am a business analyst, AI pragmatist and rapid prototypist. I help Singapore SMEs make sense of their data, simplify the work around it and turn ideas into tools people use every day.</p>
       <div class="btns">
-        <a class="btn solid" href="#apps">See the apps</a>
+        <a class="btn solid" href="#showcases">Explore the work</a>
         <a class="btn" href="https://github.com/clarencemun">GitHub</a>
         <a class="btn" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a>
       </div>
@@ -45,194 +45,42 @@
     <div class="c4"><img class="portrait" src="images/portrait.jpg" alt="Portrait of Clarence Mun" width="640" height="800"></div>
   </div></div></section>
 
-  <section class="band tight"><div class="wrap"><div class="three">
-    <div><h3>Make sense of messy data</h3><p>Fragmented spreadsheets and exports become structured, checked information that management can rely on.</p></div>
-    <div><h3>Simplify workflows</h3><p>I look at how the work is really done, remove the re-keying and the guesswork, and leave people with fewer steps.</p></div>
-    <div><h3>Turn ideas into working tools</h3><p>From first sketch to something in daily use, built quickly with AI and tested against real conditions.</p></div>
-  </div></div></section>
-
-  <section class="band" id="apps"><div class="wrap">
-    <span class="eyebrow">Apps</span>
-    <h2 class="h2" style="margin:14px 0 28px;max-width:18ch">Three generative AI apps, built end to end.</h2>
-
-    <article class="work-row">
-      <div class="txt">
-        <span class="eyebrow">Content and professional writing</span>
-        <h3>Link-Inked</h3>
-        <p class="summary">Turns the day's news into ready-to-post LinkedIn comments, written in the voice of any professional persona you type in.</p>
-        <dl class="facts">
+  <section id="showcases"><small>Interactive showcases</small><h2>Step inside the work.</h2><p class="intro">Five working models built with fictional data. Explore at your own pace or follow a suggested investigation.</p><div class="gallery"><a href="analytics.html" style="--accent:#1464df"><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M4 31V19M14 31V10M24 31V23M34 31V4"/></svg><div><small>Business intelligence</small><h3>Can you trust the headline?</h3><p>Explore 42 months of sales, investigate marketing returns and break a reporting pipeline.</p></div><b>Open ↗</b></a><a href="production.html" style="--accent:#007e72"><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M3 4H12M3 4V13M36 4H27M36 4V13M3 35H12M3 35V26M36 35H27M36 35V26M11 12V27M18 12V27M23 12V27M29 12V27"/></svg><div><small>FlowLedger</small><h3>Follow a batch through production.</h3><p>Check a missing piece, resolve a quality hold and reprint its label without adding stock.</p></div><b>Open ↗</b></a><a href="field.html" style="--accent:#5550bd"><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M6 19L15 28L34 7M6 32H34"/></svg><div><small>SiteRounds</small><h3>See both sides of an inspection.</h3><p>Move between the worker, supervisor and client views of the same shift.</p></div><b>Open ↗</b></a><a href="people.html" style="--accent:#a54623"><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 34Q6 15 20 20Q34 15 35 34M27 10A7 7 0 1 1 13 10A7 7 0 1 1 27 10"/></svg><div><small>PeopleLedger</small><h3>Find the gaps in a staff record.</h3><p>Reconstruct leave balances, check renewal deadlines and preview a pay revision.</p></div><b>Open ↗</b></a><a href="market.html" style="--accent:#165495"><svg width="42" height="42" viewBox="0 0 40 40" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><path d="M5 6H34V33H5ZM12 13H27M12 20H27M12 27H19"/></svg><div><small>DecisionBrief</small><h3>From a price card to a decision.</h3><p>Compare like-for-like quotes and separate evidence from speculation in a weekly brief.</p></div><b>Open ↗</b></a></div></section><section id="apps"><small>Generative AI</small><h2>Three ways to write.</h2><div class="shelf"><article><img src="images/apps/link-inked.jpg" alt="Link-Inked writing studio with a Create a post panel on the left and a Your drafts panel on the right" loading="lazy" width="1950" height="1145"><div><h3>Link-Inked</h3><p>Choose a professional perspective and turn the day’s news into an editable LinkedIn draft.</p><div class="out"><a class="link" href="https://linkinked.streamlit.app/">Open the app</a></div><details><summary>Behind the project</summary><dl class="facts">
           <div><dt>The problem</dt><dd>Staying visible on LinkedIn means commenting on the news with a real point of view, and that takes time. Generic AI summaries don't help, because they all sound the same.</dd></div>
           <div><dt>How it works</dt><dd>A four-step pipeline. It <strong>fetches</strong> headlines from seven news sources and removes the same story reported twice. It <strong>validates</strong> each article's full text in parallel, falling back to a second parser and then a Wayback Machine snapshot when a site blocks it. A model <strong>shortlists</strong> the headlines most engaging for the chosen persona, then <strong>writes</strong> a first-person post for each one that cites the article.</dd></div>
           <div><dt>Decisions</dt><dd>Personas are free text, so a Business Analyst interrogates the numbers while a School Principal reads for human impact. Each post lands in an editor beside the form, ready to refine, copy or download. It runs in the cloud through OpenRouter or fully offline through Ollama.</dd></div>
-        </dl>
-        <ul class="tags"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Ollama</li><li class="tag">Web scraping</li><li class="tag">Fuzzy matching</li></ul>
-        <div class="acts"><a class="link" href="https://linkinked.streamlit.app/">Open the app</a></div>
-      </div>
-      <div class="vig">
-        <div class="cap"><span>Link-Inked</span><span>Opening screen</span></div>
-        <img src="images/apps/link-inked.jpg" alt="Link-Inked writing studio with a Create a post panel on the left and a Your drafts panel on the right" loading="lazy" width="1950" height="1145">
-      </div>
-    </article>
-
-    <article class="work-row">
-      <div class="txt">
-        <span class="eyebrow">Marketing copy</span>
-        <h3>nocap copy</h3>
-        <p class="summary">Paste any marketing copy and get it distilled into a punchy Gen Z tagline of four to eight words, with a plain-English translation.</p>
-        <dl class="facts">
+        </dl></details></div></article><article><img src="images/apps/nocap-copy.jpg" alt="nocap copy home screen with example copy pasted in, a slang-level control and a give it rizz button" loading="lazy" width="1888" height="1107"><div><h3>nocap copy</h3><p>Give a campaign line a Gen Z rewrite. Dial up the slang and see the plain English alongside it.</p><div class="out"><a class="link" href="https://nocapcopy.streamlit.app/">Open the app</a></div><details><summary>Behind the project</summary><dl class="facts">
           <div><dt>The problem</dt><dd>Copy written for one audience rarely lands with a Gen Z one, and rewriting it by hand tends to come out either too safe or too try-hard.</dd></div>
           <div><dt>How it works</dt><dd>Pick how hard to lean into the slang: <strong>lowkey</strong>, <strong>mid</strong> or <strong>unhinged</strong>. Each tagline comes back with a one-line translation for anyone who doesn't speak Gen Z. A "run it back" button regenerates up to twice, keeps the earlier takes on screen, and then the app cheerfully refuses.</dd></div>
           <div><dt>Decisions</dt><dd>The prompt keeps product facts intact and forbids invented claims. Each new take is told what was already shown, and fuzzy matching catches near-repeats. A paid model answers in a single request, with free models as backup.</dd></div>
-        </dl>
-        <ul class="tags"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Prompt design</li><li class="tag">Fuzzy matching</li></ul>
-        <div class="acts"><a class="link" href="https://nocapcopy.streamlit.app/">Open the app</a></div>
-      </div>
-      <div class="vig">
-        <div class="cap"><span>nocap copy</span><span>Opening screen</span></div>
-        <img src="images/apps/nocap-copy.jpg" alt="nocap copy home screen with example copy pasted in, a slang-level control and a give it rizz button" loading="lazy" width="1888" height="1107">
-      </div>
-    </article>
-
-    <article class="work-row">
-      <div class="txt">
-        <span class="eyebrow">Storytelling for children</span>
-        <h3>TaleR Swift</h3>
-        <p class="summary">Writes, illustrates and narrates children's stories in English, Chinese or Malay.</p>
-        <dl class="facts">
+        </dl></details></div></article><article><img src="images/apps/taler-swift.jpg" alt="TaleR Swift home screen with a colourful logo and choices for language, story length and the child's age" loading="lazy" width="1880" height="1102"><div><h3>TaleR Swift</h3><p>Create an illustrated story with narration in English, Chinese or Malay.</p><div class="out"><a class="link" href="https://talerswift.streamlit.app/">Open the app</a></div><details><summary>Behind the project</summary><dl class="facts">
           <div><dt>The problem</dt><dd>Parents and teachers want fresh stories pitched at the right age, in the language spoken at home, without having to write them.</dd></div>
           <div><dt>How it works</dt><dd>Two ways in. <strong>Surprise me</strong> builds a story in one tap. <strong>Make my own</strong> lets a child choose the hero, the setting, what goes wrong, the ending and the lesson. The story appears word by word as it is written, with print sized to the child's age, a painted cover and a voice to read it aloud.</dd></div>
           <div><dt>Decisions</dt><dd>This began as my General Assembly capstone on GPT-4o and DALL·E 3. I have since redesigned it for children to use themselves, moved it to Qwen3 Next 80B through OpenRouter, and made the cover and narration run while the story is still being written.</dd></div>
-        </dl>
-        <ul class="tags"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Streaming</li><li class="tag">Image generation</li><li class="tag">gTTS</li></ul>
-        <div class="acts"><a class="link" href="https://talerswift.streamlit.app/">Open the app</a></div>
-      </div>
-      <div class="vig">
-        <div class="cap"><span>TaleR Swift</span><span>Home screen</span></div>
-        <img src="images/apps/taler-swift.jpg" alt="TaleR Swift home screen with a colourful logo and choices for language, story length and the child's age" loading="lazy" width="1880" height="1102">
-      </div>
-    </article>
-    <hr class="rule">
-  </div></section>
-
-  <section class="band dark" id="approach"><div class="wrap"><div class="cols">
-    <div class="c6"><span class="eyebrow">A working principle</span><p class="statement" style="margin-top:18px">AI is an option, <em>not</em> a prerequisite.</p></div>
-    <div class="c6">
-      <div class="prose"><p>I use AI every day. It writes much of my code and shortens the distance between an idea and a working tool. It does not supply the business rules, the testing or the scepticism. Those are my job.</p><p><strong>Some things I have advised against:</strong></p></div>
-      <ul class="declined">
-        <li><b>An enterprise system</b><span>It would have duplicated three tools already in use and needed an owner the business did not have.</span></li>
-        <li><b>A radio-tag programme</b><span>Barcodes and a small in-house tool met the need.</span></li>
-        <li><b>An AI calling agent</b><span>For a handful of calls a day, a person can make the calls.</span></li>
-        <li><b>Scoring drivers on idling</b><span>The data behind it turned out to be wrong.</span></li>
-      </ul>
-    </div>
-  </div></div></section>
-
-  <section class="band" id="projects"><div class="wrap">
-    <span class="eyebrow">Data science projects</span>
-    <h2 class="h2" style="margin:14px 0 0;max-width:20ch">Where the second career started.</h2>
-    <p class="lede" style="margin-top:18px;max-width:54ch">Four projects that began at General Assembly's Data Science Immersive in 2024. I have since rebuilt each one from scratch, and each says plainly what the numbers show, including when they show "not much".</p>
-    <div class="index-grid">
-
-      <article class="tile">
-        <img class="shot" src="images/projects/diabetes.jpg" alt="Diabetes screening app showing an estimated probability of 24% against a survey average of 14%" loading="lazy" width="1400" height="821">
-        <span class="eyebrow"><span>Screening model</span><span>Rebuilt 2026</span></span>
-        <h3>Screening for diabetes from a questionnaire</h3>
-        <p class="summary">Estimates, from sixteen questions a person can answer about themselves, how likely it is that they have diabetes.</p>
-        <dl class="facts">
+        </dl></details></div></article></div></section><section id="work"><small>Selected work</small><h2>Inside the decisions.</h2><div class="features">
+<button data-id="0"><div class="visual report"><div class="window"><b>Morning overview</b><span>Sample data</span><hr>Orders this week<strong>248</strong><svg viewBox="0 0 360 90" aria-hidden="true"><defs><linearGradient id="area" x2="0" y2="1"><stop stop-color="#408bff" stop-opacity=".45"/><stop offset="1" stop-color="#408bff" stop-opacity="0"/></linearGradient></defs><path d="M0 74L48 59 96 66 151 31 195 43 269 14 310 25 360 5V90H0Z" fill="url(#area)"/><path d="M0 74L48 59 96 66 151 31 195 43 269 14 310 25 360 5" fill="none" stroke="#2678ee" stroke-width="4"/></svg></div></div><div class="caption"><small>Data engineering</small><h3>Can we trust the morning figures?</h3><p>How a move to BigQuery uncovered missing invoices.</p><em>Explore case & demo ↗</em></div></button>
+<button data-id="1"><div class="visual tracking"><div class="ticket"><b>Order #1048</b><span>Sample</span><hr><div class="code"></div><div class="steps">Intake <mark>3</mark> Pressing <mark>3</mark> Packing <mark>2</mark></div></div></div><div class="caption"><small>Operational systems</small><h3>Three pieces in. Two ready.</h3><p>Tracing a missing garment across production stations.</p><em>Explore case & demo ↗</em></div></button>
+<button data-id="5"><div class="visual fuel"><div class="gauge"><div>Sample fuel cost<strong>S$1,100</strong></div></div></div><div class="caption"><small>Business judgement</small><h3>When the tracker got it wrong.</h3><p>Why I withdrew my initial finding about driver behaviour.</p><em>Explore case & demo ↗</em></div></button></div></section>
+<div class="band"><section id="lab"><small>Interactive lab</small><h2>Take the controls.</h2><p class="intro">Explore a decision from each project. The examples use fictional records and simplified rules. Everything runs in your browser.</p>
+<div class="switcher"><button id="prevLab" aria-label="Previous demonstration">‹</button><select id="picker" aria-label="Choose a project demonstration"></select><button id="nextLab" aria-label="Next demonstration">›</button></div>
+<div class="bench"><div class="brief"><small id="track"></small><h3 id="task"></h3><p id="brief"></p><div id="controls"></div><div class="actions"><button id="resetLab">↺ &nbsp; Reset</button><button id="readLab">Read case ↗</button></div></div>
+<div class="output"><div class="sheet"><div class="sheethead"><b id="screen"></b><span>Sample data</span></div><div id="display" aria-live="polite"></div></div></div></div></section></div>
+<section id="projects"><small>Data science</small><h2>Four questions worth asking.</h2><div class="shelf"><article><img class="shot" src="images/projects/diabetes.jpg" alt="Diabetes screening app showing an estimated probability of 24% against a survey average of 14%" loading="lazy" width="1400" height="821"><div><h3>Diabetes screening</h3><p>Explore a screening model built around 16 questions. For demonstration only.</p><div class="out"><a class="link" href="https://myhealthapp.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View the code</a></div><details><summary>Behind the project</summary><dl class="facts">
           <div><dt>Problem</dt><dd>Deciding who should be offered a blood test, using only what people can report about themselves.</dd></div>
           <div><dt>Approach</dt><dd>Logistic regression trained on 253,680 survey responses at the real 14% prevalence, compared against gradient-boosted trees and a pen-and-paper points score.</dd></div>
           <div><dt>Result</dt><dd>On 50,736 people it had not seen, it <strong>flags four in five of those with diabetes</strong> (AUC 0.82). Only 3 in 10 people flagged have it, so it is a filter, not a diagnosis, and it catches far fewer cases in adults under 45.</dd></div>
-        </dl>
-        <ul class="tags"><li class="tag">scikit-learn</li><li class="tag">Logistic regression</li><li class="tag">Calibration</li><li class="tag">Streamlit</li></ul>
-        <div class="acts"><a class="link" href="https://myhealthapp.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View the code</a></div>
-      </article>
-
-      <article class="tile">
-        <img class="shot" src="images/projects/omega.jpg" alt="Copy check app scoring a draft tagline against the words Omega and Cartier owners use" loading="lazy" width="1400" height="821">
-        <span class="eyebrow"><span>Voice of customer</span><span>Rebuilt 2026</span></span>
-        <h3>What Omega and Cartier owners talk about</h3>
-        <p class="summary">An analysis of about 25,000 watch-forum posts, to show which themes Omega's copy should lean into and which belong to Cartier.</p>
-        <dl class="facts">
+        </dl></details></div></article><article><img class="shot" src="images/projects/omega.jpg" alt="Copy check app scoring a draft tagline against the words Omega and Cartier owners use" loading="lazy" width="1400" height="821"><div><h3>Omega & Cartier</h3><p>Compare the language of two watch brands across 25,000 forum posts.</p><div class="out"><a class="link" href="https://omegaproofmaster.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">View the code</a></div><details><summary>Behind the project</summary><dl class="facts">
           <div><dt>Problem</dt><dd>Cartier overtook Omega as the number two Swiss watch brand in 2020, and ad copy was still judged by opinion.</dd></div>
           <div><dt>Approach</dt><dd>Compared the two owner communities' vocabulary, themes and sentiment with brand and model names removed, and built an app that checks a draft line against owner language.</dd></div>
           <div><dt>Result</dt><dd><strong>Omega owners talk about wearing and maintaining a tool; Cartier owners about choosing an object.</strong> A brand classifier scores 85%, but only 73% once product names are hidden, so the gap is real but moderate.</dd></div>
-        </dl>
-        <ul class="tags"><li class="tag">NLP</li><li class="tag">Sentiment</li><li class="tag">Topic analysis</li><li class="tag">Streamlit</li></ul>
-        <div class="acts"><a class="link" href="https://omegaproofmaster.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">View the code</a></div>
-      </article>
-
-      <article class="tile">
-        <img class="shot" src="images/projects/hdb.jpg" alt="HDB resale valuer estimating a 4-room flat at $925,000 with a chart of past sales in the block" loading="lazy" width="1400" height="821">
-        <span class="eyebrow"><span>Valuation</span><span>Rebuilt 2026</span></span>
-        <h3>HDB resale valuer for families</h3>
-        <p class="summary">What is a resale flat worth, and does it cost more to live within reach of a popular primary school?</p>
-        <dl class="facts">
+        </dl></details></div></article><article><img class="shot" src="images/projects/hdb.jpg" alt="HDB resale valuer estimating a 4-room flat at $925,000 with a chart of past sales in the block" loading="lazy" width="1400" height="821"><div><h3>HDB resale valuer</h3><p>Explore comparable sales and the effect of proximity to popular primary schools.</p><div class="out"><a class="link" href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">View the code</a></div><details><summary>Behind the project</summary><dl class="facts">
           <div><dt>Problem</dt><dd>Families buying near a preferred primary school need a fair price, and want to know whether the school adds to it.</dd></div>
           <div><dt>Approach</dt><dd>Trained on 328,044 resale transactions from 2012 to 2026, and scored only on later sales the model had not seen. The school question compares flats just inside and just outside the 1 km priority line.</dd></div>
           <div><dt>Result</dt><dd><strong>A flat can typically be valued to within 3%</strong>, against 8.9% for a town median worked out by hand. Flats just inside the 1 km line of a popular school do not sell for more.</dd></div>
-        </dl>
-        <ul class="tags"><li class="tag">LightGBM</li><li class="tag">Backtesting</li><li class="tag">Geospatial</li><li class="tag">Streamlit</li></ul>
-        <div class="acts"><a class="link" href="https://apppersonal-aig5bjblzpwtqcu4yvkcza.streamlit.app/">Open the app</a><a class="link" href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">View the code</a></div>
-      </article>
-
-      <article class="tile">
-        <img class="shot" src="images/projects/weather.jpg" alt="Chart of odds ratios for a fatal workplace incident by weather measure, with every interval crossing 1" loading="lazy" width="1400" height="821">
-        <span class="eyebrow"><span>Statistical study</span><span>Rebuilt 2026</span></span>
-        <h3>Weather and workplace deaths</h3>
-        <p class="summary">Are workplace deaths in Singapore more likely on hotter or wetter days?</p>
-        <dl class="facts">
+        </dl></details></div></article><article><img class="shot" src="images/projects/weather.jpg" alt="Chart of odds ratios for a fatal workplace incident by weather measure, with every interval crossing 1" loading="lazy" width="1400" height="821"><div><h3>Weather and workplace deaths</h3><p>Were fatal incidents more likely on hotter or wetter days in Singapore?</p><div class="out"><a class="link" href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">View the code</a></div><details><summary>Behind the project</summary><dl class="facts">
           <div><dt>Problem</dt><dd>Heat stress is a recognised hazard for outdoor workers, and Singapore is getting hotter.</dd></div>
           <div><dt>Approach</dt><dd>A case-crossover study of 93 fatal incidents from 2021 to mid-2023: the weather on each incident day is compared with the same weekdays in the same month.</dd></div>
           <div><dt>Result</dt><dd><strong>No link can be shown.</strong> Incident days were no hotter or wetter than comparable days. The sample is small, so a large effect is unlikely but a modest one cannot be ruled out.</dd></div>
-        </dl>
-        <ul class="tags"><li class="tag">Case-crossover</li><li class="tag">Conditional logistic regression</li><li class="tag">Power analysis</li></ul>
-        <div class="acts"><a class="link" href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">View the code</a></div>
-      </article>
-
-    </div>
-  </div></section>
-
-  <section class="band tight" id="toolbox"><div class="wrap">
-    <span class="eyebrow">Toolbox</span>
-    <ul class="small-list">
-      <li><b>Generative AI.</b> Prompt design, persona and tone control, multi-model routing with OpenRouter, local models with Ollama.</li>
-      <li><b>Apps.</b> Python, Streamlit, web scraping, text-to-speech, image generation.</li>
-      <li><b>Data.</b> SQL, Pandas, scikit-learn, LightGBM, statsmodels, NLP, visualisation.</li>
-      <li><b>Business.</b> Business analysis, workflow design, commercial management, people development.</li>
-    </ul>
-  </div></section>
-
-  <section class="band" id="about"><div class="wrap"><div class="cols">
-    <div class="c6">
-      <span class="eyebrow">About</span>
-      <h2 class="h2" style="margin-top:14px;max-width:14ch">Fifteen years in business. A second career in making things.</h2>
-    </div>
-    <div class="c6">
-      <div class="prose">
-        <p>I spent more than fifteen years at Sony Electronics in Singapore, in retail operations, commercial management, recruitment and people development. Then I retrained in data science and found my way back to something I had loved as a child: making things.</p>
-        <p>The medium has changed, from paper and pencil to data, code and AI. The desire to create has not.</p>
-      </div>
-      <div class="btns"><a class="btn" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a class="btn" href="#contact">Get in touch</a></div>
-    </div>
-  </div></div></section>
-
-  <section class="band dark contact" id="contact"><div class="wrap">
-    <span class="eyebrow">Contact</span>
-    <h2 class="h2">If your data and processes could work harder, I would be glad to compare notes.</h2>
-    <p class="copyrow"><a href="mailto:clarence@mun.sg">clarence@mun.sg</a></p>
-    <div class="btns">
-      <a class="btn solid" href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a>
-      <a class="btn" href="https://github.com/clarencemun">GitHub</a>
-    </div>
-  </div></section>
-
-</main>
-
-<footer class="foot"><div class="wrap">
-  <span><a class="mark" href="#top" aria-label="Clarence Mun, home">mun<i></i>sg</a> &nbsp; Clarence Mun, Singapore</span>
-  <span><a href="mailto:clarence@mun.sg">clarence@mun.sg</a> · <a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a> · <a href="https://github.com/clarencemun">GitHub</a></span>
-  <span>This site sets no cookies and uses no tracking.</span>
-</div></footer>
-
-</body>
-</html>
+        </dl></details></div></article></div></section><section id="index"><small>Project library</small><h2>Browse all 16 cases.</h2><details><summary>Filter and browse cases</summary><div id="filters"></div><div id="list"></div></details></section>
+<div class="dark"><section id="about"><div><small>About Clarence</small><h2>I’ve always made things. Only the materials have changed.</h2></div><div><p>As a child I spent hours sketching, folding origami and building scale models. My favourite moment was seeing something I’d imagined sitting on the table in front of me.</p><p>More than fifteen years at Sony Electronics in Singapore taught me how decisions get made and where information gets lost. In 2024, I retrained in data science.</p><p>Today I get that same quiet satisfaction when I see a dashboard I built open on someone’s screen every morning.</p><details id="approach"><summary>How I work</summary><p>I ask people to walk me through an ordinary day. Sometimes a clearer handover solves the problem. Sometimes it takes a new tool.</p><p>AI helps me build a first version quickly. I define the business rules, test exceptions with the people doing the work and plan for what happens if a platform changes.</p><p>I share those lessons in my talk <i>AI for the Modern Workplace</i>. I also spent over five years volunteering to refurbish laptops, a good reminder to look at what we already have before buying something new.</p></details></div></section></div><section id="contact"><small>Get in touch</small><h2>What’s taking up your team’s time?</h2><p>Tell me about a stubborn spreadsheet, a difficult handover or an AI workshop you’re planning.</p><a class="primary" href="mailto:clarence@mun.sg">clarence@mun.sg ↗</a><div class="out"><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn ↗</a><a href="https://github.com/clarencemun">GitHub ↗</a></div></section></main><footer>Clarence Mun · Singapore<a href="#top">Back to top ↑</a></footer>
+<dialog aria-labelledby="heading"><form method="dialog"><button aria-label="Close project">×</button></form><div id="detail"></div><div class="modalactions"><a id="deep" hidden>Open full showcase ↗</a><button id="try">Quick demo ↓</button><button id="next">Next case →</button></div></dialog><script src="work.js"></script><script src="lab.js"></script></body></html>
