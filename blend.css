@@ -74,3 +74,6 @@ footer{color:var(--ink)}
 .reasons b{display:block;color:#14161c;font-weight:650}
 @media(max-width:860px){.opening .cols .c4{order:2!important;margin-top:8px}}
 @media(max-width:680px){.reasons{grid-template-columns:1fr}#about .portrait{width:130px;height:162px;margin:20px 0}}
+/* Availability note under the opening buttons */
+.status{display:inline-flex;align-items:center;gap:9px;margin-top:18px!important;font-size:15px;font-weight:550;color:var(--ink-2)}
+.status i{width:9px;height:9px;border-radius:50%;background:#1f9d55;box-shadow:0 0 0 4px #1f9d5522}
