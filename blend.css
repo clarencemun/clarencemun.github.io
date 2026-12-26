@@ -42,3 +42,9 @@ footer{color:var(--ink)}
   .out a,footer a{display:inline-flex;align-items:center;min-height:44px}
   .out .link{border-bottom:0;padding-bottom:0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
 }
+
+.skillRow,.caseSkills{display:flex;gap:10px;align-items:center;flex-wrap:wrap;margin:22px 0}
+.skillRow label,.skillRow span{font-size:15px;color:var(--ink-2)}
+#skillPicker{max-width:100%;min-width:0;background:white;color:var(--ink);border:1px solid var(--line);border-radius:12px;padding:12px;font:inherit}
+.caseSkills span{font-size:14px;line-height:1.4;border-radius:16px;padding:5px 12px;background:#edf3fa;color:#234364}
+@media(max-width:600px){.skillNav{display:none}.skillRow label,#skillPicker{width:100%}}
