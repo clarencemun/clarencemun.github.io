@@ -11,8 +11,7 @@ const caseSkills=[
   ],
   [
     "Application Development",
-    "Business Process Improvement",
-    "Digital Transformation"
+    "Business Process Improvement"
   ],
   [
     "Business Analysis",
@@ -31,8 +30,7 @@ const caseSkills=[
   ],
   [
     "Business Analytics",
-    "Data Quality",
-    "Business Acumen"
+    "Data Quality"
   ],
   [
     "Workflow Automation",
@@ -52,12 +50,9 @@ const caseSkills=[
   ],
   [
     "IT Strategy",
-    "Requirements Analysis",
-    "Digital Transformation",
-    "Business Acumen"
+    "Requirements Analysis"
   ],
   [
-    "Strategic Technology Development",
     "IT Strategy",
     "Business Analysis"
   ],
@@ -66,8 +61,7 @@ const caseSkills=[
     "Business Process Improvement"
   ],
   [
-    "Business Analytics",
-    "Business Acumen"
+    "Business Analytics"
   ],
   [
     "Generative AI",
@@ -87,7 +81,9 @@ const caseSkills=[
   ]
 ];
 const skillPicker=el('skillPicker');
-for(const name of [...new Set(caseSkills.flat())].sort()){
+// The filter offers a short list of concrete skills. A case still shows all of its own skills when opened.
+const pickerSkills=['Application Development','Business Analysis','Business Intelligence','Data Quality','Generative AI','Rapid Prototyping','SQL','Workflow Automation'];
+for(const name of pickerSkills){
  skillPicker.add(new Option(name,name));
 }
 const categories=['All projects','Data','Operations','AI','Strategy'],modal=document.querySelector('dialog');
