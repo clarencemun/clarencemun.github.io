@@ -28,3 +28,17 @@ footer{color:var(--ink)}
 @media(max-width:860px){#apps .shelf{grid-template-columns:1fr}.opening .portrait{max-width:112px}.shelf{gap:16px}}
 @media(max-width:680px){.shelf{grid-template-columns:1fr}.top .nav{gap:12px;font-size:13px}.top .wrap{gap:8px}.opening .btn{font-size:14px;padding:11px 13px}.btns{gap:7px}.top .optional{display:none}}
 @media(max-width:380px){.nav a[href="#contact"]{display:none}}
+/* Tools used, shown as chips on each app and project */
+.shelf .tags{margin:2px 0 18px}
+#about details b{color:white;font-weight:600}
+/* Phones: the menu gets its own row so all six sections stay reachable, and
+   links are tall enough to tap */
+@media(max-width:680px){
+  html{scroll-padding-top:108px}
+  .top .wrap{height:auto;flex-wrap:wrap;row-gap:0;padding-top:10px}
+  .top .nav{width:100%;justify-content:space-between;gap:2px;font-size:14px}
+  .top .nav a,.top .nav .optional,.nav a[href="#contact"]{display:inline-flex!important;align-items:center;min-height:44px;padding:0 3px}
+  .out{gap:4px 22px}
+  .out a,footer a{display:inline-flex;align-items:center;min-height:44px}
+  .out .link{border-bottom:0;padding-bottom:0;text-decoration:underline;text-underline-offset:4px;text-decoration-thickness:1.5px}
+}
