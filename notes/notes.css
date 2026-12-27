@@ -1,0 +1,24 @@
+/* Notes: a single reading column, shared by the list and each note. */
+main.notepage{width:min(92%,700px);margin:0 auto;padding:clamp(28px,6vw,64px) 0 56px}
+.notepage .kicker{display:block;font:500 13px/1.4 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.notepage h1{font-size:clamp(34px,7.5vw,56px);letter-spacing:-.045em;line-height:1.04;margin:14px 0 26px}
+.notepage .sub{font-size:clamp(18px,4vw,21px);color:var(--ink-2);line-height:1.45;margin-top:-10px}
+.notepage .back{display:inline-flex;align-items:center;min-height:44px;margin-bottom:10px;font-size:15px;color:var(--ink-2);text-decoration:none}
+.notepage article p,.notepage article li{font-size:clamp(18px,4.2vw,20px);line-height:1.62;color:var(--ink)}
+.notepage article p{margin:0 0 1.15em}
+.notepage article ul{margin:0 0 1.15em;padding-left:1.2em}
+.notepage article li{margin:.3em 0}
+.notepage article a{text-decoration:underline;text-underline-offset:3px;color:var(--ink-2)}
+.notepage .after{display:flex;flex-direction:column;gap:12px;margin-top:36px}
+.notepage .after a{display:flex;align-items:center;justify-content:center;min-height:54px;padding:0 20px;border:1.5px solid var(--ink);border-radius:14px;font-size:17px;font-weight:600;text-decoration:none}
+.notepage .origin{margin-top:22px;font-size:15px;color:var(--ink-3)}
+.notepage .pager{display:grid;grid-template-columns:1fr 1fr;gap:14px;margin-top:44px;padding-top:22px;border-top:1px solid var(--line)}
+.notepage .pager a{display:block;padding:6px 0;font-size:17px;font-weight:600;letter-spacing:-.02em;line-height:1.3;text-decoration:none}
+.notepage .pager span{display:block;font:500 12px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.notelist{list-style:none;margin:30px 0 0;padding:0;border-top:1px solid var(--line)}
+.notelist li{border:0;padding:0;margin:0}
+.notelist a{display:block;padding:20px 0;border-bottom:1px solid var(--line);text-decoration:none}
+.notelist time{display:block;font:500 12px/1.6 var(--mono);letter-spacing:.06em;text-transform:uppercase;color:var(--ink-3)}
+.notelist b{display:block;font-size:clamp(21px,5vw,26px);font-weight:650;letter-spacing:-.03em;line-height:1.2;margin:4px 0 6px}
+.notelist i{display:block;font-style:normal;font-size:16px;line-height:1.5;color:var(--ink-2)}
+.notelist a:hover b{text-decoration:underline;text-underline-offset:4px}
