@@ -77,3 +77,6 @@ footer{color:var(--ink)}
 /* Availability note under the opening buttons */
 .status{display:inline-flex;align-items:center;gap:9px;margin-top:18px!important;font-size:15px;font-weight:550;color:var(--ink-2)}
 .status i{width:9px;height:9px;border-radius:50%;background:#1f9d55;box-shadow:0 0 0 4px #1f9d5522}
+
+/* Seven menu links: tighten them on the narrowest phones so the row still fits. */
+@media(max-width:380px){.top .nav{gap:7px;font-size:12px}.top .nav a{padding:0 1px!important}}
