@@ -1,0 +1,77 @@
+.leadgrid,#judgement,.book {display:grid;grid-template-columns:1.1fr 1fr;gap:6%;align-items:center}
+.opening .display {font-size:clamp(46px,5vw,70px);max-width:none;text-wrap:initial;letter-spacing:-.06em}
+.opening .role {font-size:20px;font-weight:600;line-height:1.3}
+.opening .bio {margin-top:12px;color:var(--ink-2);max-width:47ch}
+.dashboard,.cost {border-radius:24px;padding:clamp(20px,3vw,40px);font-size:16px}
+.dashboard {background:white;box-shadow:0 24px 65px #1a396217,0 1px 5px #0001;border:1px solid #0001}
+.between,.period {display:flex;align-items:center;justify-content:space-between}
+.between b,.cost>b {font-size:21px;letter-spacing:-.04em}
+.between span {font-size:13px;color:#616161}
+.period {background:#eeefef;border-radius:10px;padding:4px;width:fit-content;margin:20px 0}
+.period button {font-size:14px;padding:8px 14px;color:#363638;border-radius:7px}
+.period button[aria-pressed=true] {background:white;box-shadow:0 1px 4px #0002;font-weight:600}
+.dashboard strong,.cost strong {font-size:clamp(32px,3.5vw,50px);letter-spacing:-.06em;line-height:1.2;display:block}
+#change {color:#54565e;font-size:15px}
+.dashboard svg {width:100%;margin:10px 0}
+.dashboard #insight {color:#494e57;min-height:3em}
+.dashboard a,.stories article>a:not(.scene),.stories button,#judgement button {display:inline-block;font-weight:600;color:var(--accent-text);font-size:16px;margin:16px 16px 0 0}
+.dashboard a:hover,.stories button:hover,.stories a:hover,#judgement button:hover {text-decoration:underline}
+#skills {padding:30px 0 44px}
+.abilities,.stories {display:grid;grid-template-columns:repeat(4,1fr);gap:24px;margin-top:22px}
+.abilities details {margin:0;border-top:1px solid var(--line);padding-top:16px;color:var(--ink-2);font-size:16px}
+.abilities summary {font-size:19px;line-height:1.24;color:var(--ink);font-weight:600;letter-spacing:-.03em;cursor:pointer;margin-bottom:10px}
+.stories {grid-template-columns:repeat(3,1fr);margin-top:36px}
+.scene {display:grid;place-items:center;border-radius:20px;height:285px;background:#dce7fb;text-decoration:none!important}
+.flow {background:#c9e8df}
+.rounds {background:#e2dcfa}
+.scene div {background:white;box-shadow:0 12px 25px #101d421c;border-radius:14px;width:86%;font-size:14px;padding:6%;transition:transform .25s}
+.scene:hover div {transform:translateY(-5px)}
+.scene b {float:right}
+.scene b:first-child {float:none;font-size:17px}
+.scene span {display:block;color:#656571;font-size:13px}
+.scene hr {border:0;border-top:1px solid #ddd;margin:12px 0}
+.scene em {font-style:normal;color:#a83125}
+.stories h3,.book h3 {font-size:clamp(26px,2.3vw,34px);margin:24px 0 14px}
+.stories p,.book p {color:var(--ink-2);margin-bottom:12px}
+.stories button {color:var(--ink)}
+.night {background:#10151e;color:white}
+#judgement small,#judgement button {color:#aaccff}
+#judgement p {color:#d3d9e4}
+.cost {background:#202938}
+.cost label {display:flex;flex-wrap:wrap;margin:24px 0}
+.cost input {width:100%;accent-color:#92c4ff;margin:12px 0 0}
+.cost p {font-size:15px;margin-top:8px}
+.collection {width:min(92%,1128px);margin:auto;padding:26px 0;border-bottom:1px solid var(--line)}
+.collection>summary {font-size:clamp(20px,2vw,28px);font-weight:600;letter-spacing:-.035em;cursor:pointer}
+.collection section:not(.opening) {width:100%;border:0}
+.collection .band {padding:0 4%}
+.book {grid-template-columns:1.3fr 1fr}
+.book img {width:100%;display:block;aspect-ratio:1280/850;object-fit:contain;background:white;border-radius:16px;box-shadow:0 8px 30px #2221}
+.book details {margin-top:20px}
+#apps .shelf {grid-template-columns:1fr 1fr;margin-top:64px}
+#contact .primary {margin-top:24px}
+@media(max-width:900px){
+.leadgrid,#judgement,.book,.stories {grid-template-columns:1fr;gap:34px}
+.abilities {grid-template-columns:1fr 1fr}
+.scene div {max-width:330px;padding:20px}
+.dashboard {max-width:560px;width:100%;margin:auto}
+.opening .display {font-size:clamp(41px,8vw,62px)}
+}
+@media(max-width:660px){
+#apps .shelf,.abilities {grid-template-columns:1fr}
+.top .nav {gap:10px;width:100%;justify-content:space-between;font-size:clamp(11px,3.35vw,14px)}
+.top .wrap {flex-wrap:wrap;height:auto;gap:2px;padding-block:8px}
+.opening .role {font-size:18px}
+.period button {padding:8px 10px}
+.abilities {gap:8px}
+html {scroll-padding-top:95px}
+}
+@media(min-width:901px){
+.stories article {display:flex;flex-direction:column;align-items:flex-start}
+.stories h3 {min-height:2.15em}
+.stories .scene {width:100%}
+.stories p {flex:1}
+.stories button {margin-top:6px}
+}
+#thoughts .notelist i {display:none}
+#thoughts .notelist b {font-size:clamp(21px,2.1vw,30px)}
