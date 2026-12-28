@@ -1,0 +1,104 @@
+/* Editorial look, loaded last on every page: a serif for headings and reading
+   text, near-white paper, thin rules and one red accent.
+   Newsreader is by Production Type, SIL Open Font License 1.1. */
+@font-face{font-family:Newsreader;font-style:normal;font-weight:200 800;font-display:swap;src:url(fonts/newsreader.woff2) format("woff2")}
+@font-face{font-family:Newsreader;font-style:italic;font-weight:200 800;font-display:swap;src:url(fonts/newsreader-italic.woff2) format("woff2")}
+:root{--paper:#fbfaf6;--paper-2:#f1efe8;--surface:#fff;--ink:#16150f;--ink-2:#4a4840;--ink-3:#6a675c;--line:#16150f2e;--accent:#b3261a;--accent-text:#b3261a;--dark:#16150f;
+  --serif:Newsreader,"Iowan Old Style","Palatino Linotype",Georgia,serif;--label:500 12.5px/1.3 var(--font)}
+html:root body{color:var(--ink);background:var(--paper);letter-spacing:0}
+
+/* Type */
+html:root :is(h1,h2,h3,.labhead){font-family:var(--serif);font-weight:400;letter-spacing:-.03em;line-height:1.05;text-wrap:balance}
+html:root h1{font-weight:300;letter-spacing:-.035em;line-height:1}
+html:root :is(small,.eyebrow,.kicker){font:var(--label);letter-spacing:.11em;text-transform:uppercase;color:var(--accent-text)}
+html:root .caption small{font-size:11px}
+html:root :is(.dark,.night,.ask,.fuel,.bench) :is(small,.eyebrow,.kicker),html:root #judgement :is(small,button){color:#eab3a8}
+html:root .intro,html:root .sub,html:root .lead{font-family:var(--serif);color:var(--ink-2)}
+html:root .intro{font-size:21px;line-height:1.5}
+
+/* Header and footer */
+html:root .mark{font-family:var(--serif);font-weight:500;font-size:22px;letter-spacing:-.01em}
+html:root .mark i{border-radius:50%;width:6px;height:6px;margin:0 3px}
+html:root .top .nav{font:var(--label);letter-spacing:.09em;text-transform:uppercase}
+html:root .nav a[aria-current=page]{color:var(--accent-text);font-weight:500}
+html:root footer{border-top:1px solid var(--ink);font:var(--label);letter-spacing:.09em;text-transform:uppercase;color:var(--ink-2);padding:18px 0 40px}
+html:root .footlinks{gap:6px 26px}
+
+/* Home */
+.front{padding:clamp(34px,5vw,64px) 0 0}
+.front h1{font-size:clamp(46px,7.4vw,92px);line-height:.98;margin:18px 0 0;max-width:13ch;font-variation-settings:"opsz" 72}
+.front h1 em{font-style:italic}
+.intro3{display:grid;grid-template-columns:1fr 1fr 300px;gap:44px;margin-top:54px;padding-top:26px;border-top:1px solid var(--line);align-items:start}
+.intro3 p{font:400 19px/1.55 var(--serif);color:#2c2a23;margin:0}
+.intro3 p+p{margin-top:16px}
+.intro3>p:first-letter{float:left;font:400 74px/.82 var(--serif);padding:6px 10px 0 0;color:var(--accent)}
+.intro3 .more,.newest .more{display:inline-flex;align-items:center;min-height:44px;margin-top:8px;font:var(--label);letter-spacing:.09em;text-transform:uppercase;color:var(--accent-text)}
+.intro3 .more:hover,.newest .more:hover{text-decoration:underline;text-underline-offset:4px}
+.intro3 figure{margin:-210px 0 0}
+.intro3 img{display:block;width:100%;height:auto;aspect-ratio:4/5;object-fit:cover;object-position:center 20%;filter:saturate(.85)}
+.intro3 figcaption{font:italic 400 14.5px/1.4 var(--serif);color:var(--ink-3);margin-top:8px;padding-top:8px;border-top:1px solid var(--line)}
+.ways{margin-top:clamp(44px,6vw,76px);border-top:1px solid var(--ink)}
+.ways a{display:grid;grid-template-columns:70px 1.1fr 1.5fr 150px 30px;gap:28px;align-items:center;padding:26px 0;border-bottom:1px solid var(--line)}
+.ways .n{font:300 34px/1 var(--serif);color:var(--accent)}
+.ways small{margin-bottom:8px;color:var(--ink-3)!important}
+.ways b{display:block;font:400 clamp(27px,2.7vw,34px)/1.08 var(--serif);letter-spacing:-.025em}
+.ways .d{color:var(--ink-2);font-size:16px;line-height:1.5}
+.ways .pv{height:74px;overflow:hidden;background:var(--paper-2)}
+.ways .pv svg{display:block;width:100%;height:100%}
+.ways .pv img{display:block;width:100%;height:100%;object-fit:cover;object-position:center 42%;filter:saturate(.85)}
+.ways .pv.say{display:grid;place-items:center;padding:0 10px;text-align:center;font:italic 400 15px/1.2 var(--serif)}
+.ways .go{font-size:22px;color:var(--accent);text-align:right;transition:transform .2s}
+.ways a:hover b{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:5px}
+.ways a:hover .go{transform:translateX(5px)}
+.newest{display:grid;grid-template-columns:1fr 2.2fr;gap:60px;padding:clamp(44px,6vw,70px) 0 clamp(52px,7vw,84px)}
+.newest time{display:block;margin-top:12px;font:italic 400 16px var(--serif);color:var(--ink-3)}
+.newest h2{font-size:clamp(32px,4vw,46px);margin:0 0 14px}
+.newest h2 a:hover{text-decoration:underline;text-decoration-thickness:1px;text-underline-offset:6px}
+.newest p{font:400 19px/1.55 var(--serif);color:#2c2a23;max-width:60ch;margin:0}
+@media(max-width:1000px){
+  .intro3{grid-template-columns:1fr 1fr;gap:28px}
+  .intro3 figure{grid-column:1/-1;order:-1;margin:0;width:200px}
+  .ways a{grid-template-columns:44px 1fr 110px 24px;gap:8px 18px}
+  .ways .d{grid-column:2/3;grid-row:2}
+  .ways .pv{grid-row:1/3;grid-column:3}.ways .go{grid-row:1/3;grid-column:4}
+  .newest{grid-template-columns:1fr;gap:18px}
+}
+@media(max-width:680px){
+  .intro3{grid-template-columns:1fr;margin-top:30px;gap:18px}
+  .intro3 figure{width:150px}
+  .ways a{grid-template-columns:34px 1fr 22px;padding:22px 0}
+  .ways .n{font-size:26px;align-self:start;padding-top:20px}
+  .ways .pv,.ways .pv.say{display:none}.ways .go{grid-column:3}
+  html:root .top .nav{font-size:11.5px;letter-spacing:.05em}
+  html:root footer{font-size:11.5px}
+}
+@media(max-width:380px){html:root .top .nav{font-size:10.5px;letter-spacing:.03em}}
+
+/* Inner pages: square the cards, and use ink and red where blue was */
+html:root :is(.shelf article,.features button,.gallery a,.dashboard,.cost,.proof,.bench,.book img,.ask){border-radius:3px}
+html:root .shelf article{box-shadow:none;border:1px solid var(--line)}
+html:root .dashboard{box-shadow:0 18px 50px #16150f12;border:1px solid var(--line)}
+html:root .features button{background:var(--paper-2)}
+html:root :is(.primary,dialog button,#filters button,#controls button){background:var(--ink);color:var(--paper);border-radius:3px}
+html:root :is(.caption em,#deep,#reset,#next,li[aria-current]){color:var(--accent-text)}
+html:root #list button:hover{color:var(--accent-text);background:var(--paper-2)}
+html:root .showrow a{background:var(--paper-2);color:var(--ink);border-radius:3px}
+html:root .showrow a:hover{background:#e6e3d9}
+html:root .caseSkills span{background:var(--paper-2);color:var(--ink-2);border-radius:3px}
+html:root dialog i,html:root .rail i{background:var(--accent)}
+html:root .tag{border-radius:2px}
+html:root :is(.abilities summary,.collection>summary){font-family:var(--serif);font-weight:400;letter-spacing:-.02em}
+html:root .abilities summary{font-size:22px}
+html:root .night{background:var(--dark)}
+html:root #about p,html:root #contact p,html:root .stories p,html:root .book p{font-family:var(--serif);font-size:19px;line-height:1.55}
+html:root .pagehead h1,html:root .opening h1{font-size:clamp(42px,6vw,78px)}
+
+/* Perspectives and the talk page */
+html:root .notepage article :is(p,li){font-family:var(--serif);font-size:clamp(19px,4.4vw,21px);line-height:1.6}
+html:root .notelist b{font:400 clamp(25px,5vw,32px)/1.12 var(--serif);letter-spacing:-.025em}
+html:root .notelist time,html:root .pager span{font:italic 400 15px/1.6 var(--serif);letter-spacing:0;text-transform:none}
+html:root .notelist i{font-family:var(--serif);font-size:18px}
+html:root .pager a{font-family:var(--serif);font-weight:400;font-size:20px}
+html:root :is(.notepage .after a,.cta a,.btn){border-radius:3px}
+html:root .points b{font-family:var(--serif);font-weight:400;font-size:23px}
+html:root .ask p{font-family:var(--serif);font-weight:400}
