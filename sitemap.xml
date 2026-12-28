@@ -1,6 +1,9 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mun.sg/</loc></url>
+  <url><loc>https://mun.sg/work.html</loc></url>
+  <url><loc>https://mun.sg/playground.html</loc></url>
+  <url><loc>https://mun.sg/about.html</loc></url>
   <url><loc>https://mun.sg/analytics.html</loc></url>
   <url><loc>https://mun.sg/production.html</loc></url>
   <url><loc>https://mun.sg/field.html</loc></url>
