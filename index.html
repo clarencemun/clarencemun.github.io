@@ -8,120 +8,53 @@
   <meta name="author" content="Clarence Mun">
   <meta property="og:type" content="website">
   <meta property="og:title" content="Clarence Mun · Making sense of complexity. Making things work.">
-  <meta property="og:description" content="Business analyst, AI pragmatist and rapid prototypist in Singapore. Apps and data science projects.">
-
+  <meta property="og:description" content="Clarence Mun is a Singapore-based business analyst, AI pragmatist and rapid prototypist. Interactive dashboards, operational tools, AI apps and data science projects.">
   <meta property="og:image" content="https://mun.sg/images/og.png">
   <meta property="og:url" content="https://mun.sg/">
   <link rel="canonical" href="https://mun.sg/">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" type="image/svg+xml" href="favicon.svg">
   <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="github.css"><link rel="stylesheet" href="blend.css?v=81209d2"><link rel="stylesheet" href="thoughts/thoughts.css">
-  <link rel="stylesheet" href="portfolio.css">
+  <link rel="stylesheet" href="portfolio.css?v=2">
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
-  <a class="mark" href="#top" aria-label="Clarence Mun, home">mun<i></i>sg</a>
-  <nav class="nav" aria-label="Sections">
-    <a href="#work">Work</a><a href="#apps">Playground</a><a href="#thoughts">Perspectives</a><a href="#about">About</a><a href="#contact">Contact</a>
-  </nav>
+  <a class="mark" href="./" aria-label="Clarence Mun, home">mun<i></i>sg</a>
+  <nav class="nav" aria-label="Site"><a href="work.html">Work</a><a href="playground.html">Playground</a><a href="thoughts/">Perspectives</a><a href="about.html">About</a></nav>
 </div></header>
 
 <main id="main">
-
-  <section class="opening" id="top"><div class="wrap"><div class="leadgrid">
+<section class="hello" id="top">
+  <img class="portrait" src="images/portrait.jpg" alt="Portrait of Clarence Mun" width="640" height="800">
   <div>
     <span class="eyebrow">Clarence Mun · Singapore</span>
-    <h1 class="display">Making sense of complexity.<br>Making things work.</h1>
-    <p class="role">Business analyst, AI pragmatist and rapid prototypist.</p>
-    <p class="bio">I draw on more than 15 years in commercial and operational roles at Sony Electronics to help Singapore SMEs make better decisions, simplify day-to-day work and build tools their teams can use.</p>
-    <div class="btns"><a class="btn solid" href="#work">Explore my work ↓</a><a class="btn" href="#about">About me</a></div>
-    <p class="status"><i></i>Open to consulting projects</p>
+    <h1>I’ve always made things. Only the materials have changed.</h1>
+    <p>As a child I spent hours sketching, folding origami and building scale models. My favourite moment was seeing something I’d imagined sitting on the table in front of me.</p>
+    <p>More than fifteen years at Sony Electronics in Singapore taught me how decisions get made and where information gets lost. In 2024, I retrained in data science.</p>
+    <p>Now I work as a consultant with Singapore SMEs, building dashboards and small tools that people open every morning.</p>
+    <p class="more"><a href="about.html">More about me →</a></p>
   </div>
-  <div class="dashboard">
-    <div class="between"><b>Revenue review</b><span>Sample data</span></div>
-    <div class="period" role="group" aria-label="Reporting period"><button aria-pressed="true">Latest month</button><button aria-pressed="false">Closed only</button></div>
-    <div aria-live="polite"><strong id="total">S$6,480</strong><span id="change">−40% vs February</span></div>
-    <svg viewBox="0 0 420 160" role="img" aria-label="Monthly revenue in Singapore dollars, January 10,000, February 10,800, March 6,480 so far">
-      <path d="M0 35H420M0 75H420M0 115H420" stroke="#e1e5ea" stroke-dasharray="4 4"/>
-      <path d="M20 46L210 30V135H20Z" fill="#edf2fe"/>
-      <path d="M20 46L210 30" stroke="#205ce0" stroke-width="4"/>
-      <g id="partial"><path d="M210 30L400 116V135H210Z" fill="#edf2fe"/><path d="M210 30L400 116" stroke="#d0392c" stroke-width="4" stroke-dasharray="8 6"/><circle cx="400" cy="116" r="6" fill="#d0392c"/></g>
-      <g fill="#205ce0"><circle cx="20" cy="46" r="6"/><circle cx="210" cy="30" r="6"/></g>
-      <g font-size="14" fill="#535866"><text x="4" y="156">Jan</text><text x="198" y="156">Feb</text><text x="340" y="156">Mar · open</text></g>
-    </svg>
-    <p id="insight">March is still open. Switch to closed months to see how the picture changes.</p>
-    <a href="analytics.html#exec">Explore the full dashboard ↗</a>
-  </div>
-</div></div></section>
-<section id="skills"><small>What I do</small><div class="abilities">
-  <details><summary>Data engineering &amp; business intelligence</summary>I bring orders, invoices and enquiries together in BigQuery and check my reports against the source records.</details>
-  <details><summary>Business process improvement</summary>I follow work from one person to the next to find where information disappears or gets entered twice.</details>
-  <details><summary>Rapid prototyping &amp; application development</summary>I build a working version early so the people doing the job can try it and shape what comes next.</details>
-  <details><summary>Technology &amp; AI strategy</summary>I evaluate the cost, risks and day-to-day demands of a new system, including when to keep what already works.</details>
-</div></section>
-<section id="work"><small>Selected work</small><h2>Inside the working day.</h2>
-<p class="intro">I rebuilt these tools with fictional records so you can try the workflows I designed for Singapore SMEs.</p>
-<div class="stories">
-  <article><a class="scene ledger" href="analytics.html#pipe"><div><b>Invoice reconciliation</b><span>Sample import</span><hr>Source invoices <b>248</b><hr>Imported <b>245</b><hr><em>Missing invoices <b>3</b></em></div></a>
-  <h3>Can we trust the morning figures?</h3><p>Moving reports into BigQuery exposed an import error. I traced the missing invoices back to the source and built a daily reporting workflow.</p>
-  <a href="analytics.html#pipe">Check an import ↗</a><button data-id="0">Read case</button></article>
-  <article><a class="scene flow" href="production.html"><div><b>FlowLedger</b><span>Order #1048</span><hr>Intake <b>3 pieces</b><hr>Pressing <b>3 pieces</b><hr><em>Packing <b>2 pieces</b></em></div></a>
-  <h3>Three pieces in. Two ready.</h3><p>I replaced separate station spreadsheets with a shared order history. Now the team can see where the piece count changed.</p>
-  <a href="production.html">Trace an order ↗</a><button data-id="1">Read case</button></article>
-  <article><a class="scene rounds" href="field.html"><div><b>SiteRounds</b><span>Lobby</span><hr>Attendance <b>08:02</b><hr>Checklist <b>Complete</b><hr><em>Inspection <b>Follow up</b></em></div></a>
-  <h3>Who checked the work?</h3><p>I separated attendance, cleaning records and supervisor inspections so a failed check stays visible alongside the original entry.</p>
-  <a href="field.html">Inspect a site ↗</a><button data-id="2">Read case</button></article>
-</div></section>
-<div class="night"><section id="judgement">
-<div><small>Business judgement</small><h2>Why I withdrew my recommendation.</h2>
-<p>When fuel bills rose, my first analysis pointed to driver behaviour. I checked the readings with the tracking provider and revisited the price of fuel. Prices explained most of the increase. I advised against scoring drivers on data I couldn’t trust.</p>
-<button data-id="5">Read the fuel analysis ↗</button></div>
-<div class="cost"><b>What changed the bill?</b><p>Example · Start with 500 litres at S$2 per litre.</p>
-<label>Price per litre <output id="unit"></output><input id="price" type="range" min="150" max="300" value="220" step="5"></label>
-<label>Litres used <output id="volume"></output><input id="litres" type="range" min="350" max="650" value="500" step="10"></label>
-<strong id="bill"></strong><p id="explain" aria-live="polite"></p></div>
-</section></div>
-<details class="collection"><summary>Explore all 16 cases and five working models</summary>
-<section id="index"><small>Case library</small><h2>Sixteen cases, each with something to try.</h2><p class="intro">Every piece of work in one list. Open a case to read the problem, my approach and what followed.</p><div class="showrow" id="showcases"><span>Five have a full working model:</span><a href="analytics.html">Business intelligence dashboards ↗</a><a href="production.html">FlowLedger, production tracking ↗</a><a href="field.html">SiteRounds, site inspections ↗</a><a href="people.html">PeopleLedger, staff records ↗</a><a href="market.html">DecisionBrief, price comparisons ↗</a></div><div class="skillRow"><label for="skillPicker">Filter by skill</label><select id="skillPicker"><option value="">All skills</option></select><span id="matchCount" aria-live="polite"></span></div><details id="caseLibrary"><summary>Browse the case list</summary><div id="filters"></div><div id="list"></div></details></section>
-<div class="band"><section id="lab"><h3 class="labhead">Try the decision behind a case</h3><p class="intro labintro">One small working example per case, on fictional records with simplified rules. Everything runs in your browser.</p>
-<div class="switcher"><button id="prevLab" aria-label="Previous demonstration">‹</button><select id="picker" aria-label="Choose a project demonstration"></select><button id="nextLab" aria-label="Next demonstration">›</button></div>
-<div class="bench"><div class="brief"><small id="track"></small><h3 id="task"></h3><p id="brief"></p><div id="controls"></div><div class="actions"><button id="resetLab">↺ &nbsp; Reset</button><button id="readLab">Read case ↗</button></div></div>
-<div class="output"><div class="sheet"><div class="sheethead"><b id="screen"></b><span>Sample data</span></div><div id="display" aria-live="polite"></div></div></div></div></section></div>
-</details><section id="apps"><small>Playground · Independent projects</small><h2>TaleR Swift. Two ways to build a story.</h2>
-<div class="book"><div>
-<div class="period" role="group" aria-label="Preview TaleR Swift"><button aria-pressed="true">Web</button><button aria-pressed="false">Streamlit Classic</button></div>
-<img id="preview" src="images/apps/taler-web.svg" alt="TaleR Swift Web with Pip sailing under the moon"></div>
-<div><h3>From capstone to bedtime.</h3><p>I built a story maker for families to create illustrated stories and hear them read aloud in English, Chinese or Malay.</p>
-<p id="edition" aria-live="polite">I rebuilt the interface on Cloudflare Workers to shape the reading experience and give families a bookshelf of their own.</p>
-<div class="btns"><a class="btn solid" href="https://taler.mun.sg/">Launch Web ↗</a><a class="btn" href="https://talerswift.streamlit.app/">Try Classic ↗</a></div><details><summary>Behind the project</summary><dl class="facts">
-          <div><dt>The problem</dt><dd>Parents and teachers want fresh stories pitched at the right age, in the language spoken at home, without having to write them.</dd></div>
-          <div><dt>How it works</dt><dd>Children can ask for a surprise or choose the hero, setting and challenge. Both versions illustrate the story and let families listen or save an MP3 to play again at bedtime.</dd></div>
-          <div><dt>Decisions</dt><dd>I started TaleR Swift as my General Assembly capstone. I kept the Python and Streamlit version for rapid experiments and built a second version on Cloudflare Workers to give me more control over the reading experience. Both generate narration only when someone presses <strong>Read aloud</strong>.</dd></div>
-        </dl></details></div></div><div class="shelf"><article><img src="images/apps/link-inked.jpg" alt="Link-Inked writing studio with a Create a post panel on the left and a Your drafts panel on the right" loading="lazy" width="1950" height="1145"><div><h3>Link-Inked</h3><p>Choose a professional perspective and turn the day’s news into an editable LinkedIn draft.</p><div class="out"><a class="link" href="https://linkinked.mun.sg/">Open the web version</a><a class="link" href="https://linkinked.streamlit.app/">Open the Streamlit version</a></div><details><summary>Behind the project</summary><ul class="tags" aria-label="Built with"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Ollama</li><li class="tag">Web scraping</li><li class="tag">Fuzzy matching</li></ul><dl class="facts">
-          <div><dt>The problem</dt><dd>Staying visible on LinkedIn means commenting on the news with a real point of view, and that takes time. Generic AI summaries don't help, because they all sound the same.</dd></div>
-          <div><dt>How it works</dt><dd>A four-step pipeline. It <strong>fetches</strong> headlines from seven news sources and removes the same story reported twice. It <strong>validates</strong> each article's full text in parallel, falling back to a second parser and then a Wayback Machine snapshot when a site blocks it. A model <strong>shortlists</strong> the headlines most engaging for the chosen persona, then <strong>writes</strong> a first-person post for each one that cites the article.</dd></div>
-          <div><dt>Decisions</dt><dd>Personas are free text, so a Business Analyst interrogates the numbers while a School Principal reads for human impact. Each post lands in an editor beside the form, ready to refine, copy or download. It runs in the cloud through OpenRouter or fully offline through Ollama.</dd></div>
-        </dl></details></div></article><article><img src="images/apps/nocap-copy.jpg" alt="nocap copy home screen with example copy pasted in, a slang-level control and a give it rizz button" loading="lazy" width="1888" height="1107"><div><h3>nocap copy</h3><p>Give a campaign line a Gen Z rewrite. Dial up the slang and see the plain English alongside it.</p><div class="out"><a class="link" href="https://nocapcopy.streamlit.app/">Open the app</a></div><details><summary>Behind the project</summary><ul class="tags" aria-label="Built with"><li class="tag">Streamlit</li><li class="tag">OpenRouter</li><li class="tag">Prompt design</li><li class="tag">Fuzzy matching</li></ul><dl class="facts">
-          <div><dt>The problem</dt><dd>Copy written for one audience rarely lands with a Gen Z one, and rewriting it by hand tends to come out either too safe or too try-hard.</dd></div>
-          <div><dt>How it works</dt><dd>Pick how hard to lean into the slang: <strong>lowkey</strong>, <strong>mid</strong> or <strong>unhinged</strong>. Each tagline comes back with a one-line translation for anyone who doesn't speak Gen Z. A "run it back" button regenerates up to twice, keeps the earlier takes on screen, and then the app cheerfully refuses.</dd></div>
-          <div><dt>Decisions</dt><dd>The prompt keeps product facts intact and forbids invented claims. Each new take is told what was already shown, and fuzzy matching catches near-repeats. A paid model answers in a single request, with free models as backup.</dd></div>
-        </dl></details></div></article></div></section><details class="collection" id="research"><summary>Explore four data science projects</summary><section id="projects"><small>Data science</small><h2>Four questions, and what the data said.</h2><div class="shelf"><article><img class="shot" src="images/projects/diabetes.jpg" alt="Diabetes screening app showing an estimated probability of 24% against a survey average of 14%" loading="lazy" width="1400" height="821"><div><h3>Diabetes screening</h3><p>In this exploratory study, my model flagged four in five people with diabetes in the dataset. Only three in ten flagged participants had diabetes. I used that gap to examine the trade-offs in screening.</p><div class="out"><a class="link" href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View the code</a></div><details><summary>Behind the project</summary><ul class="tags" aria-label="Built with"><li class="tag">scikit-learn</li><li class="tag">Logistic regression</li><li class="tag">Calibration</li><li class="tag">Streamlit</li></ul><dl class="facts">
-          <div><dt>Problem</dt><dd>Deciding who should be offered a blood test, using only what people can report about themselves.</dd></div>
-          <div><dt>Approach</dt><dd>Logistic regression trained on 253,680 survey responses at the real 14% prevalence, compared against gradient-boosted trees and a pen-and-paper points score.</dd></div>
-          <div><dt>Result</dt><dd>On 50,736 people it had not seen, it <strong>flags four in five of those with diabetes</strong> (AUC 0.82). Only 3 in 10 people flagged have it, so it is a filter, not a diagnosis, and it catches far fewer cases in adults under 45.</dd></div>
-        </dl></details></div></article><article><img class="shot" src="images/projects/omega.jpg" alt="Copy check app scoring a draft tagline against the words Omega and Cartier owners use" loading="lazy" width="1400" height="821"><div><h3>Omega & Cartier</h3><p>Omega owners talk about wearing and maintaining a tool. Cartier owners talk about choosing an object. Drawn from 25,000 forum posts.</p><div class="out"><a class="link" href="https://github.com/clarencemun/GA_proj3_Data-Driven-Marketing--Omega-Watches">View the code</a></div><details><summary>Behind the project</summary><ul class="tags" aria-label="Built with"><li class="tag">NLP</li><li class="tag">Sentiment</li><li class="tag">Topic analysis</li><li class="tag">Streamlit</li></ul><dl class="facts">
-          <div><dt>Problem</dt><dd>Cartier overtook Omega as the number two Swiss watch brand in 2020, and ad copy was still judged by opinion.</dd></div>
-          <div><dt>Approach</dt><dd>Compared the two owner communities' vocabulary, themes and sentiment with brand and model names removed, and built an app that checks a draft line against owner language.</dd></div>
-          <div><dt>Result</dt><dd><strong>Omega owners talk about wearing and maintaining a tool; Cartier owners about choosing an object.</strong> A brand classifier scores 85%, but only 73% once product names are hidden, so the gap is real but moderate.</dd></div>
-        </dl></details></div></article><article><img class="shot" src="images/projects/hdb.jpg" alt="HDB resale valuer estimating a 4-room flat at $925,000 with a chart of past sales in the block" loading="lazy" width="1400" height="821"><div><h3>HDB resale valuer</h3><p>A resale flat can be valued to within 3% from public data. Flats just inside a popular school’s 1 km line do not sell for more.</p><div class="out"><a class="link" href="https://github.com/clarencemun/GA_proj2_HDB-resale-price-predictor">View the code</a></div><details><summary>Behind the project</summary><ul class="tags" aria-label="Built with"><li class="tag">LightGBM</li><li class="tag">Backtesting</li><li class="tag">Geospatial</li><li class="tag">Streamlit</li></ul><dl class="facts">
-          <div><dt>Problem</dt><dd>Families buying near a preferred primary school need a fair price, and want to know whether the school adds to it.</dd></div>
-          <div><dt>Approach</dt><dd>Trained on 328,044 resale transactions from 2012 to 2026, and scored only on later sales the model had not seen. The school question compares flats just inside and just outside the 1 km priority line.</dd></div>
-          <div><dt>Result</dt><dd><strong>A flat can typically be valued to within 3%</strong>, against 8.9% for a town median worked out by hand. Flats just inside the 1 km line of a popular school do not sell for more.</dd></div>
-        </dl></details></div></article><article><img class="shot" src="images/projects/weather.jpg" alt="Chart of odds ratios for a fatal workplace incident by weather measure, with every interval crossing 1" loading="lazy" width="1400" height="821"><div><h3>Weather and workplace deaths</h3><p>No link could be shown between hotter or wetter days and workplace deaths. The sample is small, so a modest effect cannot be ruled out.</p><div class="out"><a class="link" href="https://github.com/clarencemun/GA_proj1_Weather-Construction-Fatalities">View the code</a></div><details><summary>Behind the project</summary><ul class="tags" aria-label="Built with"><li class="tag">Case-crossover</li><li class="tag">Conditional logistic regression</li><li class="tag">Power analysis</li></ul><dl class="facts">
-          <div><dt>Problem</dt><dd>Heat stress is a recognised hazard for outdoor workers, and Singapore is getting hotter.</dd></div>
-          <div><dt>Approach</dt><dd>A case-crossover study of 93 fatal incidents from 2021 to mid-2023: the weather on each incident day is compared with the same weekdays in the same month.</dd></div>
-          <div><dt>Result</dt><dd><strong>No link can be shown.</strong> Incident days were no hotter or wetter than comparable days. The sample is small, so a large effect is unlikely but a modest one cannot be ruled out.</dd></div>
-        </dl></details></div></article></div></section></details><section id="thoughts"><small>Perspectives · Speaking</small><h2>AI for the Modern Workplace.</h2><p class="intro">In this lunchtime talk for corporate teams, I use my own projects to show where AI saves time, how mistakes slip through and which decisions need a human check.</p><a class="link" href="#contact">Discuss a session ↗</a><h3 style="margin-top:54px">Writing</h3><p class="intro">On AI, data and work. Each began as a LinkedIn post, usually prompted by something in the news.</p><ul class="notelist"><li><a href="thoughts/loud-working-or-poor-management/"><time datetime="2026-12-27">27 December 2026</time><b>Loud working or poor management?</b><i>Apparently, we now have a term for something I've witnessed throughout much of my corporate career: "loud working". Sending emails late at night, staying in the office longer than necessary and making one's accomplishments disproportionately visible are hardly new workplace behaviours.</i></a></li><li><a href="thoughts/stolen-data/"><time datetime="2026-12-11">11 December 2026</time><b>What if the value of stolen data is changing?</b><i>Yet another week, another series of data breaches. This time involving James Cook University and Changi Airport Group, with the latter affecting approximately 1.7 million passengers. Over the past few weeks alone, we've seen incidents involving M1, Doctor Anywhere, Alliance Medinet, Fullerton Health, the Agency for Integrated Care and…</i></a></li><li><a href="thoughts/you-dont-need-ai-for-this/"><time datetime="2026-11-22">22 November 2026</time><b>“You don’t need AI for this.”</b><i>Perhaps the most valuable AI advice an SME can receive is: "You don't need AI for this." A recent Meta-commissioned YouGov survey found that 94% of Singapore small-business owners surveyed believe businesses need more guidance to realise the benefits of AI, even though 82% of those whose businesses have used AI reported productivity…</i></a></li></ul><div class="out" style="margin-top:22px"><a class="link" href="thoughts/">All articles ↗</a></div></section><div class="dark"><section id="about"><div><small>About Clarence</small><h2>I’ve always made things. Only the materials have changed.</h2><img class="portrait" src="images/portrait.jpg" alt="Portrait of Clarence Mun" width="640" height="800" loading="lazy"></div><div><p>As a child I spent hours sketching, folding origami and building scale models. My favourite moment was seeing something I’d imagined sitting on the table in front of me.</p><p>More than fifteen years at Sony Electronics in Singapore taught me how decisions get made and where information gets lost. In 2024, I retrained in data science.</p><p>Now I work as a consultant with Singapore SMEs, where the distance between spotting a problem and having to solve it is short. I am open to new projects.</p><p>Today I get that same quiet satisfaction when I see a dashboard I built open on someone’s screen every morning.</p><details id="approach"><summary>How I work</summary><p>I ask people to walk me through an ordinary day. Sometimes a clearer handover solves the problem. Sometimes it takes a new tool.</p><p>AI helps me build a first version quickly. I define the business rules, test exceptions with the people doing the work and plan for what happens if a platform changes.</p><p>I share those lessons in my talk <a href="talk/" style="text-decoration:underline;text-underline-offset:3px"><i>AI for the Modern Workplace: from AI adoption to human augmentation</i></a>. It is a 45-minute, non-technical session for workplace teams, first given as a lunchtime talk at JDE Peet’s in August 2025. I have since revised it as a 2026/2027 edition, ready for its next audience. It covers how far AI has come, thinking and communicating with AI, practical chat-assistant workflows, trust and bias, and what managers can do to make room for responsible use.</p><p>I also spent over five years volunteering to refurbish laptops, a good reminder to look at what we already have before buying something new.</p></details><details id="toolbox"><summary>Toolbox</summary><p><b>Generative AI.</b> Prompt design, persona and tone control, multi-model routing with OpenRouter, local models with Ollama.</p><p><b>Apps.</b> Python, Streamlit, web scraping, text-to-speech, image generation.</p><p><b>Data.</b> SQL, Pandas, scikit-learn, LightGBM, statsmodels, NLP, visualisation.</p><p><b>Business.</b> Business analysis, workflow design, commercial management, people development.</p></details></div></section></div><section id="contact"><small>Get in touch</small><h2>What’s taking up your team’s time?</h2><p>I’m a consultant and I’m open to new projects. Tell me about a stubborn spreadsheet, a difficult handover or an AI workshop you’re planning.</p><a class="primary" href="mailto:clarence@mun.sg">clarence@mun.sg ↗</a><div class="out"><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn ↗</a><a href="https://github.com/clarencemun">GitHub ↗</a></div></section></main><footer>Clarence Mun · Singapore<a href="#top">Back to top ↑</a></footer>
-<dialog aria-labelledby="heading"><form method="dialog"><button aria-label="Close project">×</button></form><div id="detail"></div><div class="modalactions"><a id="deep" hidden>Open full showcase ↗</a><button id="try">Quick demo ↓</button><button id="next">Next case →</button></div></dialog><script src="work.js?v=81209d2"></script><script src="lab.js"></script><script src="portfolio.js"></script></body></html>
+</section>
+<section class="doors" aria-label="Where to go next">
+  <a href="work.html"><small>Work</small><b>Inside the working day.</b><span>Dashboards and tools I designed for Singapore SMEs, rebuilt with fictional records so you can try them.</span><i>See the work →</i></a>
+  <a href="playground.html"><small>Playground</small><b>Built out of curiosity.</b><span>A story maker for families, a LinkedIn writing studio, a Gen Z copy rewriter and four data science questions.</span><i>Have a play →</i></a>
+  <a href="thoughts/"><small>Perspectives</small><b>On AI, data and work.</b><span>Short pieces, usually prompted by something in the news, and a talk for workplace teams.</span><i>Read them →</i></a>
+</section>
+<section class="latest" id="latest"><small>Latest perspective</small>
+  <ul class="notelist"><li><a href="thoughts/loud-working-or-poor-management/"><time datetime="2026-12-27">27 December 2026</time><b>Loud working or poor management?</b><i>Apparently, we now have a term for something I've witnessed throughout much of my corporate career: "loud working". Sending emails late at night, staying in the office longer than necessary and making one's accomplishments disproportionately visible are hardly new workplace behaviours.</i></a></li></ul>
+</section>
+</main>
+<footer><span>Clarence Mun · Singapore</span><span class="footlinks"><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
+<script>
+// The home page used to hold every section. Old links to a section go to its new page.
+(() => {
+  const moved = {work:'work.html#work', skills:'work.html#skills', judgement:'work.html#judgement', index:'work.html#index', showcases:'work.html#showcases', lab:'work.html#lab',
+    apps:'playground.html#apps', projects:'playground.html#projects', research:'playground.html#projects',
+    about:'about.html', approach:'about.html#approach', contact:'about.html#contact', thoughts:'thoughts/'};
+  const go = () => { const to = moved[location.hash.slice(1)]; if (to) location.replace(to) };
+  addEventListener('hashchange', go); go();
+})();
+</script>
+</body></html>
