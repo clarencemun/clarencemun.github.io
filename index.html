@@ -20,6 +20,48 @@
   <link rel="stylesheet" href="editorial.css?v=1">
 <link rel="stylesheet" href="showcase.css?v=1">
 <script src="showcase.js?v=1" defer></script>
+<style>
+#solve{border-top:1px solid var(--line);padding:clamp(36px,5vw,64px) 0;scroll-margin-top:52px}
+html:root #solve h2{font-size:clamp(36px,4.4vw,58px);margin:14px 0 30px}
+.solve-grid{display:grid;grid-template-columns:40% 1fr;gap:5%;align-items:start}
+.solve-menu{display:flex;flex-direction:column}
+#solve button,#solve select{font:inherit;color:inherit;cursor:pointer}
+#solve .solve-menu button{display:flex;gap:14px;align-items:center;background:none;border:0;border-bottom:1px solid var(--line);min-height:62px;padding:14px 10px;text-align:left;line-height:1.35}
+.solve-menu button span{font:12px var(--font);color:var(--ink-3)}
+#solve .solve-menu button[aria-pressed=true]{color:var(--accent);font-weight:600;background:#f5eee6}
+.solve-menu button[aria-pressed=true]::after{content:'→';margin-left:auto}
+#solve button:hover,#solve a:hover{color:var(--accent);text-decoration:underline;text-underline-offset:4px}
+#solve :focus-visible{outline:3px solid #176862;outline-offset:2px}
+#solve [hidden]{display:none}
+.solve-menu,#solve select,.solve-choices{display:none}
+.ready .solve-menu{display:flex}
+.ready .solve-choices{display:flex;flex-wrap:wrap;gap:8px}
+.solve-panel{padding:clamp(20px,2.5vw,34px);border-radius:18px;background:#eeefe8;min-width:0}
+.solve-panel+.solve-panel{margin-top:16px}
+.ready .solve-panel+.solve-panel{margin:0}
+.solve-meta{display:flex;flex-wrap:wrap;justify-content:space-between;gap:6px;font:var(--label);color:#295e55}
+html:root .solve-panel h3{font-size:clamp(28px,2.7vw,38px);margin:14px 0 20px}
+.solve-stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid #123e382b;padding:13px 0}
+.solve-stats div{display:grid;gap:3px;font-size:13px;color:#46544c}
+.solve-stats b{font-size:clamp(19px,2vw,24px);font-weight:600;color:#113f39}
+.solve-panel p{font-size:16px;line-height:1.45;margin:18px 0 14px}
+#solve .solve-choices button{min-height:44px;border:1px solid #18463d70;background:transparent;padding:9px 15px;border-radius:24px;font-size:14px;font-weight:500}
+#solve .solve-choices button[aria-pressed=true]{background:#133e3c;color:white}
+.solve-panel .why:empty{margin:0}
+.solve-panel .why{color:#12463d;border-left:2px solid #527e72;padding-left:12px}
+.solve-panel a{display:inline-flex;align-items:center;min-height:44px;font-weight:600;font-size:15px;margin-top:8px}
+#solve .solve-end{display:flex;flex-wrap:wrap;gap:16px 36px;justify-content:space-between;margin:24px 0 0;color:var(--ink-2);font-size:16px}
+.solve-end a{white-space:nowrap;text-decoration:underline;text-underline-offset:4px}
+#solve:not(.ready) .solve-grid{display:block}
+@media(max-width:800px){
+ #solve .solve-grid{display:block}
+ #solve .solve-menu{display:none}
+ #solve.ready select{display:block;width:100%;background:var(--paper);border:1px solid var(--ink-3);border-radius:10px;margin:0 0 16px;padding:12px 8px;font-size:16px}
+ #solve{scroll-margin-top:64px}
+ .solve-stats div{font-size:12px}
+ #solve .solve-choices button{flex-grow:1}
+}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -35,7 +77,7 @@
 <h1>I’ve always made things. <em>Only the materials have changed.</em></h1>
 <p class="roles">Business analyst, AI pragmatist and rapid prototypist.</p>
 <p class="pitch">I help Singapore SMEs make sense of messy data, simplify daily work and build tools their teams can use.</p>
-<div class="btns"><a class="btn solid" href="work.html">Explore my work →</a><a class="btn" href="about.html">About me</a></div></div>
+<div class="btns"><a class="btn solid" href="#solve">Explore my work ↓</a><a class="btn" href="about.html">About me</a></div></div>
 <div class="revenue" data-demo="sales">
 <div class="stamp">Revenue review <span>Sample data</span></div>
 <h2>Are sales really down?</h2>
@@ -44,6 +86,87 @@
 <div class="columns"><div style="--bar:78%">S$10,000<b>Jan</b></div><div style="--bar:84.24%">S$10,800<b>Feb</b></div><div style="--bar:50.54%">S$6,480<b>Mar · open</b></div></div>
 <div class="readout" aria-live="polite">March is still open. Select closed months to compare two complete months.</div>
 <a href="analytics.html#exec">Explore the dashboard ↗</a></div>
+</section>
+<section id="solve" aria-labelledby="solve-title">
+<small>Start with a problem</small>
+<h2 id="solve-title">What would you like to solve?</h2>
+<div class="solve-grid">
+<div class="solve-menu" role="group" aria-label="Choose a business problem"></div>
+<select aria-label="Choose a business problem"></select>
+<div>
+<article class="solve-panel" id="scenario-1" data-problem="Our data is scattered">
+<div class="solve-meta"><strong>Data engineering</strong><span>Fictional example</span></div>
+<h3>One order, three systems</h3>
+<div class="solve-stats"><div>Enquiry<b>E-17</b></div><div>Order<b>O-42</b></div><div>Invoice<b>I-81</b></div></div>
+<p id="decision-1">A customer enquires twice and places one order. How would you connect the records?</p>
+<div class="solve-choices" role="group" aria-labelledby="decision-1">
+<button aria-pressed="false" data-reason="Two people can share a name. A repeat customer can also place several orders in a day.">Match by name</button>
+<button aria-pressed="false" data-reason="Keep each source ID and record which enquiry led to the order. The invoice can then be traced back without counting the sale twice.">Link the record IDs</button>
+</div>
+<p class="why" role="status"></p>
+<a href="analytics.html#pipe">Explore the reporting pipeline →</a>
+</article>
+<article class="solve-panel" id="scenario-2" data-problem="Our reports don’t add up">
+<div class="solve-meta"><strong>Invoice reconciliation</strong><span>Fictional example</span></div>
+<h3>Would you publish this total?</h3>
+<div class="solve-stats"><div>Source<b>248</b></div><div>Imported<b>245</b></div><div>Difference<b>3</b></div></div>
+<p id="decision-2">Three invoices are missing from the morning report. What would you check first?</p>
+<div class="solve-choices" role="group" aria-labelledby="decision-2">
+<button aria-pressed="false" data-reason="Compare the source and imported IDs for the same period. Find the missing records and reconcile the amounts before releasing the report.">Compare invoice IDs</button>
+<button aria-pressed="false" data-reason="The count would match, but the amounts could still be wrong. Identify the missing invoices first.">Add three rows</button>
+</div>
+<p class="why" role="status"></p>
+<a href="analytics.html#dq">Check an import →</a>
+</article>
+<article class="solve-panel" id="scenario-3" data-problem="We juggle too many spreadsheets">
+<div class="solve-meta"><strong>FlowLedger</strong><span>Fictional example</span></div>
+<h3>Where did the third piece go?</h3>
+<div class="solve-stats"><div>Intake<b>3</b></div><div>Pressing<b>3</b></div><div>Packing<b>2</b></div></div>
+<p id="decision-3">Two stations disagree on the count. What should the packing team do?</p>
+<div class="solve-choices" role="group" aria-labelledby="decision-3">
+<button aria-pressed="false" data-reason="That erases the discrepancy and the evidence you need to investigate it.">Edit the intake count</button>
+<button aria-pressed="false" data-reason="Keep each count in the order history. Hold dispatch and check the handover between pressing and packing.">Flag the handover</button>
+</div>
+<p class="why" role="status"></p>
+<a href="production.html">Trace an order →</a>
+</article>
+<article class="solve-panel" id="scenario-4" data-problem="I can’t see what’s happening on site">
+<div class="solve-meta"><strong>SiteRounds</strong><span>Fictional example</span></div>
+<h3>Is the job complete?</h3>
+<div class="solve-stats"><div>Arrival<b>08:02</b></div><div>Checklist<b>Done</b></div><div>Inspection<b>Failed</b></div></div>
+<p id="decision-4">The cleaner signed in and completed the checklist. The supervisor found a missed area. What happens next?</p>
+<div class="solve-choices" role="group" aria-labelledby="decision-4">
+<button aria-pressed="false" data-reason="Preserve the original checklist, assign the missed area and record a second inspection. The supervisor can see what remains open.">Open a follow-up</button>
+<button aria-pressed="false" data-reason="The checklist shows what was recorded. The failed inspection still needs an owner and a follow-up.">Close the job</button>
+</div>
+<p class="why" role="status"></p>
+<a href="field.html">Inspect a site →</a>
+</article>
+<article class="solve-panel" id="scenario-5" data-problem="We want to use AI responsibly">
+<div class="solve-meta"><strong>AI for the Modern Workplace</strong><span>Fictional example</span></div>
+<h3>Can this reply go out?</h3>
+<div class="solve-stats"><div>Policy<b>7 days</b></div><div>AI draft<b>14 days</b></div><div>Status<b>Unsent</b></div></div>
+<p id="decision-5">An AI assistant has drafted a customer reply with the wrong refund window. What would you change?</p>
+<div class="solve-choices" role="group" aria-labelledby="decision-5">
+<button aria-pressed="false" data-reason="A second answer can repeat the first mistake. Give the reviewer the current policy alongside the draft.">Ask AI to confirm</button>
+<button aria-pressed="false" data-reason="Verify the current policy and any exceptions. Have a person approve the refund terms before the customer receives the reply.">Check the source</button>
+</div>
+<p class="why" role="status"></p>
+<a href="talk/">Explore the workplace AI session →</a>
+</article>
+<article class="solve-panel" id="scenario-6" data-problem="I have an idea. Where do I start?">
+<div class="solve-meta"><strong>DecisionBrief</strong><span>Fictional example</span></div>
+<h3>Test one pricing decision.</h3>
+<div class="solve-stats"><div>Our quote<b>$60</b></div><div>Other quote<b>$48</b></div><div>Delivery<b>Extra</b></div></div>
+<p id="decision-6">A team wants a price comparison tool. What would you prototype first?</p>
+<div class="solve-choices" role="group" aria-labelledby="decision-6">
+<button aria-pressed="false" data-reason="Take one real buying decision. Match service scope, delivery and minimum charges, then ask the team if the comparison changes their recommendation.">Compare one service</button>
+<button aria-pressed="false" data-reason="A long list can hide differences in scope. Start by testing whether the cheapest quote still wins once delivery is included.">Rank every supplier</button>
+</div>
+<p class="why" role="status"></p>
+<a href="market.html">Try the pricing prototype →</a>
+</article></div></div>
+<div class="solve-end"><a href="work.html">Browse all work →</a><span>Have a different problem in mind? <a href="about.html#contact">Get in touch →</a></span></div>
 </section>
 <section class="tryouts"><small>Selected projects</small><h2>Try a little of each.</h2>
 <div class="demos"><article><div data-demo="flow" class="trial flow"><div class="stamp">Order #1048 <span>Sample</span></div><div class="pieces" aria-hidden="true"><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg></div><div class="promptline">Intake · Pressing · Packing</div><div class="answer" aria-live="polite"><strong>3 pieces received</strong><div>All three pieces are ready for pressing.</div></div><div class="pick" role="group" aria-label="Order #1048 example"><button type="button" aria-pressed="true">Intake</button><button type="button" aria-pressed="false">Pressing</button><button type="button" aria-pressed="false">Packing</button></div></div><h3>FlowLedger</h3><p>Follow three garments through a laundry order. Where does the count change?</p><a class="more" href="production.html">Trace an order →</a></article><article><div data-demo="pip" class="trial pip"><div class="stamp">TaleR Swift <span>Sample</span></div><img src="images/apps/pip.svg?v=1" alt="Pip sailing by moonlight"><div class="promptline">Pip and the paper moon</div><div class="answer" aria-live="polite"><strong>The little sailor</strong><div>Pip folded a map into a boat. There was just enough room for a rabbit and a wish.</div></div><div class="pick" role="group" aria-label="TaleR Swift example"><button type="button" aria-pressed="true">Page 1</button><button type="button" aria-pressed="false">Page 2</button><button type="button" aria-pressed="false">Page 3</button></div></div><h3>TaleR Swift</h3><p>Turn a child’s idea into an illustrated bedtime story with narration.</p><a class="more" href="playground.html#taler-swift">Explore the story maker →</a></article><article><div data-demo="copy" class="trial copy"><div class="stamp">nocap copy <span>Sample</span></div><div class="promptline">Freshly roasted coffee delivered within 48 hours.</div><div class="answer" aria-live="polite"><strong>Fresh roast, at yours in 48h</strong><div></div></div><div class="pick" role="group" aria-label="nocap copy example"><button type="button" aria-pressed="true">lowkey</button><button type="button" aria-pressed="false">mid</button><button type="button" aria-pressed="false">unhinged</button></div></div><h3>nocap copy</h3><p>Give one coffee delivery promise three different voices.</p><a class="more" href="playground.html#nocap-copy">Try the copywriter →</a></article></div><a class="more" href="playground.html">Visit the Playground for all three AI apps and four data science projects →</a></section>
@@ -61,6 +184,41 @@
     about:'about.html', approach:'about.html#approach', contact:'about.html#contact', thoughts:'thoughts/'};
   const go = () => { const to = moved[location.hash.slice(1)]; if (to) location.replace(to) };
   addEventListener('hashchange', go); go();
+})();
+</script>
+<script>
+(() => {
+ const section = document.getElementById('solve');
+ const select = section.querySelector('select');
+ const menu = section.querySelector('.solve-menu');
+ const panels = Array.from(section.querySelectorAll('.solve-panel'));
+ function show(index) {
+   select.selectedIndex = index;
+   panels.forEach((panel,i) => {
+     panel.hidden = i !== index;
+     menu.children[i].setAttribute('aria-pressed',String(i === index));
+   });
+ }
+ panels.forEach((panel,i) => {
+   const label = panel.dataset.problem;
+   const trigger = document.createElement('button');
+   const number = document.createElement('span');
+   number.textContent = String(i+1).padStart(2,'0');
+   number.setAttribute('aria-hidden','true');
+   trigger.append(number,label);
+   trigger.setAttribute('aria-controls',panel.id);
+   trigger.addEventListener('click',()=>show(i));
+   menu.append(trigger);
+   select.add(new Option(label,String(i)));
+   const choices = panel.querySelectorAll('button');
+   choices.forEach(choice=>choice.addEventListener('click',()=>{
+     choices.forEach(b=>b.setAttribute('aria-pressed',String(b===choice)));
+     panel.querySelector('.why').textContent = choice.dataset.reason;
+   }));
+ });
+ select.addEventListener('change',()=>show(select.selectedIndex));
+ show(0);
+ section.classList.add('ready');
 })();
 </script>
 </body></html>
