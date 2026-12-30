@@ -61,6 +61,24 @@ html:root .solve-panel h3{font-size:clamp(28px,2.7vw,38px);margin:14px 0 20px}
  .solve-stats div{font-size:12px}
  #solve .solve-choices button{flex-grow:1}
 }
+
+#cases{border-top:1px solid var(--line);padding:clamp(36px,5vw,64px) 0;scroll-margin-top:90px}
+#cases .case-heading{display:flex;gap:16px;align-items:center;justify-content:space-between;flex-wrap:wrap;margin:14px 0 30px}
+html:root #cases h2{font-size:clamp(36px,4.4vw,58px);margin:0}
+#cases .case-heading a{font-size:15px;text-decoration:underline;text-underline-offset:5px;padding:8px 0}
+#cases .feature-grid-mun{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:clamp(14px,2vw,28px)}
+#cases .feature-link-mun{display:flex;flex-direction:column;text-decoration:none;color:var(--ink);min-width:0}
+#cases .illustration{border-radius:18px;overflow:hidden;display:grid;place-items:center;margin-bottom:20px}
+#cases svg{display:block;width:100%;max-width:420px;height:auto;transition:transform .35s ease;font:500 14px system-ui;letter-spacing:0}
+#cases .subject{font-size:13px;font-weight:600;color:var(--ink-2)}
+html:root #cases h3{font-size:clamp(26px,2.5vw,34px);margin:10px 0;line-height:1.1}
+#cases p{font-size:16px;line-height:1.48;margin:0 0 16px;color:var(--ink-2)}
+#cases .begin{margin-top:auto;color:#134f43;font-size:15px;font-weight:650}
+#cases a:focus-visible{outline:3px solid var(--accent);outline-offset:5px}
+#cases .feature-link-mun:is(:focus-visible,:hover) .begin{text-decoration:underline;text-underline-offset:4px}
+@media(prefers-reduced-motion:no-preference) and (hover:hover){#cases .feature-link-mun:hover svg{transform:scale(1.04)}}
+@media(max-width:850px){#cases .feature-grid-mun{grid-template-columns:1fr;gap:30px}#cases .feature-link-mun{display:grid;grid-template-columns:40% 1fr;column-gap:24px;align-content:center}#cases .illustration{grid-row:1/5;margin:0}#cases .case-heading{gap:6px}}
+@media(max-width:600px){#cases .feature-link-mun{display:flex}#cases .illustration{margin-bottom:15px}#cases svg{max-width:325px}#cases .case-heading{display:block}#cases .case-heading a{display:inline-block;margin-top:8px}#cases .feature-grid-mun{gap:36px}}
 </style>
 </head>
 <body>
@@ -77,7 +95,7 @@ html:root .solve-panel h3{font-size:clamp(28px,2.7vw,38px);margin:14px 0 20px}
 <h1>I’ve always made things. <em>Only the materials have changed.</em></h1>
 <p class="roles">Business analyst, AI pragmatist and rapid prototypist.</p>
 <p class="pitch">I help Singapore SMEs make sense of messy data, simplify daily work and build tools their teams can use.</p>
-<div class="btns"><a class="btn solid" href="#solve">Explore my work ↓</a><a class="btn" href="about.html">About me</a></div></div>
+<div class="btns"><a class="btn solid" href="#cases">Explore my work ↓</a><a class="btn" href="about.html">About me</a></div></div>
 <div class="revenue" data-demo="sales">
 <div class="stamp">Revenue review <span>Sample data</span></div>
 <h2>Are sales really down?</h2>
@@ -87,6 +105,57 @@ html:root .solve-panel h3{font-size:clamp(28px,2.7vw,38px);margin:14px 0 20px}
 <div class="readout" aria-live="polite">March is still open. Select closed months to compare two complete months.</div>
 <a href="analytics.html#exec">Explore the dashboard ↗</a></div>
 </section>
+<section id="cases" aria-labelledby="cases-title">
+<small>Interactive case studies</small>
+<div class="case-heading"><h2 id="cases-title">What would you decide?</h2><a href="#solve">Find a problem you recognise ↓</a></div>
+<div class="feature-grid-mun">
+<a class="feature-link-mun" href="invoices.html">
+<div class="illustration" style="background:#d8e9df" aria-hidden="true"><svg viewBox="0 0 352 216" xmlns="http://www.w3.org/2000/svg">
+
+<g transform="translate(65 36) rotate(-9 112 71)" fill="#226557"><rect width="224" height="142" rx="10"/><path d="M13 20h65m-65 9h32" stroke="#accfc0" stroke-width="3"/></g>
+<g transform="translate(68 40) rotate(3 112 71)" fill="#15483e"><rect width="224" height="142" rx="10" fill="#fffdf7"/>
+<text x="18" y="28" font-size="12">Morning import</text>
+<text x="18" y="61" font-size="27" font-weight="650">S$9,130</text>
+<text x="154" y="58" fill="#aa3426">−4.1%</text>
+<path d="M18 123H206" stroke="#d5d9ce"/>
+<path d="M22 123V90H58V123M70 123V84H106V123M118 123V78H154V123" fill="#32806d"/>
+<path d="M166 123V80H202V123" fill="#c76142"/>
+<path d="M166 78V66H202V78" fill="none" stroke="#c76142" stroke-dasharray="3 3"/></g>
+</svg></div>
+<span class="subject">Business intelligence</span><h3>Did sales really fall?</h3>
+<p>Three invoices are missing. Find out whether the team should cut its advertising budget.</p><span class="begin">Check the figures →</span>
+</a>
+<a class="feature-link-mun" href="operations.html">
+<div class="illustration" style="background:#f1e4cd" aria-hidden="true"><svg viewBox="0 0 352 216" xmlns="http://www.w3.org/2000/svg">
+
+<g transform="translate(54 37) rotate(-3 122 71)" fill="#694428">
+<rect width="244" height="146" rx="12" fill="#fffaf0"/>
+<text x="16" y="27" font-size="13">Order #1048</text><text x="171" y="27" font-size="13">Packing</text>
+<path d="M16 42H228" stroke="#d1bfa9" stroke-dasharray="4 3"/>
+<g transform="translate(49 83)" stroke="#a05d37" fill="#a05d37"><path d="M-12 -23L-32 -12L-23 3L-15 -1V26H15V-1L23 3L32 -12L12 -23Q0 -8 -12 -23Z" stroke-linejoin="round" stroke-width="2"/></g>
+<g transform="translate(122 83)" stroke="#a05d37" fill="#a05d37"><path d="M-12 -23L-32 -12L-23 3L-15 -1V26H15V-1L23 3L32 -12L12 -23Q0 -8 -12 -23Z" stroke-linejoin="round" stroke-width="2"/></g>
+<g transform="translate(195 83)" fill="none" stroke="#a05d37" stroke-dasharray="4 3"><path d="M-12 -23L-32 -12L-23 3L-15 -1V26H15V-1L23 3L32 -12L12 -23Q0 -8 -12 -23Z" stroke-linejoin="round" stroke-width="2"/></g>
+<text x="195" y="96" text-anchor="middle" font-size="22">?</text>
+<path d="M21 127h128" stroke="#a05d37" stroke-width="5" stroke-linecap="round"/><path d="M166 127h56" stroke="#ddc7a9" stroke-width="5" stroke-linecap="round"/></g>
+</svg></div>
+<span class="subject">Operational systems</span><h3>Who takes it from here?</h3>
+<p>One waistcoat is missing at packing. Follow the handover and decide when the order can leave.</p><span class="begin">Take over the shift →</span>
+</a>
+<a class="feature-link-mun" href="ai-adoption.html">
+<div class="illustration" style="background:#e3e3f3" aria-hidden="true"><svg viewBox="0 0 352 216" xmlns="http://www.w3.org/2000/svg">
+
+<g transform="translate(45 34) rotate(-4 110 44)"><rect width="199" height="72" rx="14" fill="#494878"/><text x="19" y="27" font-size="12" fill="#e5e3ff">Refund policy</text><text x="19" y="52" fill="white" font-size="19">Within 7 days</text></g>
+<g transform="translate(92 99) rotate(3 104 40)" fill="#383659">
+<path d="M14 0H202Q216 0 216 14V82L193 70H14Q0 70 0 56V14Q0 0 14 0" fill="#fffdf8"/>
+<text x="16" y="24" font-size="12">AI draft · Unsent</text>
+<rect x="75" y="32" width="76" height="26" rx="4" fill="#ffd3ba"/>
+<text x="16" y="51" font-size="18">Within 14 days</text>
+<path d="M177 52l3-8 15-15 5 5-15 15z" fill="none" stroke="#827fad" stroke-width="3" stroke-linecap="round"/></g>
+</svg></div>
+<span class="subject">Practical AI adoption</span><h3>Would you let AI reply?</h3>
+<p>A refund draft makes two promises. Check the wording, then see if AI can beat a good template.</p><span class="begin">Review the reply →</span>
+</a>
+</div></section>
 <section id="solve" aria-labelledby="solve-title">
 <small>Start with a problem</small>
 <h2 id="solve-title">What would you like to solve?</h2>
