@@ -1,0 +1,62 @@
+<!doctype html>
+<html lang="en-GB"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>Rebuilding an 11-inch MacBook Air · Clarence Mun</title><link rel="canonical" href="https://mun.sg/macbook-air-11/"><meta name="description" content="Rebuilding an 11-inch MacBook Air with 16 GB of memory, an NVMe SSD and ChromeOS Flex.">
+<style>
+@font-face{font-family:News;src:url(/assets/rebuilds/news.woff2)}@font-face{font-family:News;font-style:italic;src:url(/assets/rebuilds/news-italic.woff2)}
+*{box-sizing:border-box}body{--paper:#fbfaf6;--ink:#171915;--muted:#545750;--line:#18211a38;--accent:#ae3023;--panel:#e9eee7;margin:0;background:var(--paper);color:var(--ink);font:16px/1.55 -apple-system,BlinkMacSystemFont,Arial,sans-serif}
+main,nav,footer{width:min(92%,1090px);margin:auto}nav,footer,.row{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:10px}nav,footer{min-height:72px;border-bottom:1px solid var(--line)}a{color:inherit;text-underline-offset:5px}nav a{text-decoration:none}a:hover,em,.brand i{color:var(--accent)}.brand{font:500 27px News;letter-spacing:-.05em}.brand i{font-style:normal;font-size:.85em;margin:0 3px}small,nav a:last-child,footer{font:600 12px/1.4 system-ui;letter-spacing:.09em;text-transform:uppercase}small{color:var(--accent)}
+header,section{padding:clamp(40px,6vw,86px) 0}header,.parts,.charge{display:grid;grid-template-columns:1fr 1fr;align-items:center;gap:7%}
+h1,h2,h3{font:400 clamp(37px,4.4vw,58px)/1.04 News,Georgia;letter-spacing:-.04em;text-wrap:balance;margin:18px 0}h1{font-size:clamp(52px,6.1vw,78px);margin:26px 0}h1 em{display:block}
+p{margin:0 0 1em;max-width:55ch}header p,.last p,.charge p,.intro{font:400 clamp(20px,1.9vw,24px)/1.42 News,Georgia}
+figure{margin:0}img{display:block;width:100%;height:auto;border-radius:18px}figcaption{font-size:14px;line-height:1.45;color:var(--muted);margin-top:12px}
+header img{aspect-ratio:1.03;object-fit:cover;object-position:57% center}
+header a{display:inline-flex;align-items:center;margin-top:10px;background:var(--ink);color:var(--paper);font-size:15px;font-weight:600;padding:12px 20px;border-radius:30px;text-decoration:none}header a:hover{background:var(--accent);color:var(--paper)}
+section{border-top:1px solid var(--line)}
+.numbers{display:grid;grid-template-columns:repeat(3,1fr);padding:34px 0;border-top:1px solid var(--line)}
+.numbers div{padding-left:12%;border-left:1px solid var(--line);color:var(--muted);font-size:15px}.numbers div:first-child{padding:0;border:0}
+.numbers strong{display:block;font:400 clamp(25px,3.6vw,44px)/1.15 News;letter-spacing:-.04em;color:var(--ink)}
+details{border-top:1px solid var(--line)}summary{cursor:pointer;display:flex;justify-content:space-between;align-items:center;gap:16px;font-size:16px;font-weight:600;list-style:none;padding:14px 0}
+summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size:20px;color:var(--accent)}details[open] summary:after{content:'−'}details p{color:var(--muted);font-size:15px}
+.parts img{max-height:665px;object-fit:cover;object-position:60% 58%}
+.charge{grid-template-columns:.9fr 1.1fr}.charge img{aspect-ratio:1;object-fit:cover;object-position:center 32%}
+.last img{margin-top:28px}
+.close{background:var(--panel);border-radius:20px;border:0;padding:clamp(26px,5vw,66px);margin-bottom:60px}
+.close p{font:400 clamp(28px,3.3vw,44px)/1.15 News;letter-spacing:-.03em;max-width:32ch}
+.close a{font-weight:600;font-size:15px}footer{border-top:1px solid var(--line);border-bottom:0}
+:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+@media(prefers-color-scheme:dark){body{--paper:#171917;--ink:#f6f3e9;--muted:#c7cabe;--line:#ffffff38;--accent:#ff9984;--panel:#23372e}}
+@media(max-width:760px){header,.parts,.charge{grid-template-columns:1fr;gap:26px}header img,.charge img{aspect-ratio:auto}h1{font-size:clamp(43px,10vw,62px)}.parts figure{order:2}.parts img{max-height:none}.numbers{padding:20px 0}.numbers div{font-size:12px;padding:0 5px 0 9px}.numbers strong{font-size:clamp(19px,5.8vw,29px)}nav a:last-child{font-size:10px}.close{margin-bottom:36px}footer{font-size:10px}}
+@media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}details[open] p{animation:show .28s ease-out}@keyframes show{from{opacity:.5;transform:translateY(4px)}}}
+
+header img{aspect-ratio:auto}.parts>*{min-width:0}
+.meter{height:9px;border-radius:8px;background:var(--accent);margin:8px 0 20px}.half{width:50%;background:var(--muted)}
+.zoom{overflow:auto;border-radius:16px}.zoom img{max-height:none}.zoom.large img{width:1024px}
+button{background:none;color:var(--accent);padding:10px 0;border:none;font:600 14px system-ui;cursor:pointer;text-decoration:underline;text-underline-offset:4px}
+.spec{margin:30px 0}.close p{max-width:39ch}
+</style></head>
+<body id="top"><nav><a class="brand" href="https://mun.sg/">mun<i>•</i>sg</a><a href="https://mun.sg/about.html#beyond">← Beyond work</a></nav>
+<main>
+<header><div><small>Beyond the screen &nbsp; / &nbsp; MacBook Air</small>
+<h1>Still 11 inches. <em>Twice the memory.</em></h1>
+<p>The part of this MacBook Air I most wanted to keep was its size. The part I wanted to change was soldered to the logic board.</p>
+<a href="#inside">See what changed ↓</a></div>
+<figure><img src="/assets/rebuilds/macbook-air-11-display.webp" alt="The rebuilt 11-inch MacBook Air playing a display test video of a blue and yellow macaw."></figure></header>
+<div class="numbers"><div><strong>A1465</strong>Model</div><div><strong>Under S$400</strong>Project cost</div><div><strong>ChromeOS Flex</strong>Operating system</div></div>
+<section class="parts" id="inside">
+<figure><div class="zoom" id="diag" tabindex="0" aria-label="Diagnostics photograph"><img src="/assets/rebuilds/macbook-air-11-diagnostics.webp" alt="ChromeOS Diagnostics showing an Intel Core i7-5557U and 14.21 GB available out of 16.00 GB."></div>
+<figcaption>ChromeOS Diagnostics on the rebuilt Air. The figure to look for is the total memory, just above the bottom of the screen.</figcaption>
+<button aria-controls="diag" aria-expanded="false" onclick="const box=document.getElementById('diag'),on=box.classList.toggle('large');this.setAttribute('aria-expanded',on);this.textContent=on?'Fit photograph':'Enlarge diagnostics';box.scrollLeft=(box.scrollWidth-box.clientWidth)*.45">Enlarge diagnostics</button></figure>
+<div><small>01 &nbsp; / &nbsp; The rebuild</small>
+<h2>Getting to <em>16 GB.</em></h2>
+<p>The Air came with 8 GB of memory and no slots for more. To double it, I fitted a replacement logic board with 16 GB and a 3.1 GHz Intel Core i7 already on it.</p>
+<div class="spec">
+<div class="row"><span>Before · macOS Big Sur</span><b>8 GB</b></div><div class="meter half"></div>
+<div class="row"><span>After · ChromeOS Flex</span><b>16 GB</b></div><div class="meter"></div></div>
+<details><summary>Processor and memory</summary><p>The custom 820-00164 board came fitted with an Intel Core i7-5557U and 16 GB of RAM. I swapped the board as a unit.</p></details>
+<details><summary>Storage and cooling</summary><p>I fitted an NVMe SSD using an adaptor and replaced the cooling fan.</p></details>
+<details><summary>Display and software</summary><p>I added a matte screen protector and installed ChromeOS Flex. The macaw photograph shows the video I used to check the display.</p></details>
+</div></section>
+<section class="close"><small>02 &nbsp; / &nbsp; A note from the workbench</small>
+<h2>The missing photograph.</h2>
+<p>I have three photos of this Air. One before I opened it up and two after I put it back together. The bit in between needed my full attention, so I left the camera alone.</p>
+<a href="#top">Back to the Air ↑</a></section></main>
+<footer><a href="https://mun.sg/">Clarence Mun</a><a href="https://mun.sg/about.html#beyond">More beyond work ↗</a></footer></body></html>
