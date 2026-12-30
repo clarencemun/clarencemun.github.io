@@ -3,18 +3,61 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Thoughts · Clarence Mun</title>
-  <meta name="description" content="Thoughts on AI, data and work by Clarence Mun. Each began as a LinkedIn post.">
+  <title>Perspectives · Clarence Mun</title>
+  <meta name="description" content="Perspectives on AI, data and work by Clarence Mun. Each began as a LinkedIn post.">
   <meta name="author" content="Clarence Mun">
-  <meta property="og:type" content="article">
-  <meta property="og:title" content="Thoughts">
-  <meta property="og:description" content="Thoughts on AI, data and work by Clarence Mun. Each began as a LinkedIn post.">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Perspectives">
+  <meta property="og:description" content="Perspectives on AI, data and work by Clarence Mun. Each began as a LinkedIn post.">
   <meta property="og:image" content="https://mun.sg/images/og.png">
   <link rel="canonical" href="https://mun.sg/thoughts/">
   <link rel="icon" type="image/svg+xml" href="../favicon.svg">
   <link rel="stylesheet" href="../style.css"><link rel="stylesheet" href="../github.css"><link rel="stylesheet" href="../blend.css"><link rel="stylesheet" href="../thoughts/thoughts.css">
   <link rel="preload" href="../fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="../editorial.css?v=1">
+<style>
+html{color-scheme:light dark}
+html:root .top{background:var(--paper);background:color-mix(in srgb,var(--paper) 92%,transparent);backdrop-filter:blur(18px)}
+main.notepage{width:min(92%,1080px);padding-top:clamp(38px,6vw,86px)}
+html:root #main h1{font-size:clamp(48px,7vw,86px);letter-spacing:-.05em;margin:18px 0}
+#main .kicker{color:var(--accent);font:var(--label);letter-spacing:.1em}
+#main .sub{margin:0;max-width:54ch;font:400 clamp(21px,2.4vw,28px)/1.35 var(--serif)}
+#main .filters:not([hidden]){display:flex;gap:8px;flex-wrap:wrap;margin:32px 0}
+#main .filters button{font:550 15px/1.2 system-ui;color:var(--ink);background:none;border:1px solid var(--line);border-radius:30px;padding:10px 17px;min-height:44px;cursor:pointer}
+#main .filters button[aria-pressed=true]{background:var(--ink);color:var(--paper)}
+#main .archive,#main .by{display:flex;justify-content:space-between;align-items:center;flex-wrap:wrap;gap:6px 12px;font-size:14px;color:var(--ink-2)}
+#main .archive{margin:24px 0 14px}
+#main .archive a{color:inherit;text-decoration:underline;text-underline-offset:4px}
+#main .notelist{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:0 6%;border:0;margin:0;padding:0}
+#main li[hidden]{display:none}
+#main li{border-top:1px solid var(--line)}
+#main li a{color:var(--ink);border:none;padding:32px 0;display:flex;flex-direction:column;height:100%;box-sizing:border-box}
+#main .by span{color:var(--accent);font:var(--label);text-transform:uppercase;letter-spacing:.08em}
+#main .by time{font-size:16px;color:var(--ink-2)}
+html:root #main li b{margin:16px 0 10px;font-size:clamp(27px,2.8vw,36px);line-height:1.09;letter-spacing:-.03em;text-wrap:balance}
+html:root #main li i{font:400 16px/1.54 var(--font,system-ui);margin:0 0 22px;color:var(--ink-2)}
+#main .read{color:#13584c;margin-top:auto;font-size:15px;font-weight:600}
+#main li:first-child{grid-column:1/-1;border:none;background:#e8eee6;border-radius:22px;margin-bottom:30px}
+#main li:first-child a{padding:clamp(24px,4vw,50px)}
+html:root #main li:first-child b{font-size:clamp(34px,4.4vw,55px);max-width:25ch}
+#main li:first-child i{max-width:65ch}
+#main .note{padding:24px 0;border-top:1px solid var(--line);color:var(--ink-2);font-size:15px;line-height:1.55}
+#main :focus-visible{outline:3px solid #c4572c;outline-offset:3px}
+@media(max-width:710px){#main .notelist{grid-template-columns:1fr}#main .filters button{font-size:14px;padding:9px 13px}#main li a{padding:24px 0}}
+@media(prefers-color-scheme:dark){
+ html:root{--paper:#171917;--ink:#f6f3e9;--ink-2:#d0d0c6;--ink-3:#b1b7ab;--line:#ffffff36;--accent:#ff9984;--accent-text:#ff9984}
+ html:root,html:root body{background:var(--paper);color:var(--ink)}
+ .top .mark,.top .nav a,footer a{color:var(--ink)}
+ #main li:first-child{background:#223630}
+ #main .read{color:#abe9d7}
+}
+@media(prefers-reduced-motion:no-preference){
+ #main .read{transition:transform .22s}
+ #main li a:hover .read{transform:translateX(5px)}
+ #main li:not([hidden]){animation:appear .28s ease-out}
+ @keyframes appear{from{opacity:.6;transform:translateY(5px)}}
+}
+</style>
 </head>
 <body>
 <header class="top"><div class="wrap">
@@ -23,19 +66,68 @@
 </div></header>
 
 <main id="main" class="notepage">
-  <span class="kicker">Clarence Mun</span>
-  <h1>Thoughts</h1>
-  <p class="sub">On AI, data and work. Each began as a LinkedIn post, usually prompted by something in the news. Several belong to a series I call TMYK, The More You Know.</p>
-  <ul class="notelist">
-    <li><a href="loud-working-or-poor-management/"><time datetime="2026-12-27">27 December 2026</time><b>Loud working or poor management?</b><i>Apparently, we now have a term for something I've witnessed throughout much of my corporate career: "loud working". Sending emails late at night, staying in the office longer than necessary and making one's accomplishments disproportionately visible are hardly new workplace behaviours.</i></a></li>
-    <li><a href="stolen-data/"><time datetime="2026-12-11">11 December 2026</time><b>What if the value of stolen data is changing?</b><i>Yet another week, another series of data breaches. This time involving James Cook University and Changi Airport Group, with the latter affecting approximately 1.7 million passengers. Over the past few weeks alone, we've seen incidents involving M1, Doctor Anywhere, Alliance Medinet, Fullerton Health, the Agency for Integrated Care and…</i></a></li>
-    <li><a href="you-dont-need-ai-for-this/"><time datetime="2026-11-22">22 November 2026</time><b>“You don’t need AI for this.”</b><i>Perhaps the most valuable AI advice an SME can receive is: "You don't need AI for this." A recent Meta-commissioned YouGov survey found that 94% of Singapore small-business owners surveyed believe businesses need more guidance to realise the benefits of AI, even though 82% of those whose businesses have used AI reported productivity…</i></a></li>
-    <li><a href="hire-you-over-a-29-dollar-ai-tool/"><time datetime="2026-10-09">9 October 2026</time><b>Why should we hire you over a $29 AI tool?</b><i>Perhaps that’s a question worth asking. A recent article reported that a Singapore jobseeker was asked during an interview why the company should hire them instead of paying $29 a month for an AI tool.</i></a></li>
-    <li><a href="a-probability-score-is-not-proof/"><time datetime="2026-08-17">17 August 2026</time><b>A probability score is not proof</b><i>I've been saying this for a long time. AI detectors were never a reliable way to determine whether a student had used AI improperly. A probability score is not evidence of misconduct, and "85% AI-generated" does not magically become a fact because it came from a piece of software.</i></a></li>
-    <li><a href="healthy-for-whom/"><time datetime="2026-05-08">8 May 2026</time><b>Healthy for whom?</b><i>The more I look at Singapore’s employment numbers, the more I think the real question is not whether the labour market is “healthy”. It is healthy for whom? MOM’s 2025 labour market data showed that total employment grew by 55,500. Sounds reassuring. But 43,900 of those jobs went to non-residents, while 11,600 went to residents.</i></a></li>
-    <li><a href="overqualification/"><time datetime="2026-04-14">14 April 2026</time><b>When “overqualification” becomes a convenient explanation</b><i>This was a painful read. Not because the issue isn’t real, but because of how it’s being explained. “Younger workers… are likely still building experience…” That may be true. But “likely” is an assumption, not something evidenced in the data.</i></a></li>
-  </ul>
+<span class="kicker">Clarence Mun · Selected writing</span>
+<h1>Perspectives</h1>
+<p class="sub">I write about the assumptions we make at work, the numbers we trust and the decisions we’re willing to hand over to technology.</p>
+<div class="filters" role="group" aria-label="Filter writing by topic" hidden><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">Work culture</button><button type="button" aria-pressed="false">Applied AI</button><button type="button" aria-pressed="false">Data &amp; judgement</button><button type="button" aria-pressed="false">Technology</button></div>
+<div class="archive"><span id="total" role="status">13 pieces</span><a href="https://www.linkedin.com/in/clarencemun/">Clarence on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></a></div>
+<ul class="notelist"><li data-topic="Work culture"><a href="loud-working-or-poor-management/">
+<div class="by"><span>Work culture</span><time datetime="2026-12-27">27 December 2026</time></div>
+<b>Loud working or poor management?</b><i>When late emails and frequent updates become signs of commitment, what have managers taught people to value?</i>
+<span class="read">Read on mun.sg →</span></a></li><li data-topic="Technology"><a href="stolen-data/">
+<div class="by"><span>Technology</span><time datetime="2026-12-11">11 December 2026</time></div>
+<b>What if the value of stolen data is changing?</b><i>After a string of breaches in Singapore, I wondered what a newly leaked record adds to everything already known about us.</i>
+<span class="read">Read on mun.sg →</span></a></li><li data-topic="Applied AI"><a href="you-dont-need-ai-for-this/">
+<div class="by"><span>Applied AI</span><time datetime="2026-11-22">22 November 2026</time></div>
+<b>“You don’t need AI for this.”</b><i>Before buying an AI subscription, I’d ask a small business owner to walk me through the job they want it to do.</i>
+<span class="read">Read on mun.sg →</span></a></li><li data-topic="Work culture"><a href="hire-you-over-a-29-dollar-ai-tool/">
+<div class="by"><span>Work culture</span><time datetime="2026-10-09">9 October 2026</time></div>
+<b>Why should we hire you over a $29 AI tool?</b><i>A jobseeker gets a question about the price of software. I’d like to know which responsibilities the employer expects that subscription to take on.</i>
+<span class="read">Read on mun.sg →</span></a></li><li data-topic="Work culture"><a href="https://www.linkedin.com/posts/clarencemun_is-ai-stealing-your-job-activity-7502209747950051328-k1lt" rel="noopener">
+<div class="by"><span>Work culture</span><time datetime="2026-09">September 2026</time></div>
+<b>Who covers your leave when AI makes the team leaner?</b><i>Suppose one person can now do the work of two. When that person goes on holiday, who picks up the phone?</i>
+<span class="read">Read on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></span></a></li><li data-topic="Data &amp; judgement"><a href="a-probability-score-is-not-proof/">
+<div class="by"><span>Data &amp; judgement</span><time datetime="2026-08-17">17 August 2026</time></div>
+<b>A probability score is not proof</b><i>What should a teacher do when a detector assigns a high score to an essay and the student says they wrote it?</i>
+<span class="read">Read on mun.sg →</span></a></li><li data-topic="Applied AI"><a href="https://www.linkedin.com/posts/clarencemun_commentary-ai-use-needs-a-cautionary-pause-activity-7468496866649747456-CjHr" rel="noopener">
+<div class="by"><span>Applied AI</span><time datetime="2026-06">June 2026</time></div>
+<b>Would you let a simulated voter speak for you?</b><i>If a model can stand in for someone answering a survey, where does that logic stop? Elections make the distinction between prediction and representation easier to see.</i>
+<span class="read">Read on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></span></a></li><li data-topic="Data &amp; judgement"><a href="healthy-for-whom/">
+<div class="by"><span>Data &amp; judgement</span><time datetime="2026-05-08">8 May 2026</time></div>
+<b>Healthy for whom?</b><i>Total employment rose in Singapore. Separating resident and non-resident jobs tells us more about who experienced that growth.</i>
+<span class="read">Read on mun.sg →</span></a></li><li data-topic="Work culture"><a href="overqualification/">
+<div class="by"><span>Work culture</span><time datetime="2026-04-14">14 April 2026</time></div>
+<b>When “overqualification” becomes a convenient explanation</b><i>Calling someone overqualified is easy. Explaining why their experience doesn’t match the work available takes more evidence.</i>
+<span class="read">Read on mun.sg →</span></a></li><li data-topic="Technology"><a href="https://www.linkedin.com/posts/clarencemun_pentagon-opens-door-to-exempt-anthropic-use-activity-7438078446205022208-ZbHf" rel="noopener">
+<div class="by"><span>Technology</span><time datetime="2026-03">March 2026</time></div>
+<b>How easy is it to change AI providers?</b><i>Swapping a model sounds straightforward until you count the routines, decisions and dependencies built around it.</i>
+<span class="read">Read on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></span></a></li><li data-topic="Work culture"><a href="https://www.linkedin.com/posts/clarencemun_gen-z-the-first-generation-officially-dubbed-activity-7427976582817804289-vNrJ" rel="noopener">
+<div class="by"><span>Work culture</span><time datetime="2026-02">February 2026</time></div>
+<b>What changed between the family PC and the smartphone?</b><i>Before judging a generation’s attention span, consider the difference between taking turns at a shared computer and carrying one everywhere.</i>
+<span class="read">Read on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></span></a></li><li data-topic="Data &amp; judgement"><a href="https://www.linkedin.com/posts/clarencemun_when-the-stakes-are-high-do-machine-learning-activity-7351419506218487808-zqeQ" rel="noopener">
+<div class="by"><span>Data &amp; judgement</span><time datetime="2025-07">July 2025</time></div>
+<b>Two accurate models, two different decisions</b><i>Two models can score equally well overall and still disagree about the same job applicant. How would you explain the decision to that person?</i>
+<span class="read">Read on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></span></a></li><li data-topic="Technology"><a href="https://www.linkedin.com/posts/clarencemun_experimented-with-gemma-2-for-taler-swift-activity-7216102302032568320-spUX" rel="noopener">
+<div class="by"><span>Technology</span><time datetime="2024-07">July 2024</time></div>
+<b>An early TaleR Swift test on a MacBook Air</b><i>I tried running Gemma 2 locally to generate stories in Chinese and Malay. The smaller model worked. I ran out of patience with the larger one.</i>
+<span class="read">Read on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></span></a></li></ul>
+<p class="note">Each piece began on LinkedIn. The headings and introductions here are edited for the collection. Follow the links to read the original posts or the versions published on mun.sg.</p>
 </main>
+<script>
+(()=>{
+ const filters=document.querySelector('.filters'), entries=[...document.querySelectorAll('[data-topic]')];
+ filters.hidden=false;
+ filters.onclick=e=>{
+  const button=e.target.closest('button');
+  if(!button)return;
+  const topic=button.textContent;
+  for(const item of filters.children)item.setAttribute('aria-pressed',String(item===button));
+  for(const item of entries)item.hidden=topic!=='All' && item.dataset.topic!==topic;
+  const visible=entries.filter(item=>!item.hidden);
+  document.getElementById('total').textContent=visible.length+' pieces'+(topic==='All'?'':' · '+topic);
+ };
+})();
+</script>
 <footer>Clarence Mun · Singapore<a href="../">mun.sg</a></footer>
 </body>
 </html>
