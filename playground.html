@@ -20,6 +20,96 @@
   <link rel="stylesheet" href="editorial.css?v=1">
 <link rel="stylesheet" href="showcase.css?v=1">
 <script src="showcase.js?v=1" defer></script>
+<style>
+html{color-scheme:light dark}
+html:root .top{background:var(--paper);background:color-mix(in srgb,var(--paper) 91%,transparent);backdrop-filter:blur(18px);-webkit-backdrop-filter:blur(18px)}
+html:root .pagehead h1{letter-spacing:-.045em;max-width:21ch;line-height:1.01;margin:22px 0 26px}
+.pagehead em{color:var(--accent)}
+html:root .pagehead .intro{color:var(--ink-2);max-width:57ch;margin:0;font-size:clamp(17px,1.6vw,20px)}
+#apps .jump{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin:0 0 clamp(38px,5vw,70px)}
+#apps .jump a{color:var(--ink);display:flex;align-items:center;gap:14px;padding:16px;background:var(--surface);border:1px solid var(--line);border-radius:18px;text-decoration:none;line-height:1.3;font-size:17px}
+#apps .jump a:after{content:"↓";margin-left:auto;color:var(--ink-2)}
+#apps .jump span{display:block;color:var(--ink-2);font-size:14px;font-weight:400;margin-top:3px}
+#apps .jump svg{width:50px;height:50px;flex:none;border-radius:14px}
+#apps .duo{scroll-margin-top:88px;padding-block:clamp(50px,6.5vw,94px);grid-template-columns:.87fr 1.13fr;gap:7%}
+#taler-swift{--tone:#54418b;--tint:#f2edfc}
+#link-inked{--tone:#185886;--tint:#eaf5ff}
+#nocap-copy{--tone:#92356b;--tint:#fce9f3}
+html:root #apps .duo small{color:var(--tone);font-weight:650}
+html:root #apps .duo h2{margin:16px 0;letter-spacing:-.045em;font-size:clamp(38px,4.3vw,60px)}
+#apps .duo p{max-width:42ch}
+#apps .btns{margin-top:24px;flex-wrap:wrap}
+#apps .btn{border:1px solid var(--line);color:var(--ink);border-radius:24px;padding:12px 18px;min-height:44px}
+#apps .btn.solid{background:var(--tone);border-color:transparent;color:var(--paper)}
+#apps .compare{min-width:0}
+#apps .compare>.pick{background:var(--paper-2);border-radius:28px;max-width:100%;margin-bottom:14px}
+#apps .compare>.pick button[aria-pressed=true]{background:var(--surface);color:var(--tone)}
+#apps .pick button{min-height:44px;border-radius:24px;padding-inline:15px}
+#apps .pick{border-radius:28px}
+#apps .trial,#apps figure img{border-radius:22px;box-shadow:0 22px 42px -28px #171a354d}
+#apps .trial{min-height:390px;padding:clamp(22px,3vw,40px)}
+#apps .pip{min-height:445px}
+#apps .ink{background:linear-gradient(145deg,#eef7ff,#c7e2fa);color:#143c63}
+#apps .ink .promptline{padding-left:14px;border-left:3px solid #5183ab;font:italic 22px/1.25 var(--serif)}
+#apps .ink .pick button[aria-pressed=true]{background:#174c75;color:white}
+#apps .copy{background:radial-gradient(ellipse at top right,#6c335b,transparent 72%),#181329}
+#apps .copy .answer strong{font-size:clamp(30px,3.2vw,46px);line-height:1.07;letter-spacing:-.045em}
+#apps .copy .promptline{color:#f3d7ea}
+#apps .copy .pick button[aria-pressed=true]{color:#181329}
+#apps .stamp{color:inherit}
+#main summary{display:list-item;cursor:pointer;padding:12px 0;min-height:44px;color:var(--ink)}
+#main .facts dt{font-weight:650;color:var(--ink)}
+#main .facts dd{margin:4px 0 18px}
+#main .facts{overflow-wrap:anywhere}
+#main .duo details{margin-top:16px}
+#main .duo details[open] .facts{background:var(--tint);border-radius:16px;padding:20px}
+#main .duo details[open] dd:last-child{margin-bottom:10px}
+#projects{scroll-margin-top:92px;padding:clamp(42px,6vw,86px) 0;border-top:1px solid var(--line)}
+html:root #projects .shelf article{border-radius:19px;background:var(--surface)}
+#projects .shelf h3{font-size:clamp(27px,2.6vw,38px)}
+#main :focus-visible,.top :focus-visible,footer :focus-visible{outline:3px solid #d86a30;outline-offset:3px}
+#main .pick button:focus-visible{outline-offset:0}
+@media(max-width:950px){
+ #apps .jump{gap:9px}#apps .jump a{font-size:15px;padding:12px;gap:9px}#apps .jump span{font-size:12px}#apps .jump svg{width:40px;height:40px}
+}
+@media(max-width:850px){
+ #apps .duo{grid-template-columns:1fr;gap:20px;padding-block:42px;scroll-margin-top:98px}
+ #apps .jump{grid-template-columns:1fr}
+ #apps .jump a{padding:10px 15px;font-size:16px;gap:14px}
+ #apps .jump span{font-size:13px}
+ #apps .pick button{padding-inline:12px;font-size:13px}
+ #apps .trial{min-height:350px}#apps .pip{min-height:410px}
+ #apps .btn{padding-inline:14px}
+}
+@media(max-width:400px){#apps .pick button{padding-inline:9px;font-size:12px}#apps .trial{padding:18px}#apps .btn{padding-inline:11px;font-size:13px}}
+@media(prefers-color-scheme:dark){
+ html:root{--paper:#171917;--paper-2:#292d29;--surface:#242824;--ink:#f6f3e9;--ink-2:#d0d0c6;--ink-3:#b1b7ab;--line:#ffffff36;--accent:#ff9984;--accent-text:#ff9984}
+ html:root,html:root body{background:var(--paper);color:var(--ink)}
+ .top .mark,.top .nav a,footer a,#main figcaption,#projects .out a{color:var(--ink)}
+ #taler-swift{--tone:#d5c1ff;--tint:#282532}
+ #link-inked{--tone:#a8d6ff;--tint:#212e39}
+ #nocap-copy{--tone:#ffb9e2;--tint:#372733}
+ #apps .ink{background:linear-gradient(150deg,#224366,#10283c);color:#e3f1ff}
+ #apps .ink .pick{background:#ffffff24}
+ #apps .ink .pick button[aria-pressed=true]{background:#cee8ff;color:#12334d}
+ #apps .btn:not(.solid){background:transparent}
+ #apps .trial{box-shadow:inset 0 0 0 1px #ffffff24}
+ #main .tags span{background:var(--paper-2);color:var(--ink-2)}
+}
+@media(prefers-reduced-motion:no-preference){
+ #apps .jump a,#apps .btn,#apps .pick button,#apps .jump svg{transition:transform .24s,background-color .22s,box-shadow .22s}
+ #apps .pick button:active,#apps .btn:active{transform:scale(.97)}
+ #apps .trial:not([hidden]),#apps figure:not([hidden]),#main details[open] .facts{animation:previewIn .38s ease-out}
+ @keyframes previewIn{from{opacity:.5;transform:translateY(7px)}}
+ @media(hover:hover){
+ #apps .jump a:hover,#apps .btn:hover{transform:translateY(-3px);box-shadow:0 10px 24px -14px #12152466}
+ #apps .jump a:hover svg{transform:rotate(-5deg)}
+ .top .nav a:hover,#main summary:hover{color:var(--accent)}
+ #apps .pick button:hover:not([aria-pressed=true]){background:#9993}
+ }
+}
+@media(prefers-reduced-motion:reduce){html:root{scroll-behavior:auto!important}*,*::before,*::after{transition:none!important;animation:none!important}}
+</style>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -30,18 +120,18 @@
 </div></header>
 
 <main id="main">
-<section class="pagehead"><span class="eyebrow">Playground</span><h1>Things I build because I want to see them work.</h1><p class="intro">Try a sample, compare the web and Streamlit editions, or jump to <a href="#projects">four data science projects ↓</a>.</p></section><section id="apps" class="editions"><div class="jump"><a href="#taler-swift">TaleR Swift ↓</a><a href="#link-inked">Link-Inked ↓</a><a href="#nocap-copy">nocap copy ↓</a></div><article class="duo" id="taler-swift"><div><small>01 / TaleR Swift</small><h2>From capstone to bedtime.</h2><p>Create an illustrated story in English, Chinese or Malay and listen to it together.</p>
+<section class="pagehead"><span class="eyebrow">Playground</span><h1>Things I build because <em>I want to see them work.</em></h1><p class="intro">Try a web sample, view the original Streamlit interface or explore <a href="#projects">four data science projects ↓</a></p></section><section id="apps" class="editions"><div class="jump"><a href="#taler-swift"><svg aria-hidden="true" viewBox="0 0 50 50" fill="none" stroke="#fff7e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" style="background:#302d60"><path d="M8 16q9-3 17 3 8-6 17-3v21q-9-3-17 3-8-6-17-3Z M25 19v21"/><path fill="#ffdf97" stroke="none" d="M27 4a6 6 0 1 0 6 8 7 7 0 0 1-6-8"/></svg><div>TaleR Swift<span>Illustrated stories</span></div></a><a href="#link-inked"><svg aria-hidden="true" viewBox="0 0 50 50" fill="none" stroke="#184975" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" style="background:#c6e5fc"><rect x="10" y="10" width="30" height="30" rx="4"/><path d="M16 17h18M16 23h9v10h-9zM30 23h4M30 28h4M30 33h4"/></svg><div>Link-Inked<span>News to LinkedIn drafts</span></div></a><a href="#nocap-copy"><svg aria-hidden="true" viewBox="0 0 50 50" fill="none" stroke="#fff7e5" stroke-width="2" stroke-linejoin="round" stroke-linecap="round" style="background:#48203f"><path fill="#d3ff64" stroke="none" d="M27 5 11 29h12l-2 16 18-26H27z"/></svg><div>nocap copy<span>Taglines in three tones</span></div></a></div><article class="duo" id="taler-swift"><div><small>01 / TaleR Swift</small><h2>From capstone to bedtime.</h2><p>Create an illustrated story in English, Chinese or Malay and listen to it together.</p>
 <div class="btns"><a class="btn solid" href="https://taler.mun.sg/">Launch Web ↗</a><a class="btn" href="https://talerswift.streamlit.app/">Try Classic ↗</a></div>
 <details><summary>Behind the project</summary><dl class="facts"><div><dt>The problem</dt><dd>Parents and teachers want fresh stories pitched at the right age, in the language spoken at home, without having to write them.</dd></div><div><dt>Web workflow</dt><dd>Story idea → Llama 3.3 → FLUX illustration → Azure narration on request</dd></div><div><dt>Decisions</dt><dd>I built the original in Python to test story prompts, illustration and narration together. The web edition adds a bookshelf and a reading view on Cloudflare Workers.</dd></div></dl></details></div>
-<div class="compare"><div class="pick" role="group" aria-label="Preview TaleR Swift"><button type="button" aria-pressed="true">Web sample</button><button type="button" aria-pressed="false">Streamlit Classic</button></div><div data-demo="pip" class="trial pip"><div class="stamp">TaleR Swift <span>Sample</span></div><img src="images/apps/pip.svg?v=1" alt="Pip sailing by moonlight"><div class="promptline">Pip and the paper moon</div><div class="answer" aria-live="polite"><strong>The little sailor</strong><div>Pip folded a map into a boat. There was just enough room for a rabbit and a wish.</div></div><div class="pick" role="group" aria-label="TaleR Swift example"><button type="button" aria-pressed="true">Page 1</button><button type="button" aria-pressed="false">Page 2</button><button type="button" aria-pressed="false">Page 3</button></div></div>
+<div class="compare"><div class="pick" role="group" aria-label="Preview TaleR Swift"><button type="button" aria-pressed="true">Web sample</button><button type="button" aria-pressed="false">Classic screenshot</button></div><div data-demo="pip" class="trial pip"><div class="stamp">TaleR Swift <span>Sample</span></div><img src="images/apps/pip.svg?v=1" alt="Pip sailing by moonlight"><div class="promptline">Pip and the paper moon</div><div class="answer" aria-live="polite"><strong>The little sailor</strong><div>Pip folded a map into a boat. There was just enough room for a rabbit and a wish.</div></div><div class="pick" role="group" aria-label="TaleR Swift example"><button type="button" aria-pressed="true">Page 1</button><button type="button" aria-pressed="false">Page 2</button><button type="button" aria-pressed="false">Page 3</button></div></div>
 <figure hidden><img loading="lazy" src="images/apps/taler-swift.jpg" alt="TaleR Swift in Streamlit"><figcaption>Original Python interface · Screenshot</figcaption></figure></div></article><article class="duo" id="link-inked"><div><small>02 / Link-Inked</small><h2>One headline, different questions.</h2><p>Choose a professional perspective and turn the news into a LinkedIn draft you can edit.</p>
 <div class="btns"><a class="btn solid" href="https://linkinked.mun.sg/">Launch Web ↗</a><a class="btn" href="https://linkinked.streamlit.app/">Try Classic ↗</a></div>
 <details><summary>Behind the project</summary><dl class="facts"><div><dt>The problem</dt><dd>Staying visible on LinkedIn means commenting on the news with a real point of view, and that takes time. Generic AI summaries don't help, because they all sound the same.</dd></div><div><dt>Web workflow</dt><dd>Seven news feeds → Article checks → Workers AI → Editable draft</dd></div><div><dt>Decisions</dt><dd>I use Workers AI for the web edition. The app checks for enough readable text before drafting and keeps the source beside the post. The Python edition supports OpenRouter and local Ollama models.</dd></div></dl></details></div>
-<div class="compare"><div class="pick" role="group" aria-label="Preview Link-Inked"><button type="button" aria-pressed="true">Web sample</button><button type="button" aria-pressed="false">Streamlit Classic</button></div><div data-demo="ink" class="trial ink"><div class="stamp">Link-Inked <span>Sample</span></div><div class="promptline">A school is piloting an AI marking tool.</div><div class="answer" aria-live="polite"><strong>Who checks the time saved?</strong><div>I’d measure how much time teachers spend reviewing corrections before calling the pilot a success.</div></div><div class="pick" role="group" aria-label="Link-Inked example"><button type="button" aria-pressed="true">Business analyst</button><button type="button" aria-pressed="false">Principal</button></div></div>
+<div class="compare"><div class="pick" role="group" aria-label="Preview Link-Inked"><button type="button" aria-pressed="true">Web sample</button><button type="button" aria-pressed="false">Classic screenshot</button></div><div data-demo="ink" class="trial ink"><div class="stamp">Link-Inked <span>Sample</span></div><div class="promptline">A school is piloting an AI marking tool.</div><div class="answer" aria-live="polite"><strong>Who checks the time saved?</strong><div>I’d measure how much time teachers spend reviewing corrections before calling the pilot a success.</div></div><div class="pick" role="group" aria-label="Link-Inked example"><button type="button" aria-pressed="true">Business analyst</button><button type="button" aria-pressed="false">Principal</button></div></div>
 <figure hidden><img loading="lazy" src="images/apps/link-inked.jpg" alt="Link-Inked in Streamlit"><figcaption>Original Python interface · Screenshot</figcaption></figure></div></article><article class="duo" id="nocap-copy"><div><small>03 / nocap copy</small><h2>How much slang is enough?</h2><p>Turn campaign copy into a four- to eight-word tagline with a plain-English translation.</p>
 <div class="btns"><a class="btn solid" href="https://nocap.mun.sg/">Launch Web ↗</a><a class="btn" href="https://nocapcopy.streamlit.app/">Try Classic ↗</a></div>
 <details><summary>Behind the project</summary><dl class="facts"><div><dt>The problem</dt><dd>Copy written for one audience rarely lands with a Gen Z one, and rewriting it by hand tends to come out either too safe or too try-hard.</dd></div><div><dt>Web workflow</dt><dd>Product copy → Workers AI → Length and similarity checks → Tagline</dd></div><div><dt>Decisions</dt><dd>I used Streamlit and OpenRouter to test tone, then rebuilt the app with Workers AI. Both versions keep earlier takes on screen so you can compare them.</dd></div></dl></details></div>
-<div class="compare"><div class="pick" role="group" aria-label="Preview nocap copy"><button type="button" aria-pressed="true">Web sample</button><button type="button" aria-pressed="false">Streamlit Classic</button></div><div data-demo="copy" class="trial copy"><div class="stamp">nocap copy <span>Sample</span></div><div class="promptline">Freshly roasted coffee delivered within 48 hours.</div><div class="answer" aria-live="polite"><strong>Fresh roast, at yours in 48h</strong><div></div></div><div class="pick" role="group" aria-label="nocap copy example"><button type="button" aria-pressed="true">lowkey</button><button type="button" aria-pressed="false">mid</button><button type="button" aria-pressed="false">unhinged</button></div></div>
+<div class="compare"><div class="pick" role="group" aria-label="Preview nocap copy"><button type="button" aria-pressed="true">Web sample</button><button type="button" aria-pressed="false">Classic screenshot</button></div><div data-demo="copy" class="trial copy"><div class="stamp">nocap copy <span>Sample</span></div><div class="promptline">Freshly roasted coffee delivered within 48 hours.</div><div class="answer" aria-live="polite"><strong>Fresh roast, at yours in 48h</strong><div></div></div><div class="pick" role="group" aria-label="nocap copy example"><button type="button" aria-pressed="true">lowkey</button><button type="button" aria-pressed="false">mid</button><button type="button" aria-pressed="false">unhinged</button></div></div>
 <figure hidden><img loading="lazy" src="images/apps/nocap-copy.jpg" alt="nocap copy in Streamlit"><figcaption>Original Python interface · Screenshot</figcaption></figure></div></article></section><section id="projects"><span id="research"></span><small>Data science</small><h2>Four questions, and what the data said.</h2><div class="shelf"><article><img class="shot" src="images/projects/diabetes.jpg" alt="Diabetes screening app showing an estimated probability of 24% against a survey average of 14%" loading="lazy" width="1400" height="821"><div><h3>Diabetes screening</h3><p>In this exploratory study, my model flagged four in five people with diabetes in the dataset. Only three in ten flagged participants had diabetes. I used that gap to examine the trade-offs in screening.</p><div class="out"><a class="link" href="https://github.com/clarencemun/GA_proj4_Diabetes-Predictor--MOH">View the code</a></div><details><summary>Behind the project</summary><ul class="tags" aria-label="Built with"><li class="tag">scikit-learn</li><li class="tag">Logistic regression</li><li class="tag">Calibration</li><li class="tag">Streamlit</li></ul><dl class="facts">
           <div><dt>Problem</dt><dd>Deciding who should be offered a blood test, using only what people can report about themselves.</dd></div>
           <div><dt>Approach</dt><dd>Logistic regression trained on 253,680 survey responses at the real 14% prevalence, compared against gradient-boosted trees and a pen-and-paper points score.</dd></div>
@@ -61,4 +151,30 @@
         </dl></details></div></article></div></section>
 </main>
 <footer><span>Clarence Mun · Singapore</span><span class="footlinks"><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
-<script src="portfolio.js?v=2"></script></body></html>
+<script src="portfolio.js?v=2"></script><script>
+(()=>{
+ const reduced=matchMedia('(prefers-reduced-motion: reduce)');
+ if(!Element.prototype.animate)return;
+ const running=new Set();
+ function reveal(el,offset,duration){
+  if(reduced.matches||!el)return;
+  const a=el.animate([{opacity:.55,transform:'translateY('+offset+'px)'},{opacity:1,transform:'translateY(0)'}],{duration,easing:'cubic-bezier(.2,.7,.25,1)'});
+  running.add(a);
+  a.onfinish=a.oncancel=()=>running.delete(a);
+ }
+ reduced.addEventListener?.('change',()=>{if(reduced.matches)for(const a of running)a.cancel()});
+ if('IntersectionObserver' in window&&!reduced.matches){
+  const obs=new IntersectionObserver(entries=>{
+   for(const {target,isIntersecting} of entries)if(isIntersecting){
+    obs.unobserve(target);
+    if(!target.matches(':focus-within'))reveal(target,17,550);
+   }
+  },{threshold:.1});
+  document.querySelectorAll('#apps .compare,#projects .shelf article').forEach(el=>obs.observe(el));
+ }
+ document.querySelectorAll('.trial .pick').forEach(el=>el.addEventListener('click',e=>{
+  if(e.target.closest('button'))reveal(el.parentElement.querySelector('.answer'),6,290);
+ }));
+})();
+</script>
+</body></html>
