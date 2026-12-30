@@ -1,0 +1,173 @@
+<!DOCTYPE html>
+<html lang="en-GB">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Did sales really fall? · Clarence Mun</title>
+  <meta name="description" content="Trace three missing invoices from enquiry to dashboard and see how they change an advertising decision.">
+  <meta name="author" content="Clarence Mun">
+  <meta property="og:type" content="website">
+  <meta property="og:title" content="Did sales really fall? · Clarence Mun">
+  <meta property="og:description" content="Trace three missing invoices from enquiry to dashboard and see how they change an advertising decision.">
+  <meta property="og:image" content="https://mun.sg/images/og.png">
+  <meta property="og:url" content="https://mun.sg/invoices.html">
+  <link rel="canonical" href="https://mun.sg/invoices.html">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" type="image/svg+xml" href="favicon.svg">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="github.css"><link rel="stylesheet" href="blend.css?v=81209d2"><link rel="stylesheet" href="thoughts/thoughts.css">
+  <link rel="stylesheet" href="portfolio.css?v=3">
+  <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="editorial.css?v=1">
+<link rel="stylesheet" href="showcase.css?v=1">
+<style>
+#main{max-width:1080px;width:91%;margin:auto;padding:60px 0;color:var(--ink);font:16px/1.55 system-ui,sans-serif;--pine:#12463d}
+#main h1,#main h2{font:450 clamp(34px,4vw,54px)/1.07 var(--serif);letter-spacing:-.04em;margin:16px 0;text-wrap:balance}
+#main h1{font-size:clamp(46px,6.3vw,86px);max-width:850px}
+#main p{margin:14px 0;max-width:65ch}
+#main .label{font:600 12px/1.5 system-ui;letter-spacing:.1em;text-transform:uppercase;color:var(--accent)}
+#main .intro{font-size:clamp(18px,2vw,22px);max-width:56ch}
+#main section{display:grid;grid-template-columns:2fr 3fr;gap:5%;align-items:start;padding:48px 0;border-top:1px solid var(--line);margin-top:34px;scroll-margin-top:70px}
+#main .casebox{background:#eeefe8;padding:clamp(16px,3vw,36px);border-radius:20px;min-width:0;font-variant-numeric:tabular-nums}
+#main .dark{background:var(--pine);color:#fff;--line:#ffffff50}
+#main button,#main select,#main .jump{border:1px solid currentColor;color:inherit;background:transparent;font:600 14px/1.3 system-ui;border-radius:24px;min-height:44px;padding:10px 16px;cursor:pointer;display:inline-flex;align-items:center;text-decoration:none}
+#main button:hover,#main .jump:hover{text-decoration:underline}
+#main button.primary,#main button[aria-pressed=true],#main .jump{background:var(--pine);color:white}
+#main .dark button[aria-pressed=true]{background:#fff;color:var(--pine)}
+#main .dark select{background:var(--pine)}
+#main :focus-visible{outline:3px solid #d77427;outline-offset:3px}
+#main .row{display:flex;justify-content:space-between;gap:10px;align-items:center;flex-wrap:wrap}
+#main .stats{display:grid;grid-template-columns:repeat(3,1fr);border-block:1px solid var(--line);padding:16px 0;margin:16px 0;font-size:14px;gap:6px}
+#main strong{display:block;font-size:clamp(21px,3vw,32px);font-weight:550;letter-spacing:-.03em}
+#main .path{display:grid;grid-template-columns:1fr auto 1fr auto 1fr;align-items:center;text-align:center;gap:6px;font-size:14px;margin-bottom:18px}
+#main .path b{display:block;font-size:16px;color:var(--pine)}
+#main table{width:100%;border-collapse:collapse;font-size:14px;margin:16px 0}
+#main th,#main td{text-align:left;border-bottom:1px solid var(--line);padding:9px 0}
+#main td:last-child,#main th:last-child{text-align:right}
+#main .track{height:16px;background:#ffffff20;border-radius:4px;margin:6px 0 18px}
+#main .track i{display:block;height:100%;background:#9ddbc2;border-radius:4px;transition:width .35s}
+#main .track:last-of-type i{background:#ffd99e}
+#main .links a,#main details a{text-decoration:underline;text-underline-offset:4px}
+#main details{margin:18px 0;font-size:15px}
+#main summary{cursor:pointer;font-weight:600}
+#main pre{white-space:pre-wrap;overflow-wrap:anywhere;font:13px/1.6 monospace}
+#main [hidden]{display:none}
+@media(max-width:800px){#main section{grid-template-columns:1fr;gap:15px;padding:26px 0;margin-top:20px}#main{padding:36px 0}#main .casebox{font-size:15px}}
+@media(prefers-reduced-motion:reduce){#main .track i{transition:none}}
+</style></head>
+<body><a class="skip" href="#main">Skip to content</a>
+<header class="top"><div class="wrap">
+  <a class="mark" href="./" aria-label="Clarence Mun, home">mun<i></i>sg</a>
+  <nav class="nav" aria-label="Site"><a href="work.html">Work</a><a href="playground.html">Playground</a><a href="thoughts/">Perspectives</a><a href="about.html">About</a></nav>
+</div></header>
+<main id="main">
+<div class="label">Business intelligence &nbsp; / &nbsp; Interactive case study</div>
+<h1>Did sales really fall?</h1>
+<p class="intro">It’s Monday morning. A Singapore service business is about to cut its search advertising budget after a slow week. I’d start with a different question. Did every invoice make it into the report?</p>
+<div class="row"><a href="#sources" class="jump">Investigate the figures ↓</a><small>Fictional business · Synthetic data · SGD</small></div>
+<noscript>Enable JavaScript to investigate the sample invoices and explore the dashboard.</noscript>
+<section id="sources">
+<div><div class="label">01 &nbsp; / &nbsp; Connect the records</div>
+<h2>Where did the sale come from?</h2>
+<p>The accounts team knows how much it billed. The sales team knows how the customer found them. The order register connects the two.</p>
+<p>I keep each system’s original ID so I can trace a figure on the dashboard back to an individual invoice.</p></div>
+<div class="casebox">
+<div class="path"><div>Enquiry<b>E-17</b></div>→<div>Order<b>O-42</b></div>→<div>Invoice<b>I-81</b></div></div>
+<div id="sample"></div>
+<p id="joinMsg" role="status">The invoice export contains no marketing channel. Follow the order ID back to the enquiry.</p>
+<button class="primary" id="join">Link the three sources</button>
+<details><summary>How I’d join the data in BigQuery</summary>
+<p>For this example each invoice has one order, and each order has one originating enquiry. I’d check that each lookup key is unique before joining, then compare the invoice count and total afterwards.</p>
+<pre>SELECT i.invoice_id, i.amount, i.week,
+       o.order_id, e.channel
+FROM imported_invoices AS i
+LEFT JOIN orders AS o USING (order_id)
+LEFT JOIN enquiries AS e USING (enquiry_id)</pre>
+<p>A left join keeps invoices with missing references visible for review. It can’t recover an invoice that never arrived.</p></details>
+</div></section>
+<section id="check"><div><div class="label">02 &nbsp; / &nbsp; Reconcile</div>
+<h2>Three invoices short.</h2>
+<p>Compare the four-week billing register with the morning import. Which records are missing, and how much are they worth?</p>
+<p>I’d hold the report until the IDs and amounts agree. Two lists can have the same length and still contain different invoices.</p></div>
+<div class="casebox">
+<div class="row"><b>Invoice check</b><span id="badge"></span></div>
+<div class="stats"></div>
+<div id="findings" role="status"></div>
+<button class="primary" id="checkBtn">Compare invoice IDs</button>
+<details><summary>Inspect the reconciliation query</summary><pre>SELECT invoice_id, r.amount, i.amount AS imported
+FROM billing_register AS r
+FULL JOIN imported_invoices AS i USING (invoice_id)
+WHERE r.invoice_id IS NULL
+   OR i.invoice_id IS NULL
+   OR r.amount IS DISTINCT FROM i.amount</pre></details>
+</div></section>
+<section id="report"><div><div class="label">03 &nbsp; / &nbsp; Decide</div>
+<h2>Would you cut the budget?</h2>
+<p>Compare the last two complete weeks. Switch between the morning import and the checked figures, then isolate paid search.</p>
+<p id="advice"></p>
+</div>
+<div class="casebox dark">
+<div class="row"><b>Invoiced sales</b><select aria-label="Marketing channel" id="channel"><option>All channels</option><option>Paid search</option><option>Referral</option></select></div>
+<p><button id="raw" aria-pressed="true">Morning import</button> <button id="fixed" aria-pressed="false">Reconciled</button></p>
+<div id="chart" aria-live="polite"></div>
+<small id="tip"></small>
+</div></section>
+<div class="row links"><button id="reset">Start again ↺</button><a href="analytics.html#pipe">Explore the reporting pipeline →</a><a href="analytics.html#dq">Try more data checks →</a><a href="work.html">All work →</a></div>
+</main>
+<footer><span>Clarence Mun · Singapore</span><span class="footlinks"><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
+<script>
+(()=>{
+const $=id=>document.getElementById(id);
+const money=n=>'S$'+n.toLocaleString('en-SG');
+const sum=rows=>rows.reduce((s,r)=>s+r.amount,0);
+const orders=new Map(), enquiries=new Map();
+const register=Array.from({length:248},(_,n)=>{
+ const week=1+Math.floor(n/62), order='O-'+(42+n), enquiry='E-'+(17+n);
+ orders.set(order,enquiry);
+ enquiries.set(enquiry,n%2?'Referral':'Paid search');
+ return {id:'I-'+(81+n),order,week,amount:({190:960,216:1240,244:800})[n]||100+10*(n%31%13)+[0,-20,-10,0,0][week]};
+});
+const imported=register.filter(r=>!['I-271','I-297','I-325'].includes(r.id));
+const channel=r=>enquiries.get(orders.get(r.order));
+const table=(heads,rows)=>'<table><thead><tr>'+heads.map(h=>'<th scope="col">'+h+'</th>').join('')+'</tr></thead><tbody>'+rows.map(row=>'<tr>'+row.map(x=>'<td>'+x+'</td>').join('')+'</tr>').join('')+'</tbody></table>';
+let linked,stage,corrected,rows;
+function join(){
+ $('sample').innerHTML=table(['Invoice','Order','Channel','Billed'],rows.slice(0,3).map(r=>[r.id,r.order,linked?channel(r):'?',money(r.amount)]));
+ $('join').hidden=linked;
+ $('joinMsg').textContent=linked?rows.length+' invoices linked. I-81 came from paid search. Now check the import against the billing register.':'The invoice export contains no marketing channel. Follow the order ID back to the enquiry.';
+}
+function reconcile(){
+ const ids=new Map(rows.map(r=>[r.id,r.amount]));
+ const missing=register.filter(r=>!ids.has(r.id));
+ const ok=register.length===rows.length&&ids.size===rows.length&&register.every(r=>ids.get(r.id)===r.amount);
+ $('badge').textContent=ok?'✓ Matched':'On hold';
+ document.querySelector('#check .stats').innerHTML=['Register','Imported','Missing'].map((s,i)=>'<div>'+s+'<strong>'+[register.length,rows.length,missing.length][i]+'</strong></div>').join('');
+ $('findings').innerHTML=ok?'<p>All 248 invoice IDs and amounts match. Both totals are '+money(sum(rows))+'. Compare the two versions below.</p>':stage===0?'<p>Register '+money(sum(register))+' · Import '+money(sum(rows))+'</p>':table(['Missing ID','Week','Channel','Billed'],missing.map(r=>[r.id,r.week,channel(r),money(r.amount)]))+'<p>All three came from paid search in week 4. The import understated sales by '+money(sum(missing))+'.</p>';
+ $('checkBtn').textContent=ok?'View dashboard ↓':stage?'Restore missing invoices':'Compare invoice IDs';
+}
+function draw(){
+ const filter=$('channel').value;
+ const data=(corrected?rows:imported).filter(r=>filter==='All channels'||channel(r)===filter);
+ const ceiling=sum(register.filter(r=>r.week===4&&(filter==="All channels"||channel(r)===filter)));
+ const values=[1,2,3,4].map(w=>sum(data.filter(r=>r.week===w)));
+ const delta=values[3]-values[2];
+ $('chart').innerHTML='<strong>'+money(values[3])+'</strong><div>Week 4 · '+(delta>0?'+':'')+(100*delta/values[2]).toFixed(1)+'% vs week 3</div><br>'+values.map((v,i)=>'<div class="row"><span>Week '+(i+1)+'</span><b>'+money(v)+'</b></div><div class="track"><i style="width:'+v/Math.max(ceiling,...values)*100+'%"></i></div>').join('');
+ $('raw').setAttribute('aria-pressed',String(!corrected));
+ $('fixed').setAttribute('aria-pressed',String(corrected));
+ $('tip').textContent=stage<2?'Restore the missing invoices in step 2 to unlock the comparison.':data.length+' invoices · Four weeks · '+filter;
+ $('advice').textContent=stage<2?'I’d wait for the billing check before acting on this report.':filter==='Referral'?'Referral sales were flat in the last two weeks. The missing invoices all belonged to paid search.':corrected?'I’d keep the budget steady for now. Sales rose once the three invoices came through. To judge whether the ads paid off, I’d also check spend, margins and how many customers were new.':'The original import suggests a decline. Switch to the reconciled figures to see what the team would have missed.';
+}
+function go(id){const el=$(id);el.tabIndex=-1;el.focus({preventScroll:true});el.scrollIntoView()}
+function init(){linked=false;stage=0;corrected=false;rows=imported.slice();$('channel').selectedIndex=0;document.querySelectorAll('details').forEach(d=>d.open=false);join();reconcile();draw()}
+$('join').onclick=()=>{linked=true;join();$('joinMsg').tabIndex=-1;$('joinMsg').focus()};
+$('checkBtn').onclick=()=>{
+ if(stage===2)return go('report');
+ if(stage===1){const ids=new Set(rows.map(r=>r.id));rows.push(...register.filter(r=>!ids.has(r.id)));corrected=true}
+ stage++;linked=true;join();reconcile();draw();
+};
+$('channel').onchange=draw;
+$('raw').onclick=()=>{corrected=false;draw()};
+$('fixed').onclick=()=>{if(stage<2){go('check');$('checkBtn').focus();return}corrected=true;draw()};
+$('reset').onclick=()=>{init();go('sources')};
+init();
+})();
+</script></body></html>
