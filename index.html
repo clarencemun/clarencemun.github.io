@@ -18,6 +18,8 @@
   <link rel="stylesheet" href="portfolio.css?v=3">
   <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="editorial.css?v=1">
+<link rel="stylesheet" href="showcase.css?v=1">
+<script src="showcase.js?v=1" defer></script>
 </head>
 <body>
 <a class="skip" href="#main">Skip to content</a>
@@ -28,20 +30,23 @@
 </div></header>
 
 <main id="main">
-<section class="front" id="top">
-  <span class="eyebrow">Clarence Mun · Singapore</span>
-  <h1>I’ve always made things. <em>Only the materials have changed.</em></h1>
-  <div class="intro3">
-    <p>As a child I spent hours sketching, folding origami and building scale models. My favourite moment was seeing something I’d imagined sitting on the table in front of me.</p>
-    <div><p>More than fifteen years at Sony Electronics in Singapore taught me how decisions get made and where information gets lost. In 2024, I retrained in data science.</p><p>Now I work as a consultant with Singapore SMEs, building dashboards and tools that people open every morning.</p><a class="more" href="about.html">More about me →</a></div>
-    <figure><img src="images/portrait.jpg" alt="Portrait of Clarence Mun" width="640" height="800"><figcaption>Clarence Mun, consultant, Singapore</figcaption></figure>
-  </div>
+<section class="opening-mun" id="top">
+<div><a class="author" href="about.html"><img src="images/portrait.jpg" alt="">Clarence Mun · Singapore</a>
+<h1>I’ve always made things. <em>Only the materials have changed.</em></h1>
+<p class="roles">Business analyst, AI pragmatist and rapid prototypist.</p>
+<p class="pitch">I help Singapore SMEs make sense of messy data, simplify daily work and build tools their teams can use.</p>
+<div class="btns"><a class="btn solid" href="work.html">Explore my work →</a><a class="btn" href="about.html">About me</a></div></div>
+<div class="revenue" data-demo="sales">
+<div class="stamp">Revenue review <span>Sample data</span></div>
+<h2>Are sales really down?</h2>
+<div class="pick" role="group" aria-label="Reporting period"><button type="button" aria-pressed="true">Latest month</button><button type="button" aria-pressed="false">Closed months</button></div>
+<div aria-live="polite" class="measure"><strong>S$6,480</strong><span>−40% vs February</span></div>
+<div class="columns"><div style="--bar:78%">S$10,000<b>Jan</b></div><div style="--bar:84.24%">S$10,800<b>Feb</b></div><div style="--bar:50.54%">S$6,480<b>Mar · open</b></div></div>
+<div class="readout" aria-live="polite">March is still open. Select closed months to compare two complete months.</div>
+<a href="analytics.html#exec">Explore the dashboard ↗</a></div>
 </section>
-<section class="ways" aria-label="Where to go next">
-  <a href="work.html"><span class="n">01</span><span><small>Work</small><b>Inside the working day.</b></span><span class="d">Dashboards and tools I designed for Singapore SMEs, rebuilt with fictional records so you can try them.</span><span class="pv"><svg viewBox="0 0 300 110" aria-hidden="true" preserveAspectRatio="none"><path d="M0 28H300M0 58H300M0 88H300" stroke="#0000001a" stroke-dasharray="3 4"/><path d="M12 40L150 26V98H12Z" fill="#16150f0d"/><path d="M12 40L150 26" stroke="#16150f" stroke-width="3" fill="none"/><path d="M150 26L288 84" stroke="#b3261a" stroke-width="3" stroke-dasharray="6 5" fill="none"/><circle cx="12" cy="40" r="4.5" fill="#16150f"/><circle cx="150" cy="26" r="4.5" fill="#16150f"/><circle cx="288" cy="84" r="4.5" fill="#b3261a"/></svg></span><span class="go" aria-hidden="true">→</span></a>
-  <a href="playground.html"><span class="n">02</span><span><small>Playground</small><b>Built out of curiosity.</b></span><span class="d">A story maker for families, a LinkedIn writing studio, a Gen Z copy rewriter and four data science questions.</span><span class="pv"><img src="images/apps/taler-web.svg" alt="" loading="lazy"></span><span class="go" aria-hidden="true">→</span></a>
-  <a href="thoughts/"><span class="n">03</span><span><small>Perspectives</small><b>On AI, data and work.</b></span><span class="d">Short pieces, usually prompted by something in the news, and a talk for workplace teams.</span><span class="pv say">“You don’t need AI for this.”</span><span class="go" aria-hidden="true">→</span></a>
-</section>
+<section class="tryouts"><small>Selected projects</small><h2>Try a little of each.</h2>
+<div class="demos"><article><div data-demo="flow" class="trial flow"><div class="stamp">Order #1048 <span>Sample</span></div><div class="pieces" aria-hidden="true"><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg></div><div class="promptline">Intake · Pressing · Packing</div><div class="answer" aria-live="polite"><strong>3 pieces received</strong><div>All three pieces are ready for pressing.</div></div><div class="pick" role="group" aria-label="Order #1048 example"><button type="button" aria-pressed="true">Intake</button><button type="button" aria-pressed="false">Pressing</button><button type="button" aria-pressed="false">Packing</button></div></div><h3>FlowLedger</h3><p>Follow three garments through a laundry order. Where does the count change?</p><a class="more" href="production.html">Trace an order →</a></article><article><div data-demo="pip" class="trial pip"><div class="stamp">TaleR Swift <span>Sample</span></div><img src="images/apps/pip.svg" alt="Pip sailing by moonlight"><div class="promptline">Pip and the paper moon</div><div class="answer" aria-live="polite"><strong>The little sailor</strong><div>Pip folded a map into a boat. There was just enough room for a rabbit and a wish.</div></div><div class="pick" role="group" aria-label="TaleR Swift example"><button type="button" aria-pressed="true">Page 1</button><button type="button" aria-pressed="false">Page 2</button><button type="button" aria-pressed="false">Page 3</button></div></div><h3>TaleR Swift</h3><p>Turn a child’s idea into an illustrated bedtime story with narration.</p><a class="more" href="playground.html#taler-swift">Explore the story maker →</a></article><article><div data-demo="copy" class="trial copy"><div class="stamp">nocap copy <span>Sample</span></div><div class="promptline">Freshly roasted coffee delivered within 48 hours.</div><div class="answer" aria-live="polite"><strong>Fresh roast, at yours in 48h</strong><div></div></div><div class="pick" role="group" aria-label="nocap copy example"><button type="button" aria-pressed="true">lowkey</button><button type="button" aria-pressed="false">mid</button><button type="button" aria-pressed="false">unhinged</button></div></div><h3>nocap copy</h3><p>Give one coffee delivery promise three different voices.</p><a class="more" href="playground.html#nocap-copy">Try the copywriter →</a></article></div><a class="more" href="playground.html">Visit the Playground for all three AI apps and four data science projects →</a></section>
 <section class="newest" id="latest">
   <div><small>Latest perspective</small><time datetime="2026-12-27">27 December 2026</time></div>
   <div><h2><a href="thoughts/loud-working-or-poor-management/">Loud working or poor management?</a></h2><p>Apparently, we now have a term for something I've witnessed throughout much of my corporate career: "loud working". Sending emails late at night, staying in the office longer than necessary and making one's accomplishments disproportionately visible are hardly new workplace behaviours.</p><a class="more" href="thoughts/">All perspectives →</a></div>
