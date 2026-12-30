@@ -140,6 +140,27 @@ html:root .opening-mun h1{letter-spacing:-.042em;text-wrap:balance}
  }
 }
 @media(prefers-reduced-motion:reduce){html:root{scroll-behavior:auto!important}*,*::before,*::after{transition:none!important;animation:none!important}}
+
+#impact{border-top:1px solid var(--line);padding:clamp(32px,4vw,56px) 0;scroll-margin-top:102px}
+#impact h2{font:var(--label);letter-spacing:.11em;color:var(--accent-text);text-transform:uppercase;margin:0 0 24px}
+#impact .results{display:grid;grid-template-columns:repeat(3,1fr)}
+#impact a{color:var(--ink);display:flex;flex-direction:column;align-items:flex-start;text-decoration:none;padding-inline:clamp(20px,2.4vw,36px)}
+#impact a+a{border-left:1px solid var(--line)}
+#impact a:first-child{padding-left:0}
+#impact a:last-child{padding-right:0}
+html:root #impact h3{font-size:clamp(29px,2.8vw,39px);letter-spacing:-.04em;line-height:1.1;margin:0}
+#impact p{font-size:16px;line-height:1.5;color:var(--ink-2);margin:12px 0 16px}
+#impact .route{margin-top:auto;font-size:14px;font-weight:600;color:#134f43}
+#impact .route b{display:inline-block;margin-left:4px}
+#impact a:hover .route{text-decoration:underline;text-underline-offset:4px}
+@media(prefers-color-scheme:dark){#impact .route{color:#a8e5d5}}
+@media(prefers-reduced-motion:no-preference){#impact .route b{transition:transform .2s}#impact a:hover b{transform:translateX(4px)}}
+@media(max-width:800px){
+ #impact .results{display:block}
+ #impact a{padding:0}
+ #impact a+a{border:0;border-top:1px solid var(--line);margin-top:22px;padding-top:22px}
+ #impact p{margin:6px 0 9px;max-width:52ch}
+}
 </style>
 </head>
 <body>
@@ -166,6 +187,13 @@ html:root .opening-mun h1{letter-spacing:-.042em;text-wrap:balance}
 <div class="readout" aria-live="polite">March is still open. Select closed months to compare two complete months.</div>
 <a href="analytics.html#exec">Explore the dashboard ↗</a></div>
 </section>
+<section id="impact" aria-labelledby="impact-title">
+<h2 id="impact-title">What changed for the teams I work with</h2>
+<div class="results">
+<a href="work.html#morning-reports"><h3>Monthly to daily</h3><p>Managers now have fresh finance figures before the morning meeting. Staff still enter orders in the spreadsheets they know.</p><span class="route">How I rebuilt reporting <b aria-hidden="true">→</b></span></a>
+<a href="work.html#automated-imports"><h3>Four tasks automated</h3><p>I automated invoice exports, accounting exports, dispatch updates and trip counts. A failed transfer now triggers an alert.</p><span class="route">How I check the imports <b aria-hidden="true">→</b></span></a>
+<a href="work.html#production-tracking"><h3>One order history</h3><p>When garment counts disagree, the team can see where they changed without piecing together separate station logs.</p><span class="route">How I tracked handovers <b aria-hidden="true">→</b></span></a>
+</div></section>
 <section id="cases" aria-labelledby="cases-title">
 <small>Interactive case studies</small>
 <div class="case-heading"><h2 id="cases-title">What would you decide?</h2><a href="#solve">Find a problem you recognise ↓</a></div>
