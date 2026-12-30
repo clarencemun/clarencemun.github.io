@@ -3,13 +3,13 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Clarence Mun · Making sense of complexity. Making things work.</title>
-  <meta name="description" content="Clarence Mun is a Singapore-based business analyst, AI pragmatist and rapid prototypist. Interactive dashboards, operational tools, AI apps and data science projects.">
+  <title>Clarence Mun · Business analyst and rapid prototypist in Singapore</title>
+  <meta name="description" content="Clarence Mun helps Singapore SMEs improve reporting, simplify workflows and build internal tools. Explore interactive case studies, AI apps and writing.">
   <meta name="author" content="Clarence Mun">
   <meta property="og:type" content="website">
-  <meta property="og:title" content="Clarence Mun · Making sense of complexity. Making things work.">
-  <meta property="og:description" content="Clarence Mun is a Singapore-based business analyst, AI pragmatist and rapid prototypist. Interactive dashboards, operational tools, AI apps and data science projects.">
-  <meta property="og:image" content="https://mun.sg/images/og.png">
+  <meta property="og:title" content="Clarence Mun · Business analyst and rapid prototypist in Singapore">
+  <meta property="og:description" content="Clarence Mun helps Singapore SMEs improve reporting, simplify workflows and build internal tools. Explore interactive case studies, AI apps and writing.">
+  <meta property="og:image" content="https://mun.sg/share/home.png">
   <meta property="og:url" content="https://mun.sg/">
   <link rel="canonical" href="https://mun.sg/">
   <meta name="twitter:card" content="summary_large_image">
@@ -21,7 +21,7 @@
 <link rel="stylesheet" href="showcase.css?v=1">
 <script src="showcase.js?v=1" defer></script>
 <style>
-#solve{border-top:1px solid var(--line);padding:clamp(36px,5vw,64px) 0;scroll-margin-top:52px}
+#main #solve{padding:14px 0;scroll-margin-top:10px}
 html:root #solve h2{font-size:clamp(36px,4.4vw,58px);margin:14px 0 30px}
 .solve-grid{display:grid;grid-template-columns:40% 1fr;gap:5%;align-items:start}
 .solve-menu{display:flex;flex-direction:column}
@@ -162,8 +162,11 @@ html:root #impact h3{font-size:clamp(29px,2.8vw,39px);letter-spacing:-.04em;line
  #impact p{margin:6px 0 9px;max-width:52ch}
 }
 </style>
+<meta name="twitter:image" content="https://mun.sg/share/home.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="stylesheet" href="common.css?v=1"><script src="common.js?v=1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://mun.sg/", "name": "Clarence Mun · Business analyst and rapid prototypist in Singapore", "description": "Clarence Mun helps Singapore SMEs improve reporting, simplify workflows and build internal tools. Explore interactive case studies, AI apps and writing.", "author": {"@type": "Person", "@id": "https://mun.sg/#clarence", "name": "Clarence Mun", "url": "https://mun.sg/about.html", "jobTitle": "Business Analyst", "image": "https://mun.sg/images/portrait.jpg", "knowsAbout": ["Business intelligence", "Business process improvement", "Rapid prototyping", "AI adoption", "Data engineering"], "sameAs": ["https://www.linkedin.com/in/clarencemun/", "https://github.com/clarencemun"]}, "image": "https://mun.sg/share/home.png", "inLanguage": "en-SG", "isPartOf": {"@type": "WebSite", "url": "https://mun.sg/", "name": "Clarence Mun"}, "hasPart": [{"@type": "CreativeWork", "name": "Did sales really fall? An invoice reconciliation case study", "url": "https://mun.sg/invoices.html"}, {"@type": "CreativeWork", "name": "Who takes it from here? Operational handovers", "url": "https://mun.sg/operations.html"}, {"@type": "CreativeWork", "name": "Would you let AI reply? A practical AI pilot", "url": "https://mun.sg/ai-adoption.html"}]}</script>
 </head>
-<body>
+<body class="portfolio-page">
 <a class="skip" href="#main">Skip to content</a>
 
 <header class="top"><div class="wrap">
@@ -196,7 +199,7 @@ html:root #impact h3{font-size:clamp(29px,2.8vw,39px);letter-spacing:-.04em;line
 </div></section>
 <section id="cases" aria-labelledby="cases-title">
 <small>Interactive case studies</small>
-<div class="case-heading"><h2 id="cases-title">What would you decide?</h2><a href="#solve">Find a problem you recognise ↓</a></div>
+<div class="case-heading"><h2 id="cases-title">What would you decide?</h2><a href="#solve">Browse six business problems ↓</a></div>
 <div class="feature-grid-mun">
 <a class="feature-link-mun" href="invoices.html">
 <div class="illustration" style="background:#d8e9df" aria-hidden="true"><svg viewBox="0 0 352 216" xmlns="http://www.w3.org/2000/svg">
@@ -245,9 +248,9 @@ html:root #impact h3{font-size:clamp(29px,2.8vw,39px);letter-spacing:-.04em;line
 <p>A refund draft makes two promises. Check the wording, then see if AI can beat a good template.</p><span class="begin">Review the reply →</span>
 </a>
 </div></section>
-<section id="solve" aria-labelledby="solve-title">
-<small>Start with a problem</small>
-<h2 id="solve-title">What would you like to solve?</h2>
+<details class="optional-path" id="solve"><summary id="solve-title">What would you like to solve?</summary>
+
+
 <div class="solve-grid">
 <div class="solve-menu" role="group" aria-label="Choose a business problem"></div>
 <select aria-label="Choose a business problem"></select>
@@ -325,15 +328,14 @@ html:root #impact h3{font-size:clamp(29px,2.8vw,39px);letter-spacing:-.04em;line
 <a href="market.html">Try the pricing prototype →</a>
 </article></div></div>
 <div class="solve-end"><a href="work.html">Browse all work →</a><span>Have a different problem in mind? <a href="about.html#contact">Get in touch →</a></span></div>
-</section>
-<section class="tryouts"><small>Selected projects</small><h2>Try a little of each.</h2>
-<div class="demos"><article><div data-demo="flow" class="trial flow"><div class="stamp">Order #1048 <span>Sample</span></div><div class="pieces" aria-hidden="true"><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg><svg viewBox="0 0 80 78"><path d="M26 5 3 17 12 35 19 31V70H61V31L68 35 77 17 54 5Q40 25 26 5Z" fill="currentColor" stroke="currentColor" stroke-linejoin="round" stroke-width="4"/><path d="M29 7Q40 22 51 7" fill="none" stroke="#f1e9d8" stroke-width="2"/></svg></div><div class="promptline">Intake · Pressing · Packing</div><div class="answer" aria-live="polite"><strong>3 pieces received</strong><div>All three pieces are ready for pressing.</div></div><div class="pick" role="group" aria-label="Order #1048 example"><button type="button" aria-pressed="true">Intake</button><button type="button" aria-pressed="false">Pressing</button><button type="button" aria-pressed="false">Packing</button></div></div><h3>FlowLedger</h3><p>Follow three garments through a laundry order. Where does the count change?</p><a class="more" href="production.html">Trace an order →</a></article><article><div data-demo="pip" class="trial pip"><div class="stamp">TaleR Swift <span>Sample</span></div><img src="images/apps/pip.svg?v=1" alt="Pip sailing by moonlight"><div class="promptline">Pip and the paper moon</div><div class="answer" aria-live="polite"><strong>The little sailor</strong><div>Pip folded a map into a boat. There was just enough room for a rabbit and a wish.</div></div><div class="pick" role="group" aria-label="TaleR Swift example"><button type="button" aria-pressed="true">Page 1</button><button type="button" aria-pressed="false">Page 2</button><button type="button" aria-pressed="false">Page 3</button></div></div><h3>TaleR Swift</h3><p>Turn a child’s idea into an illustrated bedtime story with narration.</p><a class="more" href="playground.html#taler-swift">Explore the story maker →</a></article><article><div data-demo="copy" class="trial copy"><div class="stamp">nocap copy <span>Sample</span></div><div class="promptline">Freshly roasted coffee delivered within 48 hours.</div><div class="answer" aria-live="polite"><strong>Fresh roast, at yours in 48h</strong><div></div></div><div class="pick" role="group" aria-label="nocap copy example"><button type="button" aria-pressed="true">lowkey</button><button type="button" aria-pressed="false">mid</button><button type="button" aria-pressed="false">unhinged</button></div></div><h3>nocap copy</h3><p>Give one coffee delivery promise three different voices.</p><a class="more" href="playground.html#nocap-copy">Try the copywriter →</a></article></div><a class="more" href="playground.html">Visit the Playground for all three AI apps and four data science projects →</a></section>
+</details>
+<div class="pg-line"><small>In the Playground</small><a href="playground.html#taler-swift">TaleR Swift →</a><a href="playground.html#link-inked">Link-Inked →</a><a href="playground.html#nocap-copy">nocap copy →</a><a href="playground.html#projects">Data science →</a></div>
 <section class="newest" id="latest">
   <div><small>Latest perspective</small><time datetime="2026-12-27">27 December 2026</time></div>
-  <div><h2><a href="thoughts/loud-working-or-poor-management/">Loud working or poor management?</a></h2><p>Apparently, we now have a term for something I've witnessed throughout much of my corporate career: "loud working". Sending emails late at night, staying in the office longer than necessary and making one's accomplishments disproportionately visible are hardly new workplace behaviours.</p><a class="more" href="thoughts/">All perspectives →</a></div>
+  <div><h2><a href="thoughts/loud-working-or-poor-management/">Loud working or poor management?</a></h2><p>When late emails and frequent updates become signs of commitment, what have managers taught people to value?</p><a class="more" href="thoughts/">All perspectives →</a></div>
 </section>
 </main>
-<footer><span>Clarence Mun · Singapore</span><span class="footlinks"><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
+<footer><span>Clarence Mun · Singapore</span><span class="footlinks"><a href="about.html#contact">Résumé</a><button type="button" class="copy-address" data-copy-address hidden aria-live="polite">Copy email</button><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
 <script>
 // The home page used to hold every section. Old links to a section go to its new page.
 (() => {

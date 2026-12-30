@@ -1,14 +1,17 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://mun.sg/</loc></url>
-  <url><loc>https://mun.sg/work.html</loc></url>
-  <url><loc>https://mun.sg/playground.html</loc></url>
   <url><loc>https://mun.sg/about.html</loc></url>
+  <url><loc>https://mun.sg/ai-adoption.html</loc></url>
   <url><loc>https://mun.sg/analytics.html</loc></url>
-  <url><loc>https://mun.sg/production.html</loc></url>
   <url><loc>https://mun.sg/field.html</loc></url>
-  <url><loc>https://mun.sg/people.html</loc></url>
+  <url><loc>https://mun.sg/invoices.html</loc></url>
   <url><loc>https://mun.sg/market.html</loc></url>
+  <url><loc>https://mun.sg/operations.html</loc></url>
+  <url><loc>https://mun.sg/people.html</loc></url>
+  <url><loc>https://mun.sg/playground.html</loc></url>
+  <url><loc>https://mun.sg/production.html</loc></url>
+  <url><loc>https://mun.sg/talk/</loc></url>
   <url><loc>https://mun.sg/thoughts/</loc></url>
   <url><loc>https://mun.sg/thoughts/a-probability-score-is-not-proof/</loc></url>
   <url><loc>https://mun.sg/thoughts/healthy-for-whom/</loc></url>
@@ -17,5 +20,5 @@
   <url><loc>https://mun.sg/thoughts/overqualification/</loc></url>
   <url><loc>https://mun.sg/thoughts/stolen-data/</loc></url>
   <url><loc>https://mun.sg/thoughts/you-dont-need-ai-for-this/</loc></url>
-  <url><loc>https://mun.sg/talk/</loc></url>
+  <url><loc>https://mun.sg/work.html</loc></url>
 </urlset>

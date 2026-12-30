@@ -7,10 +7,10 @@
 <meta name="author" content="Clarence Mun">
 <link rel="canonical" href="https://mun.sg/analytics.html">
 <meta property="og:type" content="website">
-<meta property="og:title" content="Business intelligence · Clarence Mun">
+<meta property="og:title" content="Business intelligence | Clarence Mun">
 <meta property="og:description" content="Interactive business intelligence dashboards for a fictional company, built on synthetic data. A working model by Clarence Mun.">
 <meta property="og:url" content="https://mun.sg/analytics.html">
-<meta property="og:image" content="https://mun.sg/images/og.png">
+<meta property="og:image" content="https://mun.sg/share/work.png">
 <meta name="twitter:card" content="summary_large_image">
 <title>Business intelligence | Clarence Mun</title>
 <style>
@@ -91,8 +91,12 @@ main>.card{margin-top:14px}
 body{font-family:-apple-system,BlinkMacSystemFont,"Helvetica Neue",Arial,sans-serif}
 .backline{display:flex;justify-content:space-between;background:#060b18;padding:16px 4%;font-size:14px}.backline a{color:white;text-decoration:none}
 .card,.kpi{border-radius:17px;box-shadow:0 3px 14px #26396406}header.top{padding-top:24px}header.top h1{letter-spacing:-.045em;font-size:clamp(27px,3vw,44px)}.tabs{overflow:auto}button,select{min-height:36px}
-</style></head>
-<body><div class="backline"><a href="work.html#showcases">‹ &nbsp; Clarence Mun</a><a href="production.html">Production tracking →</a></div>
+</style><meta name="twitter:image" content="https://mun.sg/share/work.png"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630">
+<link rel="stylesheet" href="common.css?v=1"><script src="common.js?v=1" defer></script>
+<script type="application/ld+json">{"@context": "https://schema.org", "@type": "WebPage", "url": "https://mun.sg/analytics.html", "name": "Business intelligence | Clarence Mun", "description": "Interactive business intelligence dashboards for a fictional company, built on synthetic data. A working model by Clarence Mun.", "author": {"@type": "Person", "@id": "https://mun.sg/#clarence", "name": "Clarence Mun", "url": "https://mun.sg/about.html", "jobTitle": "Business Analyst", "image": "https://mun.sg/images/portrait.jpg", "knowsAbout": ["Business intelligence", "Business process improvement", "Rapid prototyping", "AI adoption", "Data engineering"], "sameAs": ["https://www.linkedin.com/in/clarencemun/", "https://github.com/clarencemun"]}, "image": "https://mun.sg/share/work.png", "inLanguage": "en-SG", "isPartOf": {"@type": "WebSite", "url": "https://mun.sg/", "name": "Clarence Mun"}}</script>
+<link rel="icon" href="favicon.svg">
+</head>
+<body class="model"><a class="skip-model" href="#main">Skip to content</a><div class="backline"><a href="./" aria-label="Clarence Mun, home">mun.sg</a><a href="work.html#showcases">All models</a><a href="production.html">Production tracking →</a></div>
 <header class="top">
   <div class="eyebrow">Linden Group · Fictional business</div>
   <h1>Analytics showcase <span class="synthetic">Synthetic data only</span></h1>
@@ -408,7 +412,7 @@ function viewPipe(main){
 // ---------- shell
 const TABS=[['exec','Executive view',viewExec],['dq','Data quality',viewDQ],['mkt','Marketing',viewMkt],['fleet','Fleet and fuel',viewFleet],['pipe','Pipeline and resilience',viewPipe]];
 let tab=location.hash.slice(1)||'exec';if(!TABS.some(t=>t[0]===tab))tab='exec';
-function render(){const sy=scrollY;const nav=$('#tabs');nav.innerHTML='';TABS.forEach(([k,t])=>{const b=el('button',{role:'tab','aria-selected':k===tab},t);b.onclick=()=>{tab=k;history.replaceState(null,'','#'+k);render();scrollTo(0,0)};nav.appendChild(b)});
+function render(){const sy=scrollY;const nav=$('#tabs');nav.innerHTML='';TABS.forEach(([k,t])=>{const b=el('button',{role:'tab','aria-selected':k===tab},t);b.onclick=()=>{tab=k;history.replaceState(null,'','#'+k);render();document.querySelector('#tabs [aria-selected=true]')?.focus({preventScroll:true});scrollTo(0,0)};nav.appendChild(b)});
  const m=$('#main');m.innerHTML='';hideTip();TABS.find(t=>t[0]===tab)[2](m);scrollTo(0,sy)}
 $('#asof').textContent=`Data as of ${D.meta.as_of}. All companies, customers, figures and events are invented; every number on this page is calculated from the shared synthetic dataset.`;
 render();
