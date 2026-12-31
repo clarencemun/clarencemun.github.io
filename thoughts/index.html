@@ -130,7 +130,7 @@ html:root #main li:first-child b{font-size:clamp(34px,4.4vw,55px);max-width:25ch
   for(const item of filters.children)item.setAttribute('aria-pressed',String(item===button));
   for(const item of entries)item.hidden=topic!=='All' && item.dataset.topic!==topic;
   const visible=entries.filter(item=>!item.hidden);
-  document.getElementById('total').textContent=visible.length+' pieces'+(topic==='All'?'':' · '+topic);
+  document.getElementById('total').textContent=visible.length+(visible.length===1?' piece':' pieces')+(topic==='All'?'':' · '+topic);
  };
 })();
 </script>
