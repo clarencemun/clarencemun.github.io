@@ -1,0 +1,97 @@
+<!doctype html>
+<html lang="en-GB"><head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>The Workbench · Watch mods and computer rebuilds by Clarence Mun</title>
+<meta name="description" content="At Clarence Mun’s workbench in Singapore, a green-dial watch comes together, a 2011 ThinkPad gets USB-C and an iMac gets a second life.">
+<link rel="canonical" href="https://mun.sg/workbench/">
+<meta property="og:title" content="The Workbench · Clarence Mun">
+<meta property="og:type" content="website"><meta property="og:url" content="https://mun.sg/workbench/">
+<meta property="og:description" content="A look inside the watches and computers I’ve taken apart and put back together.">
+<meta property="og:image:alt" content="A Seiko automatic movement on a green cutting mat"><meta property="og:image" content="https://mun.sg/workbench/movement.webp"><meta name="twitter:card" content="summary_large_image">
+<style>
+@font-face{font-family:News;src:url(/assets/rebuilds/news.woff2);font-display:swap}
+@font-face{font-family:News;src:url(/assets/rebuilds/news-italic.woff2);font-style:italic;font-display:swap}
+*{box-sizing:border-box}body{--bg:#fbfaf6;--fg:#171915;--accent:#aa3829;--line:#1a302338;--soft:#50574f;--panel:#e8eee7;margin:0;color:var(--fg);background:var(--bg);font:16px/1.58 system-ui,sans-serif}
+@media(prefers-color-scheme:dark){body{--bg:#171917;--fg:#f6f3e9;--accent:#ff9984;--line:#ffffff40;--soft:#c7cabe;--panel:#23372e}}
+main,nav,footer{width:min(91%,1120px);margin:auto}
+nav,footer,.links,.bar{display:flex;align-items:center;justify-content:space-between;gap:18px;flex-wrap:wrap}
+nav,footer{min-height:74px}nav,header,section{border-bottom:1px solid var(--line)}
+a{color:inherit;text-underline-offset:5px;font-weight:600}nav a,footer a{text-decoration:none}
+small,nav a:last-child,footer,.bar{font:600 12px/1.45 system-ui;letter-spacing:.105em;text-transform:uppercase}
+.logo{font:500 28px News;letter-spacing:-.05em}.logo span,em,small,a:hover{color:var(--accent)}
+header,section{padding:clamp(44px,6vw,86px) 0}
+header,.split,.pair{display:grid;grid-template-columns:1fr 1.16fr;gap:6%;align-items:center}
+.pair{grid-template-columns:1fr 1fr;gap:4%;align-items:start}
+h1,h2,h3,blockquote{font:400 clamp(42px,4.6vw,64px)/1.02 News,Georgia;letter-spacing:-.042em;margin:22px 0;text-wrap:balance}
+h1{font-size:clamp(64px,8.1vw,110px);line-height:.94;margin:26px 0}h1 em{display:block}h3{font-size:clamp(30px,3vw,40px);margin-bottom:12px}
+p{max-width:54ch;margin:0 0 1em}header p:not(:first-of-type){font:inherit}header p,.lead{font:400 clamp(21px,2vw,26px)/1.4 News,Georgia}
+.links{justify-content:start;font-size:14px;margin-top:30px}
+figure{margin:0;min-width:0}img{display:block;width:100%;height:auto;border-radius:16px}
+header img{aspect-ratio:1.12;object-fit:cover}
+figcaption,.caption{color:var(--soft);font-size:14px;line-height:1.5;margin:12px 0 0}
+.bar{margin:14px 0 0;letter-spacing:.04em}.bar span{margin-right:auto}
+button{cursor:pointer;color:inherit;font:inherit;background:none;border:1px solid var(--line);border-radius:50%;height:44px;width:44px;font-size:22px}
+button:hover{background:var(--fg);color:var(--bg)}:focus-visible{outline:3px solid var(--accent);outline-offset:4px}
+.gallery img{aspect-ratio:1;object-fit:cover;background:var(--panel)}
+.gallery{min-width:0}.gallery .caption{min-height:3em}.bar[hidden]{display:none}
+.note{display:grid;grid-template-columns:115px 1fr;gap:22px;align-items:center;margin-top:30px;padding-top:24px;border-top:1px solid var(--line)}
+.note p{font-size:15px;color:var(--soft);margin:0}.note img{border-radius:9px}
+#computers .pair{margin-top:36px}.pair img{aspect-ratio:4/3;object-fit:cover;margin-bottom:23px}
+#imac{grid-template-columns:1.14fr 1fr;align-items:start}
+details{border-top:1px solid var(--line);padding:14px 0}summary{cursor:pointer;font-weight:600}details img{margin-top:15px}
+blockquote{margin:50px 0;padding:clamp(28px,5vw,70px);background:var(--panel);border-radius:18px;font-size:clamp(30px,3.6vw,50px);line-height:1.13}
+@media(max-width:800px){header,.split,.pair,#imac{grid-template-columns:1fr;gap:32px}header img{aspect-ratio:4/3}h1{font-size:clamp(52px,13vw,90px)}h1 em{display:inline}#imac>figure{order:2}.note{grid-template-columns:85px 1fr;gap:14px}.links{gap:12px}footer,nav a:last-child{font-size:10px}.bar{gap:10px}.pair img{margin-bottom:12px}}
+</style></head>
+<body id="top"><nav><a class="logo" href="/">mun<span> • </span>sg</a><a href="/about.html#beyond">← Back to About</a></nav>
+<main>
+<header><div><small>Clarence Mun &nbsp; / &nbsp; Beyond work</small>
+<h1>The <em>Workbench.</em></h1>
+<p>Long before I began building dashboards and applications, I was taking things apart.</p>
+<p>Sometimes to repair them. Sometimes to improve them. Occasionally, simply because I wanted to understand how they worked.</p>
+<p>Over the years, my workbench has accommodated everything from mechanical watches to ageing computers. The tools have changed, the components have become smaller, and putting everything back together has occasionally proved rather more challenging than anticipated.</p>
+<p>The curiosity, however, has remained much the same.</p>
+<div class="links"><a href="#watches">Watches</a><a href="#computers">Computers</a><a href="#refurbishment">Refurbishment</a></div></div>
+<figure><img src="movement.webp" alt="An open watch case showing the Seiko automatic movement on my green cutting mat."><figcaption>The side of the watch I hardly ever see once it’s on my wrist.</figcaption></figure></header>
+<section id="watches" class="split"><div><small>01 &nbsp; / &nbsp; Watch modifications</small>
+<h2>Choosing the <em>dial.</em></h2>
+<p>What I like about this green dial is how hard it is to pin down the colour. Turn the watch a little and a bright streak of turquoise moves across it. The black bezel gives it a very different look from the brushed metal of the bracelet.</p>
+<div class="note"><img src="cover.webp" loading="lazy" alt="An upturned plastic container covering the parts of a second watch."><p>On another build, an upturned plastic container made a rather good dust cover for the loose parts.</p></div></div>
+<div class="gallery" aria-label="Green dial watch photographs">
+<figure><img src="finished.webp" alt="Finished green dial watch with black bezel and metal bracelet."><figcaption class="caption">The finished watch, with the bracelet fitted.</figcaption></figure>
+<figure><img src="dial.webp" alt="The watch on a cushion surrounded by tools on the green mat."><figcaption class="caption">On the bench, before I fitted the bracelet.</figcaption></figure>
+<figure><img src="movement.webp" alt="Seiko rotor visible through the open back."><figcaption class="caption">The automatic movement with the back of the case off.</figcaption></figure>
+<div class="bar" hidden><span aria-live="polite"></span><button aria-label="Previous watch photograph">←</button><button aria-label="Next watch photograph">→</button></div></div></section>
+<section id="computers"><small>02 &nbsp; / &nbsp; Computer rebuilds</small>
+<h2>What would I <em>keep?</em></h2><p class="lead">On the ThinkPad, it was the keyboard. On the Air, it was the size. The rest was open to negotiation.</p>
+<div class="pair">
+<article><a href="/thinkpad-t420/"><img loading="lazy" src="teardown.webp" alt="The T420 disassembled to reposition a converter board."></a><h3>ThinkPad T420</h3><p>The new Full HD screen needed a converter board. Finding a better place for it meant taking the laptop apart all over again.</p><a href="/thinkpad-t420/">Inside the ThinkPad →</a></article>
+<article><a href="/macbook-air-11/"><img loading="lazy" src="/assets/rebuilds/macbook-air-11-display.webp" alt="A macaw on the screen of the rebuilt 11-inch MacBook Air."></a><h3>11-inch MacBook Air</h3><p>The memory was soldered in. Getting from 8 GB to 16 GB meant replacing the entire logic board inside the little aluminium case.</p><a href="/macbook-air-11/">Inside the MacBook Air →</a></article>
+</div></section>
+<section id="imac" class="split"><figure><img loading="lazy" src="imac.webp" alt="An opened iMac showing the ADATA SU800 SSD beside the cooling fan."><figcaption>The replacement SSD sits just to the left of the fan.</figcaption></figure>
+<div><small>21.5-inch iMac &nbsp; / &nbsp; Late 2012</small>
+<h2>Behind the glass.</h2>
+<p>With the screen back on, you’d be hard pressed to tell what had changed. So I laid the old parts out in front of the iMac and photographed them alongside the new specifications.</p>
+<p>The rebuilt machine ran macOS Catalina with a quad-core Intel Core i7, 16 GB of memory and a 512 GB ADATA SSD.</p>
+<details name="imac-specs"><summary>Memory check · 2 × 8 GB</summary><img loading="lazy" src="memory.webp" alt="Catalina reporting two 8 GB memory modules, with the removed components below the keyboard."></details>
+<details name="imac-specs"><summary>Storage check · 512 GB</summary><img loading="lazy" src="storage.webp" alt="The iMac recognising the new SATA SSD, with the old hard disk on the desk."></details>
+</div></section>
+<section id="refurbishment"><small>03 &nbsp; / &nbsp; Refurbishment</small>
+<h2>Who could use this next?</h2>
+<div class="pair"><p class="lead">For more than five years, I volunteered my time refurbishing donated laptops for people who needed them.</p>
+<div><p>One laptop I remember is a ThinkPad X230. I installed ChromeOS Flex on it and it went to a school in Myanmar.</p>
+<p>Sometimes the job was more straightforward. A Lenovo laptop at work needed a swollen battery replaced. The rest of the machine still had plenty of life left in it.</p></div></div>
+</section>
+<blockquote>It’s a question I take back to work. <em>What more could we do with what we already have?</em></blockquote>
+</main><footer><a href="/about.html#beyond">← About Clarence</a><a href="#top">Back to top ↑</a></footer>
+<script>
+const gallery=document.querySelector('.gallery'), photos=[...gallery.querySelectorAll('figure')],bar=gallery.querySelector('.bar')
+let index=0
+function show(i){
+ index=(i+photos.length)%photos.length
+ photos.forEach((photo,n)=>photo.hidden=n!==index)
+ bar.querySelector('span').textContent='Photo '+(index+1)+' of '+photos.length
+}
+bar.hidden=false
+bar.querySelectorAll('button').forEach((button,n)=>button.onclick=()=>show(index+(n?1:-1)))
+show(0)
+</script></body></html>

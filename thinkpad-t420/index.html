@@ -27,7 +27,7 @@ summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size
 @media(max-width:760px){header,.parts,.charge{grid-template-columns:1fr;gap:26px}header img,.charge img{aspect-ratio:auto}h1{font-size:clamp(43px,10vw,62px)}.parts figure{order:2}.parts img{max-height:none}.numbers{padding:20px 0}.numbers div{font-size:12px;padding:0 5px 0 9px}.numbers strong{font-size:clamp(19px,5.8vw,29px)}nav a:last-child{font-size:10px}.close{margin-bottom:36px}footer{font-size:10px}}
 @media(prefers-reduced-motion:no-preference){html{scroll-behavior:smooth}details[open] p{animation:show .28s ease-out}@keyframes show{from{opacity:.5;transform:translateY(4px)}}}
 </style></head>
-<body><nav><a class="brand" href="https://mun.sg/">mun<i>•</i>sg</a><a href="https://mun.sg/about.html#beyond">← Beyond work</a></nav>
+<body><nav><a class="brand" href="https://mun.sg/">mun<i>•</i>sg</a><a href="/workbench/#computers">← The Workbench</a></nav>
 <main>
 <header><div><small>Beyond the screen &nbsp; / &nbsp; Lenovo ThinkPad T420</small>
 <h1>A ThinkPad from 2011. <em>With USB-C.</em></h1>
@@ -49,7 +49,11 @@ summary::-webkit-details-marker{display:none}summary:after{content:'+';font-size
 <p>I replaced the original round power socket with a USB-C Power Delivery input. The T420 could now share a suitable USB-C charger with my newer devices.</p>
 <p>The display on the cable gave me a simple way to see how much power the laptop was drawing at that moment.</p></div>
 <figure><img src="/assets/rebuilds/thinkpad-t420-charging.webp" alt="USB-C cable connected to the ThinkPad, with its inline power meter illuminated."><figcaption>The new charging port in use, just beside the original hinge.</figcaption></figure></section>
-<section class="last"><small>03 &nbsp; / &nbsp; Back together</small><h2>A closer look at the new screen.</h2>
+<section class="parts"><figure><img loading="lazy" src="/workbench/teardown.webp" alt="The display, bezel, cooling assembly and chassis of the T420 laid out separately."></figure>
+<div><small>03 &nbsp; / &nbsp; Fitting the display</small><h2>Where do you put the extra board?</h2>
+<p>The motherboard didn’t support the Full HD panel I’d fitted, so I needed a converter between the two. Finding a better spot for that little board meant taking most of the ThinkPad apart again.</p>
+<figure><img loading="lazy" src="/workbench/converter.webp" alt="Small converter board beside the copper heat pipe inside the ThinkPad."><figcaption>The converter is tucked into the space on the left, just below the copper heat pipe.</figcaption></figure></div></section>
+<section class="last"><small>04 &nbsp; / &nbsp; Back together</small><h2>A closer look at the new screen.</h2>
 <p>The keyboard and hinges still give the T420 away. Open the lid, though, and the Full HD panel is the first upgrade you notice.</p>
 <figure><img src="/assets/rebuilds/thinkpad-t420-screen.webp" alt="Reassembled ThinkPad T420 with an alpine landscape video paused on the new display."><figcaption>Testing the 1920 × 1080 IPS panel. The 4K label on screen refers to the video source.</figcaption></figure></section>
 <section class="close"><p>The question I kept coming back to was the same one I ask at work. <em>What more could we do with what we already have?</em></p>
