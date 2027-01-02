@@ -2,158 +2,158 @@
 <rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
   <channel>
     <title>Perspectives · Clarence Mun</title>
-    <link>https://mun.sg/thoughts/</link>
+    <link>https://mun.sg/perspectives/</link>
     <atom:link href="https://mun.sg/feed.xml" rel="self" type="application/rss+xml"/>
     <description>Perspectives on work, data and AI by Clarence Mun, Singapore.</description>
     <language>en-sg</language>
     <item>
       <title>When I advise against AI</title>
-      <link>https://mun.sg/thoughts/when-i-advise-against-ai/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/when-i-advise-against-ai/</guid>
+      <link>https://mun.sg/perspectives/when-i-advise-against-ai/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/when-i-advise-against-ai/</guid>
       <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
       <category>Method</category>
       <description>AI is optional. Good judgement is not. The situations where cleaner data, a simpler process or a saved reply beats a subscription.</description>
     </item>
     <item>
       <title>Trace the handover</title>
-      <link>https://mun.sg/thoughts/trace-the-handover/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/trace-the-handover/</guid>
+      <link>https://mun.sg/perspectives/trace-the-handover/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/trace-the-handover/</guid>
       <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
       <category>Method</category>
       <description>Before redesigning a process, I follow one real job from start to finish and watch what the next person receives.</description>
     </item>
     <item>
       <title>Rehearse on a copy</title>
-      <link>https://mun.sg/thoughts/rehearse-on-a-copy/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/rehearse-on-a-copy/</guid>
+      <link>https://mun.sg/perspectives/rehearse-on-a-copy/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/rehearse-on-a-copy/</guid>
       <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
       <category>Method</category>
       <description>Live operational files deserve a rehearsal. How I change spreadsheets and systems without breaking the business that depends on them.</description>
     </item>
     <item>
       <title>How many new customers did we really get?</title>
-      <link>https://mun.sg/thoughts/how-many-new-customers/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/how-many-new-customers/</guid>
+      <link>https://mun.sg/perspectives/how-many-new-customers/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/how-many-new-customers/</guid>
       <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
       <category>Data &amp; judgement</category>
       <description>One customer, two invoices and a marketing report that counts both. How I’d check customer acquisition figures before changing an advertising budget.</description>
     </item>
     <item>
       <title>Does AI actually save your team time?</title>
-      <link>https://mun.sg/thoughts/does-ai-save-time/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/does-ai-save-time/</guid>
+      <link>https://mun.sg/perspectives/does-ai-save-time/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/does-ai-save-time/</guid>
       <pubDate>Sat, 02 Jan 2027 00:00:00 +0000</pubDate>
       <category>Applied AI</category>
       <description>An AI draft takes seconds. How long does it take to check the promise it just made to a customer? A simple test for Singapore SMEs.</description>
     </item>
     <item>
       <title>2026, in retrospect</title>
-      <link>https://mun.sg/thoughts/2026-in-retrospect/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/2026-in-retrospect/</guid>
+      <link>https://mun.sg/perspectives/2026-in-retrospect/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/2026-in-retrospect/</guid>
       <pubDate>Thu, 31 Dec 2026 00:00:00 +0000</pubDate>
       <category>Reflections</category>
       <description>At 42, I’m beginning to appreciate the freedom that comes with having no single definition of what I do.</description>
     </item>
     <item>
       <title>Loud working or poor management?</title>
-      <link>https://mun.sg/thoughts/loud-working-or-poor-management/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/loud-working-or-poor-management/</guid>
+      <link>https://mun.sg/perspectives/loud-working-or-poor-management/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/loud-working-or-poor-management/</guid>
       <pubDate>Sun, 27 Dec 2026 00:00:00 +0000</pubDate>
       <category>Work culture</category>
       <description>Apparently, we now have a term for something I&#x27;ve witnessed throughout much of my corporate career: &quot;loud working&quot;.</description>
     </item>
     <item>
       <title>What if the value of stolen data is changing?</title>
-      <link>https://mun.sg/thoughts/stolen-data/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/stolen-data/</guid>
+      <link>https://mun.sg/perspectives/stolen-data/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/stolen-data/</guid>
       <pubDate>Fri, 11 Dec 2026 00:00:00 +0000</pubDate>
       <category>Technology</category>
       <description>Yet another week, another series of data breaches. This time involving James Cook University and Changi Airport Group, with the latter affecting…</description>
     </item>
     <item>
       <title>“You don’t need AI for this.”</title>
-      <link>https://mun.sg/thoughts/you-dont-need-ai-for-this/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/you-dont-need-ai-for-this/</guid>
+      <link>https://mun.sg/perspectives/you-dont-need-ai-for-this/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/you-dont-need-ai-for-this/</guid>
       <pubDate>Sun, 22 Nov 2026 00:00:00 +0000</pubDate>
       <category>Applied AI</category>
       <description>Perhaps the most valuable AI advice an SME can receive is: &quot;You don&#x27;t need AI for this.&quot; A recent Meta-commissioned YouGov survey found that 94% of Singapore…</description>
     </item>
     <item>
       <title>Why should we hire you over a $29 AI tool?</title>
-      <link>https://mun.sg/thoughts/hire-you-over-a-29-dollar-ai-tool/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/hire-you-over-a-29-dollar-ai-tool/</guid>
+      <link>https://mun.sg/perspectives/hire-you-over-a-29-dollar-ai-tool/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/hire-you-over-a-29-dollar-ai-tool/</guid>
       <pubDate>Fri, 09 Oct 2026 00:00:00 +0000</pubDate>
       <category>Work culture</category>
       <description>Perhaps that’s a question worth asking. A recent article reported that a Singapore jobseeker was asked during an interview why the company should hire them…</description>
     </item>
     <item>
       <title>Who covers your leave when AI makes the team leaner?</title>
-      <link>https://mun.sg/thoughts/who-covers-your-leave/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/who-covers-your-leave/</guid>
+      <link>https://mun.sg/perspectives/who-covers-your-leave/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/who-covers-your-leave/</guid>
       <pubDate>Sun, 06 Sep 2026 00:00:00 +0000</pubDate>
       <category>Work culture</category>
       <description>Suppose one person can now do the work of two. When that person goes on holiday, who answers?</description>
     </item>
     <item>
       <title>A probability score is not proof</title>
-      <link>https://mun.sg/thoughts/a-probability-score-is-not-proof/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/a-probability-score-is-not-proof/</guid>
+      <link>https://mun.sg/perspectives/a-probability-score-is-not-proof/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/a-probability-score-is-not-proof/</guid>
       <pubDate>Mon, 17 Aug 2026 00:00:00 +0000</pubDate>
       <category>Data &amp; judgement</category>
       <description>I&#x27;ve been saying this for a long time. AI detectors were never a reliable way to determine whether a student had used AI improperly.</description>
     </item>
     <item>
       <title>Would you let a simulated voter speak for you?</title>
-      <link>https://mun.sg/thoughts/would-you-let-a-simulated-voter-speak-for-you/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/would-you-let-a-simulated-voter-speak-for-you/</guid>
+      <link>https://mun.sg/perspectives/would-you-let-a-simulated-voter-speak-for-you/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/would-you-let-a-simulated-voter-speak-for-you/</guid>
       <pubDate>Fri, 05 Jun 2026 00:00:00 +0000</pubDate>
       <category>Applied AI</category>
       <description>If a model can stand in for someone answering a survey, where does that logic stop? Election polling is a useful test.</description>
     </item>
     <item>
       <title>Healthy for whom?</title>
-      <link>https://mun.sg/thoughts/healthy-for-whom/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/healthy-for-whom/</guid>
+      <link>https://mun.sg/perspectives/healthy-for-whom/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/healthy-for-whom/</guid>
       <pubDate>Fri, 08 May 2026 00:00:00 +0000</pubDate>
       <category>Data &amp; judgement</category>
       <description>The more I look at Singapore’s employment numbers, the more I think the real question is not whether the labour market is “healthy”. It is healthy for whom?</description>
     </item>
     <item>
       <title>When “overqualification” becomes a convenient explanation</title>
-      <link>https://mun.sg/thoughts/overqualification/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/overqualification/</guid>
+      <link>https://mun.sg/perspectives/overqualification/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/overqualification/</guid>
       <pubDate>Tue, 14 Apr 2026 00:00:00 +0000</pubDate>
       <category>Work culture</category>
       <description>This was a painful read. Not because the issue isn’t real, but because of how it’s being explained.</description>
     </item>
     <item>
       <title>How easy is it to change AI providers?</title>
-      <link>https://mun.sg/thoughts/how-easy-is-it-to-change-ai-providers/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/how-easy-is-it-to-change-ai-providers/</guid>
+      <link>https://mun.sg/perspectives/how-easy-is-it-to-change-ai-providers/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/how-easy-is-it-to-change-ai-providers/</guid>
       <pubDate>Fri, 13 Mar 2026 00:00:00 +0000</pubDate>
       <category>Technology</category>
       <description>Swapping a model sounds straightforward until you count the routines, decisions and dependencies built around it.</description>
     </item>
     <item>
       <title>What changed between the family PC and the smartphone?</title>
-      <link>https://mun.sg/thoughts/family-pc-to-smartphone/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/family-pc-to-smartphone/</guid>
+      <link>https://mun.sg/perspectives/family-pc-to-smartphone/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/family-pc-to-smartphone/</guid>
       <pubDate>Fri, 13 Feb 2026 00:00:00 +0000</pubDate>
       <category>Work culture</category>
       <description>Before judging a generation’s attention span, consider the difference between shared, rationed access and constant, personal access.</description>
     </item>
     <item>
       <title>Two accurate models, two different decisions</title>
-      <link>https://mun.sg/thoughts/two-accurate-models-two-different-decisions/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/two-accurate-models-two-different-decisions/</guid>
+      <link>https://mun.sg/perspectives/two-accurate-models-two-different-decisions/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/two-accurate-models-two-different-decisions/</guid>
       <pubDate>Thu, 17 Jul 2025 00:00:00 +0000</pubDate>
       <category>Data &amp; judgement</category>
       <description>Two models can score equally well overall and still disagree about the same job applicant. Accuracy alone does not settle fairness.</description>
     </item>
     <item>
       <title>An early TaleR Swift test on a MacBook Air</title>
-      <link>https://mun.sg/thoughts/taler-swift-gemma-2-macbook-air/</link>
-      <guid isPermaLink="true">https://mun.sg/thoughts/taler-swift-gemma-2-macbook-air/</guid>
+      <link>https://mun.sg/perspectives/taler-swift-gemma-2-macbook-air/</link>
+      <guid isPermaLink="false">https://mun.sg/thoughts/taler-swift-gemma-2-macbook-air/</guid>
       <pubDate>Mon, 08 Jul 2024 00:00:00 +0000</pubDate>
       <category>Technology</category>
       <description>I tried running Gemma 2 locally to generate stories in Chinese and Malay. The smaller model worked; the larger one tested my patience.</description>
