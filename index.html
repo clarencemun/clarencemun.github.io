@@ -99,6 +99,16 @@ html:root .opening-mun h1{letter-spacing:-.042em;text-wrap:balance}
 #main .nav a:hover,.top .nav a:hover,.author:hover,.more:hover{color:var(--accent)}
 #main :focus-visible,.top :focus-visible,footer :focus-visible{outline:3px solid #d86a30;outline-offset:3px}
 #main .pick button:focus-visible{outline-offset:0}
+#latest{border-top:1px solid var(--line);padding-block:clamp(48px,7vw,100px)}
+#latest .paper-plane{display:block;width:min(100%,240px);margin-top:32px;color:var(--ink-2)}
+#latest h2{font-size:clamp(40px,5.6vw,74px);margin-bottom:22px}
+#latest h2 em{color:var(--accent-text)}
+#latest p{font-size:clamp(21px,2vw,26px);line-height:1.4;max-width:46ch;color:var(--ink)}
+#latest p+p{margin-top:16px;font:400 17px/1.6 var(--font);max-width:58ch;color:var(--ink-2)}
+#latest .reflection-links{display:flex;align-items:center;gap:0 28px;flex-wrap:wrap;margin-top:18px}
+#latest .reflection-links a{display:inline-flex;align-items:center;min-height:44px;margin:0}
+#latest .reflection-links a+a{font-size:15px;color:var(--ink-2);text-decoration:underline;text-underline-offset:4px}
+@media(max-width:680px){#latest .paper-plane{display:none}}
 @media(min-width:601px) and (max-width:850px){#cases .illustration{margin:0}}
 @media(max-width:600px){#cases .illustration{margin-bottom:15px}.opening-mun .btns{margin-top:18px}}
 @media(prefers-color-scheme:dark){
@@ -332,9 +342,21 @@ html:root #impact h3{font-size:clamp(29px,2.8vw,39px);letter-spacing:-.04em;line
 <div class="solve-end"><a href="work.html">Browse all work →</a><span>Have a different problem in mind? <a href="about.html#contact">Get in touch →</a></span></div>
 </details>
 <div class="pg-line"><small>In the Playground</small><a href="playground.html#taler-swift">TaleR Swift →</a><a href="playground.html#link-inked">Link-Inked →</a><a href="playground.html#nocap-copy">nocap copy →</a><a href="playground.html#projects">Data science →</a></div>
-<section class="newest" id="latest">
-  <div><small>Latest perspective</small><time datetime="2026-12-31">31 December 2026</time></div>
-  <div><h2><a href="perspectives/2026-in-retrospect/">2026, in retrospect</a></h2><p>At 42, I’m beginning to appreciate the freedom that comes with having no single definition of what I do.</p><a class="more" href="perspectives/">All perspectives →</a></div>
+<section class="newest" id="latest" aria-labelledby="reflection-title">
+  <div>
+    <small>Personal reflection</small>
+    <time datetime="2026-12-31">31 December 2026</time>
+    <svg class="paper-plane" viewBox="0 0 280 100" aria-hidden="true" fill="none"><path d="M2 64C50 12 128 33 105 71S39 73 97 56Q128 44 173 48" stroke="currentColor" stroke-width="1.5" stroke-dasharray="5 6"/><path d="M165 30L271 5 199 80 193 51Z" fill="#c74731"/><path d="M165 30L271 5 193 51Z" fill="#ee8569"/><path d="M193 51L271 5 204 57 199 80Z" fill="#952b24"/><path d="M204 57L271 5 236 88Z" fill="#dd5c46"/></svg>
+  </div>
+  <div>
+    <h2 id="reflection-title"><a href="perspectives/2026-in-retrospect/">2026, <em>in retrospect</em></a></h2>
+    <p>At 42, I’m beginning to appreciate the freedom that comes with having no single definition of what I do.</p>
+    <p>I went into data science expecting to spend my days building predictive models. What surprised me most was finding my way back to the things I loved doing as a child.</p>
+    <div class="reflection-links">
+      <a class="more" href="perspectives/2026-in-retrospect/">Read the reflection →</a>
+      <a href="perspectives/">All perspectives</a>
+    </div>
+  </div>
 </section>
 </main>
 <footer><span>Clarence Mun · Singapore</span><span class="footlinks"><a href="now/">Now</a><a href="colophon/">Colophon</a><a href="about.html#contact">Résumé</a><button type="button" class="copy-address" data-copy-address hidden aria-live="polite">Copy email</button><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
