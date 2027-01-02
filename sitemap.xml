@@ -1,16 +1,16 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
-  <url><loc>https://mun.sg/</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mun.sg/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/about.html</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mun.sg/ai-adoption.html</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://mun.sg/analytics.html</loc><lastmod>2026-12-30</lastmod></url>
-  <url><loc>https://mun.sg/field.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mun.sg/analytics.html</loc><lastmod>2027-01-02</lastmod></url>
+  <url><loc>https://mun.sg/siterounds/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/invoices.html</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://mun.sg/market.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mun.sg/decisionbrief/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/operations.html</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://mun.sg/people.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mun.sg/peopleledger/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/playground.html</loc><lastmod>2027-01-01</lastmod></url>
-  <url><loc>https://mun.sg/production.html</loc><lastmod>2026-12-30</lastmod></url>
+  <url><loc>https://mun.sg/flowledger/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/talk/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mun.sg/perspectives/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/perspectives/a-probability-score-is-not-proof/</loc><lastmod>2027-01-02</lastmod></url>
@@ -20,7 +20,7 @@
   <url><loc>https://mun.sg/perspectives/overqualification/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/perspectives/stolen-data/</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/perspectives/you-dont-need-ai-for-this/</loc><lastmod>2027-01-02</lastmod></url>
-  <url><loc>https://mun.sg/work.html</loc><lastmod>2027-01-01</lastmod></url>
+  <url><loc>https://mun.sg/work.html</loc><lastmod>2027-01-02</lastmod></url>
   <url><loc>https://mun.sg/thinkpad-t420/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mun.sg/macbook-air-11/</loc><lastmod>2027-01-01</lastmod></url>
   <url><loc>https://mun.sg/workbench/</loc><lastmod>2027-01-01</lastmod></url>

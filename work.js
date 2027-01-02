@@ -102,7 +102,7 @@ el('filters').onclick=e=>{if(e.target.tagName==='BUTTON')filter(e.target.textCon
 filter(categories[0]);
 function openCase(i){
  current=i;
- const url={0:'analytics.html#exec',1:'production.html',2:'field.html',3:'people.html',5:'analytics.html#fleet',6:'analytics.html#pipe',11:'production.html',12:'market.html',13:'market.html'}[i];
+ const url={0:'analytics.html#exec',1:'/flowledger/',2:'/siterounds/',3:'/peopleledger/',5:'analytics.html#fleet',6:'analytics.html#pipe',11:'/flowledger/',12:'/decisionbrief/',13:'/decisionbrief/'}[i];
  el('deep').hidden=!url;
  if(url)el('deep').href=url;
 
