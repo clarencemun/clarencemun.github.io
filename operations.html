@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://mun.sg/operations.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico?v=2" sizes="32x32"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2"><link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="github.css"><link rel="stylesheet" href="blend.css?v=81209d2"><link rel="stylesheet" href="thoughts/thoughts.css">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="github.css"><link rel="stylesheet" href="blend.css?v=81209d2"><link rel="stylesheet" href="perspectives/perspectives.css">
   <link rel="stylesheet" href="portfolio.css?v=3">
   <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="editorial.css?v=1">
@@ -64,7 +64,7 @@
 <body class="study"><a class="skip" href="#main">Skip to content</a>
 <header class="top"><div class="wrap">
   <a class="mark" href="./" aria-label="Clarence Mun, home">mun<i></i>sg</a>
-  <nav class="nav" aria-label="Site"><a href="work.html">Work</a><a href="playground.html">Playground</a><a href="thoughts/">Perspectives</a><a href="about.html">About</a></nav>
+  <nav class="nav" aria-label="Site"><a href="work.html">Work</a><a href="business-consultant-singapore/">Services</a><a href="playground.html">Playground</a><a href="perspectives/">Perspectives</a><a href="about.html">About</a></nav>
 </div></header>
 <main id="main">
 <div class="label">Operational systems &nbsp; / &nbsp; Interactive case study</div>
@@ -74,7 +74,7 @@
 <div id="desk">
 <div class="row"><span class="label">Try a handover</span><small>Fictional records · <span id="count"></span></small></div>
 <nav class="picker" aria-label="Choose a workflow"><a href="#packing">Packing</a><a href="#leave">Staff leave</a><a href="#site">Site checks</a></nav>
-<noscript>Enable JavaScript to try the handovers, or visit <a href="production.html">FlowLedger</a>, <a href="people.html">PeopleLedger</a> and <a href="field.html">SiteRounds</a>.</noscript>
+<noscript>Enable JavaScript to try the handovers, or visit <a href="/flowledger/">FlowLedger</a>, <a href="/peopleledger/">PeopleLedger</a> and <a href="/siterounds/">SiteRounds</a>.</noscript>
 <section aria-labelledby="title">
 <div><div id="name" class="label"></div><h2 id="title" tabindex="-1"></h2>
 <blockquote id="message"></blockquote><p id="problem"></p>
@@ -88,12 +88,12 @@
 </div>
 <div class="row links"><button id="again">Reset all three</button><a href="invoices.html">Investigate missing invoices →</a><a href="work.html">All work →</a></div>
 <div class="related-mun"><span>Work with me</span><a href="business-consultant-singapore/">Business consulting for SMEs →</a></div>
-<div class="related-mun"><span>Related reading</span><a href="thoughts/loud-working-or-poor-management/">Loud working or poor management? →</a></div></main>
+<div class="related-mun"><span>Related reading</span><a href="perspectives/loud-working-or-poor-management/">Loud working or poor management? →</a></div></main>
 <footer><span>Clarence Mun · Singapore</span><span class="footlinks"><button type="button" class="copy-address" data-copy-address hidden aria-live="polite">Copy email</button><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
 <script>
 (()=>{
 const cases=[
-{key:'packing',name:'FlowLedger',url:'production',title:'Where’s the third piece?',ref:'Order #1048',
+{key:'packing',name:'FlowLedger',url:'/flowledger/',title:'Where’s the third piece?',ref:'Order #1048',
  message:'“All three went through pressing. Can you check the rail?”',
  problem:'The spreadsheet has one quantity field. If packing changes three to two, the next shift loses the only clue to where the pieces parted company.',
  log:[['08:20','Intake','Jacket, trousers and waistcoat received.'],['10:15','Pressing','Three pieces sent to packing.'],['10:24','Packing','Jacket and trousers scanned.']],
@@ -103,7 +103,7 @@ const cases=[
  ['Ready to check','Packing','The waistcoat has arrived. Scan its tag against the order before releasing the bag.','Scan and release'],
  ['Ready for dispatch','Dispatch','All three tags match. The driver can take the bag, and the original short count is still visible if anyone asks about the delay.']],
  events:[['10:25','Packing','Dispatch paused. Pressing asked to locate the waistcoat.'],['10:31','Pressing','Waistcoat returned to packing.'],['10:33','Packing','Three of three tags verified. Bag released.']]},
-{key:'leave',name:'PeopleLedger',url:'people',title:'Is Friday covered?',ref:'Leave #216',
+{key:'leave',name:'PeopleLedger',url:'/peopleledger/',title:'Is Friday covered?',ref:'Leave #216',
  message:'“Friday should be fine 👍”',
  problem:'The employee has a message, payroll has a balance and the shift lead has a rota. Only one of them knows that the counter would be short of cover.',
  log:[['09:00','Employee','One day requested for Friday. Four days available.'],['09:10','Manager','Tentative agreement by message.'],['09:15','Rota','Only one of two required staff available if leave goes ahead.']],
@@ -112,7 +112,7 @@ const cases=[
  ['Cover confirmed','Manager','A colleague has accepted the shift. The employee still has four days available.','Approve one day','Deduct leave manually','A manual deduction would leave the request pending. A later approval could deduct the same day twice.'],
  ['Approved','Employee','Friday is confirmed, both counter positions are covered and the balance is three days. The approval and balance change share one reference.']],
  events:[['09:35','Shift lead','Friday rota updated. Two of two positions covered.'],['09:40','Manager','One day approved. Balance updated from four to three.']]},
-{key:'site',name:'SiteRounds',url:'field',title:'Can we sign off the lobby?',ref:'Round #072',
+{key:'site',name:'SiteRounds',url:'/siterounds/',title:'Can we sign off the lobby?',ref:'Round #072',
  message:'“Lobby done. Moving on to level two.”',
  problem:'A tick on the checklist tells the managing agent that someone completed the round. The supervisor’s inspection tells a different story.',
  log:[['08:02','Cleaner','Signed in at the lobby.'],['08:24','Cleaner','Lobby checklist completed.'],['08:31','Supervisor','Inspection failed. Sand remains under the entrance mat.']],
@@ -137,7 +137,7 @@ function render(){
  $('title').textContent=c.title;
  $('message').textContent=c.message;
  $('problem').textContent=c.problem;
- $('demo').href=c.url+'.html';
+ $('demo').href=c.url;
  $('demo').textContent='Explore '+c.name+' →';
  $('ref').textContent=c.ref;
  $('state').textContent=state;
@@ -155,7 +155,7 @@ function render(){
  if(done){
   const next=[1,2].map(k=>(index+k)%3).find(i=>!complete(i));
   if(next!==undefined)button('Next handover →',()=>links[next].click());
-  else button('Explore '+c.name+' →',()=>location.href=c.url+'.html');
+  else button('Explore '+c.name+' →',()=>location.href=c.url);
   button('Replay this case',()=>{progress[index]=0;render();focusTask()});
  }else{
   const advance=()=>{progress[index]++;render();focusTask()};

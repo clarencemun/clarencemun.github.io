@@ -14,7 +14,7 @@
   <link rel="canonical" href="https://mun.sg/work.html">
   <meta name="twitter:card" content="summary_large_image">
   <link rel="icon" href="/favicon.ico?v=2" sizes="32x32"><link rel="icon" href="/favicon.svg?v=2" type="image/svg+xml"><link rel="apple-touch-icon" href="/apple-touch-icon.png?v=2"><link rel="manifest" href="/site.webmanifest">
-  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="github.css"><link rel="stylesheet" href="blend.css?v=81209d2"><link rel="stylesheet" href="thoughts/thoughts.css">
+  <link rel="stylesheet" href="style.css"><link rel="stylesheet" href="github.css"><link rel="stylesheet" href="blend.css?v=81209d2"><link rel="stylesheet" href="perspectives/perspectives.css">
   <link rel="stylesheet" href="portfolio.css?v=3">
   <link rel="preload" href="fonts/newsreader.woff2" as="font" type="font/woff2" crossorigin>
   <link rel="stylesheet" href="editorial.css?v=1">
@@ -27,7 +27,7 @@
 
 <header class="top"><div class="wrap">
   <a class="mark" href="./" aria-label="Clarence Mun, home">mun<i></i>sg</a>
-  <nav class="nav" aria-label="Site"><a href="work.html" aria-current="page">Work</a><a href="business-consultant-singapore/">Services</a><a href="playground.html">Playground</a><a href="thoughts/">Perspectives</a><a href="about.html">About</a></nav>
+  <nav class="nav" aria-label="Site"><a href="work.html" aria-current="page">Work</a><a href="business-consultant-singapore/">Services</a><a href="playground.html">Playground</a><a href="perspectives/">Perspectives</a><a href="about.html">About</a></nav>
 </div></header>
 
 <main id="main">
@@ -43,12 +43,12 @@
   <article><a class="scene ledger" href="analytics.html#pipe"><div><b>Invoice reconciliation</b><span>Sample import</span><hr>Source invoices <b>248</b><hr>Imported <b>245</b><hr><em>Missing invoices <b>3</b></em></div></a>
   <h3>Can we trust the morning figures?</h3><p>Moving reports into BigQuery exposed an import error. I traced the missing invoices back to the source and built a daily reporting workflow.</p>
   <a href="analytics.html#pipe">Check an import ↗</a><button data-id="0">Read case</button></article>
-  <article><a class="scene flow" href="production.html"><div><b>FlowLedger</b><span>Order #1048</span><hr>Intake <b>3 pieces</b><hr>Pressing <b>3 pieces</b><hr><em>Packing <b>2 pieces</b></em></div></a>
+  <article><a class="scene flow" href="/flowledger/"><div><b>FlowLedger</b><span>Order #1048</span><hr>Intake <b>3 pieces</b><hr>Pressing <b>3 pieces</b><hr><em>Packing <b>2 pieces</b></em></div></a>
   <h3>Three pieces in. Two ready.</h3><p>I replaced separate station spreadsheets with a shared order history. Now the team can see where the piece count changed.</p>
-  <a href="production.html">Trace an order ↗</a><button data-id="1">Read case</button></article>
-  <article><a class="scene rounds" href="field.html"><div><b>SiteRounds</b><span>Lobby</span><hr>Attendance <b>08:02</b><hr>Checklist <b>Complete</b><hr><em>Inspection <b>Follow up</b></em></div></a>
+  <a href="/flowledger/">Trace an order ↗</a><button data-id="1">Read case</button></article>
+  <article><a class="scene rounds" href="/siterounds/"><div><b>SiteRounds</b><span>Lobby</span><hr>Attendance <b>08:02</b><hr>Checklist <b>Complete</b><hr><em>Inspection <b>Follow up</b></em></div></a>
   <h3>Who checked the work?</h3><p>I separated attendance, cleaning records and supervisor inspections so a failed check stays visible alongside the original entry.</p>
-  <a href="field.html">Inspect a site ↗</a><button data-id="2">Read case</button></article>
+  <a href="/siterounds/">Inspect a site ↗</a><button data-id="2">Read case</button></article>
 </div></section>
 <div class="night"><section id="judgement">
 <div><small>Business judgement</small><h2>Why I withdrew my recommendation.</h2>
@@ -60,7 +60,7 @@
 <strong id="bill"></strong><p id="explain" aria-live="polite"></p></div>
 </section></div>
 <details class="collection" open><summary>Case library and interactive demos</summary>
-<section id="index"><small>Case library</small><h2>Choose a case.</h2><p class="intro">Filter by skill or browse the list to see what changed.</p><div class="showrow" id="showcases"><span>Five have a full working model:</span><a href="analytics.html">Business intelligence dashboards ↗</a><a href="production.html">FlowLedger, production tracking ↗</a><a href="field.html">SiteRounds, site inspections ↗</a><a href="people.html">PeopleLedger, staff records ↗</a><a href="market.html">DecisionBrief, price comparisons ↗</a></div><div class="skillRow"><label for="skillPicker">Filter by skill</label><select id="skillPicker"><option value="">All skills</option></select><span id="matchCount" aria-live="polite"></span></div><details id="caseLibrary"><summary>Browse the case list</summary><div id="filters"></div><div id="list"></div></details></section>
+<section id="index"><small>Case library</small><h2>Choose a case.</h2><p class="intro">Filter by skill or browse the list to see what changed.</p><div class="showrow" id="showcases"><span>Five have a full working model:</span><a href="analytics.html">Business intelligence dashboards ↗</a><a href="/flowledger/">FlowLedger, production tracking ↗</a><a href="/siterounds/">SiteRounds, site inspections ↗</a><a href="/peopleledger/">PeopleLedger, staff records ↗</a><a href="/decisionbrief/">DecisionBrief, price comparisons ↗</a></div><div class="skillRow"><label for="skillPicker">Filter by skill</label><select id="skillPicker"><option value="">All skills</option></select><span id="matchCount" aria-live="polite"></span></div><details id="caseLibrary"><summary>Browse the case list</summary><div id="filters"></div><div id="list"></div></details></section>
 <div class="band"><section id="lab"><h3 class="labhead">Try the decision behind a case</h3><p class="intro labintro">One small working example per case, on fictional records with simplified rules. Everything runs in your browser.</p>
 <div class="switcher"><button id="prevLab" aria-label="Previous demonstration">‹</button><select id="picker" aria-label="Choose a project demonstration"></select><button id="nextLab" aria-label="Next demonstration">›</button></div>
 <div class="bench"><div class="brief"><small id="track"></small><h3 id="task"></h3><p id="brief"></p><div id="controls"></div><div class="actions"><button id="resetLab">↺ &nbsp; Reset</button><button id="readLab">Read case ↗</button></div></div>
@@ -68,4 +68,4 @@
 </details>
 <div class="resume-options"><a download href="clarence-mun.pdf">Download résumé (PDF)</a><a download href="clarence-mun-ats.pdf">ATS version (PDF)</a></div></main>
 <footer><span>Clarence Mun · Singapore</span><span class="footlinks"><button type="button" class="copy-address" data-copy-address hidden aria-live="polite">Copy email</button><a href="mailto:clarence@mun.sg">clarence@mun.sg</a><a href="https://www.linkedin.com/in/clarencemun/">LinkedIn</a><a href="https://github.com/clarencemun">GitHub</a></span></footer>
-<dialog aria-labelledby="heading"><form method="dialog"><button aria-label="Close project">×</button></form><div id="detail"></div><div class="modalactions"><a id="deep" hidden>Open full showcase ↗</a><button id="try">Quick demo ↓</button><button id="next">Next case →</button></div></dialog><script src="work.js?v=impact2"></script><script src="lab.js"></script><script src="portfolio.js?v=2"></script></body></html>
+<dialog aria-labelledby="heading"><form method="dialog"><button aria-label="Close project">×</button></form><div id="detail"></div><div class="modalactions"><a id="deep" hidden>Open full showcase ↗</a><button id="try">Quick demo ↓</button><button id="next">Next case →</button></div></dialog><script src="work.js?v=demo-urls"></script><script src="lab.js"></script><script src="portfolio.js?v=2"></script></body></html>
