@@ -39,10 +39,10 @@ html:root #main h1{font-size:clamp(48px,7vw,86px);letter-spacing:-.05em;margin:1
 html:root #main li b{margin:16px 0 10px;font-size:clamp(27px,2.8vw,36px);line-height:1.09;letter-spacing:-.03em;text-wrap:balance}
 html:root #main li i{font:400 16px/1.54 var(--font,system-ui);margin:0 0 22px;color:var(--ink-2)}
 #main .read{color:#13584c;margin-top:auto;font-size:15px;font-weight:600}
-#main li:first-child{grid-column:1/-1;border:none;background:#e8eee6;border-radius:22px;margin-bottom:30px}
-#main li:first-child a{padding:clamp(24px,4vw,50px)}
-html:root #main li:first-child b{font-size:clamp(34px,4.4vw,55px);max-width:25ch}
-#main li:first-child i{max-width:65ch}
+#main li.featured-essay{grid-column:1/-1;border:none;background:#e8eee6;border-radius:22px;margin-bottom:30px}
+#main li.featured-essay a{padding:clamp(24px,4vw,50px)}
+html:root #main li.featured-essay b{font-size:clamp(34px,4.4vw,55px);max-width:25ch}
+#main li.featured-essay i{max-width:65ch}
 #main .archive-note{background:var(--paper);margin:22px 0 12px;padding:24px 0;border-top:1px solid var(--line);color:var(--ink-2);font-size:15px;line-height:1.55}
 #main :focus-visible{outline:3px solid #c4572c;outline-offset:3px}
 @media(max-width:710px){#main .notelist{grid-template-columns:1fr}#main .filters button{font-size:14px;padding:9px 13px}#main li a{padding:24px 0}}
@@ -50,7 +50,7 @@ html:root #main li:first-child b{font-size:clamp(34px,4.4vw,55px);max-width:25ch
  html:root{--paper:#171917;--ink:#f6f3e9;--ink-2:#d0d0c6;--ink-3:#b1b7ab;--line:#ffffff36;--accent:#ff9984;--accent-text:#ff9984}
  html:root,html:root body{background:var(--paper);color:var(--ink)}
  .top .mark,.top .nav a,footer a{color:var(--ink)}
- #main li:first-child{background:#223630}
+ #main li.featured-essay{background:#223630}
  #main .read{color:#abe9d7}
 }
 @media(prefers-reduced-motion:no-preference){
@@ -76,12 +76,15 @@ html:root #main li:first-child b{font-size:clamp(34px,4.4vw,55px);max-width:25ch
 <p class="sub">I write about the assumptions we make at work, the numbers we trust and the decisions we’re willing to hand over to technology.</p>
 <div class="filters" role="group" aria-label="Filter writing by topic" hidden><button type="button" aria-pressed="true">All</button><button type="button" aria-pressed="false">Work culture</button><button type="button" aria-pressed="false">Applied AI</button><button type="button" aria-pressed="false">Data &amp; judgement</button><button type="button" aria-pressed="false">Technology</button><button type="button" aria-pressed="false">Reflections</button><button type="button" aria-pressed="false">Method</button></div>
 <div class="archive"><span id="total" role="status">19 pieces</span><a href="/feed.xml">RSS</a> · <a href="https://www.linkedin.com/in/clarencemun/">Clarence on LinkedIn <svg aria-hidden="true" width="12" height="12" viewBox="0 0 12 12" fill="none" stroke="currentColor" stroke-width="1.5"><path d="M2 10L10 2M2 2H10V10"/></svg></a></div>
-<ul class="notelist"><li data-topic="Method"><a href="trace-the-handover/"><div class="by"><span>Method</span><time datetime="2027-01-02">2 January 2027</time></div><b>Trace the handover</b><i>Before redesigning a process, I follow one real job from start to finish and watch what the next person receives.</i><span class="read" aria-hidden="true">→</span></a></li><li data-topic="Method"><a href="rehearse-on-a-copy/"><div class="by"><span>Method</span><time datetime="2027-01-02">2 January 2027</time></div><b>Rehearse on a copy</b><i>Live operational files deserve a rehearsal. How I change spreadsheets and systems without breaking the business that depends on them.</i><span class="read" aria-hidden="true">→</span></a></li><li data-topic="Method"><a href="when-i-advise-against-ai/"><div class="by"><span>Method</span><time datetime="2027-01-02">2 January 2027</time></div><b>When I advise against AI</b><i>AI is optional. Good judgement is not. The situations where cleaner data, a simpler process or a saved reply beats a subscription.</i><span class="read" aria-hidden="true">→</span></a></li><li data-topic="Applied AI"><a href="does-ai-save-time/"><div class="by"><span>Applied AI</span><time datetime="2027-01-02">2 January 2027</time></div><b>Does AI actually save your team time?</b><i>An AI draft takes seconds. How long does it take to check the promise it just made to a customer? A simple test for Singapore SMEs.</i><span class="read" aria-hidden="true">→</span></a></li>
+<ul class="notelist">
+<li class="featured-essay" data-topic="Reflections"><a href="2026-in-retrospect/">
+<div class="by"><span>Featured essay · Reflections</span><time datetime="2026-12-31">31 December 2026</time></div>
+<b>2026, in retrospect</b>
+<i>For all the time we spend optimising our careers, finances, processes and increasingly, our use of technology, I wonder how often we stop to consider what we are ultimately optimising our lives for.</i>
+<span class="read">Read the reflection →</span></a></li>
+<li data-topic="Method"><a href="trace-the-handover/"><div class="by"><span>Method</span><time datetime="2027-01-02">2 January 2027</time></div><b>Trace the handover</b><i>Before redesigning a process, I follow one real job from start to finish and watch what the next person receives.</i><span class="read" aria-hidden="true">→</span></a></li><li data-topic="Method"><a href="rehearse-on-a-copy/"><div class="by"><span>Method</span><time datetime="2027-01-02">2 January 2027</time></div><b>Rehearse on a copy</b><i>Live operational files deserve a rehearsal. How I change spreadsheets and systems without breaking the business that depends on them.</i><span class="read" aria-hidden="true">→</span></a></li><li data-topic="Method"><a href="when-i-advise-against-ai/"><div class="by"><span>Method</span><time datetime="2027-01-02">2 January 2027</time></div><b>When I advise against AI</b><i>AI is optional. Good judgement is not. The situations where cleaner data, a simpler process or a saved reply beats a subscription.</i><span class="read" aria-hidden="true">→</span></a></li><li data-topic="Applied AI"><a href="does-ai-save-time/"><div class="by"><span>Applied AI</span><time datetime="2027-01-02">2 January 2027</time></div><b>Does AI actually save your team time?</b><i>An AI draft takes seconds. How long does it take to check the promise it just made to a customer? A simple test for Singapore SMEs.</i><span class="read" aria-hidden="true">→</span></a></li>
 <li data-topic="Data &amp; judgement"><a href="how-many-new-customers/"><div class="by"><span>Data &amp; judgement</span><time datetime="2027-01-02">2 January 2027</time></div><b>How many new customers did we really get?</b><i>One customer, two invoices and a marketing report that counts both. How I’d check customer acquisition figures before changing an advertising budget.</i><span class="read" aria-hidden="true">→</span></a></li>
-<li data-topic="Reflections"><a href="2026-in-retrospect/">
-<div class="by"><span>Reflections</span><time datetime="2026-12-31">31 December 2026</time></div>
-<b>2026, in retrospect</b><i>At 42, I’m beginning to appreciate the freedom that comes with having no single definition of what I do.</i>
-<span class="read" aria-hidden="true">→</span></a></li><li data-topic="Work culture"><a href="loud-working-or-poor-management/">
+<li data-topic="Work culture"><a href="loud-working-or-poor-management/">
 <div class="by"><span>Work culture</span><time datetime="2026-12-27">27 December 2026</time></div>
 <b>Loud working or poor management?</b><i>When late emails and frequent updates become signs of commitment, what have managers taught people to value?</i>
 <span class="read" aria-hidden="true">→</span></a></li><li data-topic="Technology"><a href="stolen-data/">

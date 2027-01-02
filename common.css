@@ -109,3 +109,8 @@ body.work #main .collection{width:min(92%,1128px);margin:32px auto;border-radius
 body.work .collection #index,body.work .collection #lab{width:94%}
 .copy-address[hidden]{display:none!important}
 body:not(.model) .top .mark{line-height:1}
+
+/* Keep all five navigation links reachable on narrow screens. */
+@media(max-width:360px){
+  html:root body:not(.model) .top .nav{gap:2px;letter-spacing:0;flex-wrap:wrap;justify-content:space-between}
+}
